@@ -1,7 +1,7 @@
 
-<iframe src="./assets/2024_05_02-raspuns-consiliu-mise-en-contencios.pdf#toolbar=0" width="100%" height="300"></iframe>
+<iframe src="/assets/2024_05_02-raspuns-consiliu-mise-en-contencios.pdf#toolbar=0" width="100%" height="300"></iframe>
 
-<small>(перевод на русский язык см. ниже)</small>
+<small>(перевод на **русский язык** см. *ниже*)</small>
 
 ---
 ***MD***
