@@ -1,6 +1,4 @@
 
-<iframe src="/assets/2024_05_02-raspuns-consiliu-mise-en-contencios.pdf#toolbar=0" width="100%" height="300"></iframe>
-
 <small>(перевод на **русский язык** см. *ниже*)</small>
 
 ---
@@ -61,4 +59,6 @@ pentru grupul de inițiativă "pentru istoria Moldovei"
 Хорошего дня,
 
 СД  
-для инициативной группы "за историю Молдовы"
+от инициативной группы "за историю Молдовы"
+
+<iframe src="./assets/2024_05_02-raspuns-consiliu-mise-en-contencios.pdf#toolbar=0" width="100%" height="300"></iframe>
