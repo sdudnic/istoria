@@ -1,5 +1,5 @@
 
-<iframe src="./assets/2024-05-02-raspuns-consiliu-mise-en-contencios.md#toolbar=0" width="100%" height="300"></iframe>
+<iframe src="./assets/2024-05-02-raspuns-consiliu-mise-en-contencios.pdf#toolbar=0" width="100%" height="300"></iframe>
 
 Domnule Feldman,
 
@@ -16,11 +16,11 @@ Considerând următoarele aspecte:
 - Petiția noastră nu este singurul caz în care Consiliul a preferat să nu răspundă.
 - Faptul că Consilierii, în frunte cu dumneavoastră, vă permiteți să încălcați legea, rezultă din faptul (la care am atras atenția atât Comisiei Parlamentare pentru Relații Interetnice, cât și Comisiei Juridice) că legea actuală nu prevede nicio constrângere punitivă în cazul încălcării ei. Cu alte cuvinte, nerespectarea legii nu vă afectează personal. Această breșă legislativă, care presupune că Consilierii au conștiință și vor respecta legea cu bună credință, este ignorată de parlamentari, ceea ce este simbolic pentru societatea noastră: haosul din legislație este convenabil funcționarilor care s-au instalat confortabil în funcții și se susțin reciproc cât timp le este convenabil.
 
-Știm că încălcați legea, voi știți că încălcați legea, Parlamentul știe că încălcați legea, Președinția știe că încălcați legea, iar noi chemăm încă un actor în acest cerc: justiția. În plângerea împotriva Consiliului, am accentuat responsabilitatea personală a Președintelui Consiliului, domnul Ian Feldman, în tergiversarea obținerii răspunsului de către Consiliul de Egalitate. Având în vedere că nu există o explicație logică plauzibilă pentru a obține 3 voturi (pro sau contra) de la 5 experți, în condițiile în care toți membrii comisiei sunt prezenți și votează, iar detaliile juridice naționale și internaționale au fost deja analizate de autorii petiției, putem considera această tergiversare drept deliberată / cointeresată.
+Noi știm că voi încălcați legea, voi știți că încălcați legea, Parlamentul știe că încălcați legea, Președinția știe că încălcați legea, iar noi chemăm încă un actor în acest cerc: justiția. În plângerea împotriva Consiliului, am accentuat responsabilitatea personală a Președintelui Consiliului, domnul Ian Feldman, în tergiversarea obținerii răspunsului de către Consiliul de Egalitate. Având în vedere că nu există o explicație logică plauzibilă pentru a obține 3 voturi (pro sau contra) de la 5 experți, în condițiile în care toți membrii comisiei sunt prezenți și votează, iar detaliile juridice naționale și internaționale au fost deja analizate de autorii petiției, putem considera această tergiversare drept deliberată / cointeresată.
 
 Rămâne ca judecata în contencios administrativ să se pronunțe în acest caz, după recomandarea (fostei deja) președinte a Comisiei Juridice de Numiri și Imunități.
 
 O zi bună,
 
-SD
+SD  
 pentru grupul de inițiativă "pentru istoria Moldovei"
