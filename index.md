@@ -8,18 +8,18 @@ Textele următoare de bază sunt disponibile:
 
 ## Noutăți
 
-### Feedback de la Consiliu inainte de a trimite in contencios administrativ
-`10.05.2024 în care [obtinem raspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului inaintre de a trimite dosarul in contencios administrativ si refuzam asa o atitudine.
+### Feedback de la Consiliu înainte de a trimite în contencios administrativ 
+`10.05.2024 în care [obținem răspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului înainte de a trimite dosarul în contencios administrativ si refuzăm așa o atitudine.
 
-### Precizari pentru Comisia Drepturilor Omului, la raspunsul lor la scrisoarea din 28.12.23 (mentionata mai jos)
-`28.12.2023` în care [precizam](/2023_12_30_raspunsLaCDO.md) ca se cere o actiune din partea Parlamentului, nu doar a Consiliului.
+### Precizări pentru Comisia Drepturilor Omului, la răspunsul lor la scrisoarea din 28.12.23 (menționată mai jos) 
+`28.12.2023` în care [precizam](/2023_12_30_raspunsLaCDO.md) ca se cere o acțiune din partea Parlamentului, nu doar a Consiliului.
 
 ### Întrebare către Comisia juridică: cum de făcut ca Consiliul să respecte legea:
-`28.12.2023` unde [intrebăm](/cij-question.md) Parlamentul (Comisia Juridică, de aceasta dată), cum de facut ca Consiliul să fie obligat să respecte propriul regulament.
+`28.12.2023` unde [intrebăm](/cij-question.md) Parlamentul (Comisia Juridică, de aceasta dată), cum de făcut ca Consiliul să fie obligat să respecte propriul regulament.
 
 - Cine, la nivel național, ne poate da un șut în fund, la subiect, ca sa putem sa mergem la CEDO cu plângerea împotriva Guvernului?
 - Cum gestionați cazurile în care Consiliul nu răspunde la solicitările cetățenilor? Nu suntem unicii la care Consiliul nu a refuzat petiția, însă la care nici nu a dat un răspuns. Aceste întrebări, se vor adăuga la întrebările COE/ECRI, care pregătesc raportul al 6-lea pe Republica. Nu este niciun mecanism care ar împiedica o lipsa de răspuns din partea Consiliului, cei cinci membri nu au nicio constrângere punitiva în caz dacă nu răspund solicitărilor.
-- Am propus deja Comisiei drepturilor omului, însă ei s-au ascuns in păpușoi, sa facă modificări la regulamentul Consiliului, care sa oblige membri sa se pronunțe (negativ, sau pozitiv) la cauzele/petițiile aflate pe ordinea de zi. Dacă măcar un membru nu se pronunța, situația devine de PAT, din jocul de șah, unde sunt doi la doi pro-contra, și niciodată nu ajungem la trei voturi pro sau contra unei decizii. Aceasta practica vicioasa trebuie oprită. Membrii consiliului trebuie sa producă decizii, nu sa scuipe în pod, la fel ca și deputații, de altfel.
+- Am propus deja Comisiei drepturilor omului, însă ei s-au ascuns în păpușoi, sa facă modificări la regulamentul Consiliului, care sa oblige membri sa se pronunțe (negativ, sau pozitiv) la cauzele/petițiile aflate pe ordinea de zi. Dacă măcar un membru nu se pronunța, situația devine de PAT, din jocul de șah, unde sunt doi la doi pro-contra, și niciodată nu ajungem la trei voturi pro sau contra unei decizii. Aceasta practica vicioasa trebuie oprită. Membrii consiliului trebuie sa producă decizii, nu sa scuipe în pod, la fel ca și deputații, de altfel. 
 
 ### Feedback de la Comisia Europeană împotriva Rasismului și Intoleranței
 `08.07.2022` unde ne asigură că problema denumirii obiectului istoriei va fi inclusă în al 6-lea raport pe R. Moldova
@@ -94,8 +94,8 @@ A [citi scrisoarea deschisă este posibil aici][2].
 <iframe src="./assets/2021_09_03_AnswerConsiliuToParl_03_1779.pdf#toolbar=0" width="100%" height="300"></iframe>
 
 ---
-#### Petitia schimba numarul in 150/20
-`15.07.2020`, raspunsul Consiliului la relansarea petitiei 
+#### Petitia schimba numărul in 150/20
+`15.07.2020`, răspunsul Consiliului la relansarea petiției 
 
 <iframe src="./assets/2020_07_15_AnswerConsiliuToRelaunch.pdf#toolbar=0" width="100%" height="300"></iframe>
 
@@ -106,7 +106,7 @@ A [citi scrisoarea deschisă este posibil aici][2].
 <iframe src="./assets/2019_12_11_RaspunsDeLaMinisterConsiliului.pdf#toolbar=0" width="100%" height="300"></iframe>
 
 ---
-### Amanarea petitiei catre grupul de initiativa pentru a aduce mai multe materiale
+### Amânarea petiției către grupul de inițiativa pentru a aduce mai multe materiale
 `28.10.2019` Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității ia luat act de solicitarea grupului și vă informă că examinarea sesizării înregistrată la data de 09.10.2019 sub nr. 1526 se suspendă. 
 
 --- 
@@ -114,8 +114,8 @@ A [citi scrisoarea deschisă este posibil aici][2].
 `15.10.2019`, Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității vă informează că petiția dvs a fost înregistrată sub nr. 1526 la 09.10.2019. Despre rezultatul examinării veți fi informat suplimentar. Roaga să se confirme recepționarea.
 
 ---
-### Varianta initiala a petitiei catre Consiliu
-`09.10.2019`, se trimite prima scrisoare electronica la Consiliu, pentru a pune problema denumirii obiectului "Istoria Românilor" ca fiind discriminatorie, petitia se accepta de catre Consiliu, si claseaza sub numarul 1526. Intrebarea se rezuma la, citat, "dacă acest subiect [denumirea obiectului de istorie nationala n.e.] poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă."
+### Varianta inițială a petiției către Consiliu
+`09.10.2019`, se trimite prima scrisoare electronica la Consiliu, pentru a pune problema denumirii obiectului "Istoria Românilor" ca fiind discriminatorie, petiția se accepta de către Consiliu, și clasează sub numărul 1526. Întrebarea se rezuma la, citat, "dacă acest subiect [denumirea obiectului de istorie națională n.e.] poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă."
 
 ---
 
