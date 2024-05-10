@@ -8,6 +8,9 @@ Textele următoare de bază sunt disponibile:
 
 ## Noutăți
 
+### Feedback de la Consiliu inainte de a trimite in contencios administrativ
+`10.05.2024 în care [obtinem raspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului inaintre de a trimite dosarul in contencios administrativ si refuzam asa o atitudine.
+
 ### Precizari pentru Comisia Drepturilor Omului, la raspunsul lor la scrisoarea din 28.12.23 (mentionata mai jos)
 `28.12.2023` în care [precizam](/2023_12_30_raspunsLaCDO.md) ca se cere o actiune din partea Parlamentului, nu doar a Consiliului.
 
