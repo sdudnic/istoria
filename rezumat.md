@@ -2,7 +2,7 @@
 
 ### Descriere cronologică a evenimentelor pentru contencios administrativ
 
-1. **09.10.2019** - Prima scrisoare electronică este trimisă la Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității al Republicii Moldova. Petiția este înregistrată sub numărul 1526, solicitând a estima daca denumirea obiectului "Istoria Românilor" constituie sau sau nu o discriminare etnică.
+1. **09.10.2019** - Prima scrisoare electronică este trimisă la Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității al Republicii Moldova. Petiția este înregistrată sub numărul 1526, solicitând a estima daca denumirea obiectului "Istoria Românilor" constituie sau nu o discriminare etnică.
    
 2. **15.10.2019** - Consiliul confirmă înregistrarea petiției sub nr. 1526 și informează că examinarea va fi comunicată ulterior, solicitând confirmarea recepționării.
 
@@ -26,3 +26,8 @@
 
 ### Concluzie
 Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității a tergiversat procesul de luare a deciziei asupra petiției privind denumirea obiectului "Istoria Românilor" timp de aproape cinci ani. Solicitările multiple pentru răspuns au fost ignorate, iar întârzierea este considerată deliberată și cointeresată. Aceasta constituie baza pentru contencios administrativ împotriva Consiliului pentru Egalitate pentru întârzierea nejustificată a procesului decizional.
+
+### Notă
+La momentul depunerii cererii, legea despre Consiliul de egalitate prevedea un răspuns de 15, și maximum 45 de zile de la data cererii, în redacția legii de astăzi termenul a fost extins la maxim 90 de zile. Este vorba de legea:
+- LEGEA Nr. 121 din  25.05.2012 cu privire la asigurarea egalității 
+- LEGEA Nr. 298 din  21.12.2012 cu privire la activitatea Consiliului pentru egalitate
