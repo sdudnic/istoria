@@ -28,6 +28,6 @@
 The Council for the Prevention and Elimination of Discrimination and Ensuring Equality has delayed the decision-making process on the petition regarding the name of the subject "History of Romanians" for almost five years. Numerous requests for answers were ignored, and the delay is considered deliberate and interested. This forms the basis for an administrative action against the Council for Equality for unjustified delay in the decision-making process.
 
 ### Note
-At the time of filing the request, the law regarding the Council for Equality provided for a response within 15 days, with a maximum of 45 days from the date of the request. In today's version of the law, the term has been extended to a maximum of 90 days. This is according to:
-- **LAW No. 121 of 25.05.2012 on Ensuring Equality**
-- **LAW No. 298 of 21.12.2012 on the Activity of the Council for Equality**
+At the time of filing the application, the law regarding the Council for Equality required a response within 10 working days, with a maximum of 45 days from the date of the request. In the current version of the law, the term has been extended to a maximum of 90 days. The laws in question are:
+- [LAW No. 298 on the activity of the Council for the Prevention and Elimination of Discrimination and Ensuring Equality from 21.12.2012](https://www.legis.md/cautare/getResults?doc_id=110540&lang=ro)
+- [LAW No. 121 on Ensuring Equality from 25.05.2012](https://www.legis.md/cautare/getResults?doc_id=141518&lang=ro)
