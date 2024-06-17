@@ -1,0 +1,26 @@
+### Descriere cronologică actualizată a evenimentelor pentru contencios administrativ
+
+1. **09.10.2019** - Prima scrisoare electronică este trimisă la Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității. Petiția este înregistrată sub numărul 1526, solicitând reevaluarea denumirii obiectului "Istoria Românilor" ca fiind discriminatorie.
+   
+2. **15.10.2019** - Consiliul confirmă înregistrarea petiției sub nr. 1526 și informează că examinarea va fi comunicată ulterior, solicitând confirmarea recepționării.
+
+3. **28.10.2019** - Consiliul suspendă examinarea sesizării înregistrată la data de 09.10.2019, nr. 1526, pentru a aduce mai multe materiale.
+
+4. **12.07.2020** - Grupul de inițiativă solicită continuarea examinării petiției nr. 1526.
+
+5. **14.07.2020** - Consiliul răspunde, informând că plângerea a fost introdusă în registrul plângerilor și notelor de autosesizare, fiind atribuită numărul de caz 150/20.
+
+6. **14.04.2024** - Grupul de inițiativă trimite o solicitare către președintele Consiliului pentru Egalitate, Ian Feldman, cerând un răspuns oficial la petiția nr. 1526 / 150/20. Menționează că nu a primit niciun răspuns în ultimii 4 ani și 184 de zile și solicită rezolvarea oficială în termen de 15 zile.
+
+7. **02.05.2024** - Consiliul pentru egalitate răspunde, menționând că o nouă componență a Consiliului a fost numită la 28.03.2024 și că aceștia au nevoie de timp pentru a studia toate circumstanțele, urmând să fie adoptată o decizie care va fi remisă.
+
+8. **10.05.2024** - Grupul de inițiativă trimite un nou e-mail către Consiliul pentru Egalitate și alte instituții relevante, subliniind următoarele puncte:
+    - Petiția a fost depusă cu aproape cinci ani în urmă și termenul legal de soluționare a fost depășit.
+    - Președintele Ian Feldman este raportorul principal și nu au fost schimbări în responsabilitate.
+    - Motivele invocate pentru întârziere sunt irelevante, subliniind că Consiliul ar trebui să fie capabil să analizeze cazul fără expertiză externă.
+    - Sensul petiției este clar: "Este sau nu denumirea obiectului școlar obligatoriu pentru toți elevii de orice etnie din Republica Moldova, de 'istoria românilor', discriminatorie?"
+    - Materialele necesare analizei au fost deja furnizate de inițiatori, iar Parlamentul și alte instituții au solicitat răspunsuri fără succes.
+    - Consiliul pentru Egalitate nu a răspuns la multiple solicitări și întrebări.
+
+### Concluzie
+Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității a tergiversat procesul de luare a deciziei asupra petiției privind denumirea obiectului "Istoria Românilor" timp de aproape cinci ani. Solicitările multiple pentru răspuns au fost ignorate, iar întârzierea este considerată deliberată și cointeresată. Aceasta constituie baza pentru contencios administrativ împotriva Consiliului pentru Egalitate pentru întârzierea nejustificată a procesului decizional.
