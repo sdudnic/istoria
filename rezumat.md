@@ -29,5 +29,5 @@ Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalit�
 
 ### Notă
 La momentul depunerii cererii, legea despre Consiliul de egalitate prevedea un răspuns de 15, și maximum 45 de zile de la data cererii, în redacția legii de astăzi termenul a fost extins la maxim 90 de zile. Este vorba de legea:
-- LEGEA Nr. 121 din  25.05.2012 cu privire la asigurarea egalității 
-- LEGEA Nr. 298 din  21.12.2012 cu privire la activitatea Consiliului pentru egalitate
+- [LEGEA Nr. 121 din  25.05.2012 cu privire la asigurarea egalității](https://www.legis.md/cautare/getResults?doc_id=110540&lang=ro) 
+- [LEGEA Nr. 298 din  21.12.2012 cu privire la activitatea Consiliului pentru egalitate](https://www.legis.md/cautare/getResults?doc_id=141518&lang=ro)
