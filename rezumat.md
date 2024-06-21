@@ -18,13 +18,13 @@
 
 1. **02.05.2024** - Consiliul pentru egalitate răspunde, menționând că o nouă componență a Consiliului a fost numită la 28.03.2024 și că aceștia au nevoie de timp pentru a studia toate circumstanțele, urmând să fie adoptată o decizie care va fi remisă;
 
-1. **10.05.2024** - Grupul de inițiativă trimite un nou e-mail către Consiliul pentru Egalitate și alte instituții relevante, subliniind următoarele puncte:
+1. **10.05.2024** - Grupul de inițiativă răspunde printr-un nou e-mail către Consiliul pentru Egalitate, subliniind următoarele puncte:
     - Petiția a fost depusă cu aproape cinci ani în urmă și termenul legal de soluționare a fost depășit.
     - Președintele Ian Feldman este raportorul principal și nu au fost schimbări în responsabilitate.
     - Motivele invocate pentru întârziere sunt irelevante, subliniind că Consiliul ar trebui să fie capabil să analizeze cazul fără expertiză externă.
     - Sensul petiției este clar: "Este sau nu denumirea obiectului școlar obligatoriu pentru toți elevii de orice etnie din Republica Moldova, de 'istoria românilor', discriminatorie?"
     - Materialele necesare analizei au fost deja furnizate de inițiatori, iar Parlamentul și alte instituții au solicitat răspunsuri fără succes.
-    - Consiliul pentru Egalitate nu a răspuns la multiple solicitări și întrebări.
+    - Consiliul pentru Egalitate nu a răspuns la multiple solicitări și întrebări pe parcursul acestui timp.
 
 ### Concluzie
 Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității a tergiversat procesul de luare a deciziei asupra petiției privind denumirea obiectului "Istoria Românilor" timp de aproape cinci ani. Solicitările multiple pentru răspuns au fost ignorate, iar întârzierea este considerată deliberată și cointeresată. Aceasta constituie baza pentru contencios administrativ împotriva Consiliului pentru Egalitate pentru întârzierea nejustificată a procesului decizional.
