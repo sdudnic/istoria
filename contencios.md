@@ -7,7 +7,7 @@ Tel: (+373 22) 27-55-44, 27-45-08
 E-mail: jcc@justice.md
 
 **De la:**  
-?Grupul de initiativă?  
+Grupul de inițiativă  
 Adresă: [Adresa completă]  
 E-mail: sdudnic@gmail.com  
 Data: [Data depunerii cererii]
@@ -15,7 +15,7 @@ Data: [Data depunerii cererii]
 #### Subiect: Cerere de Chemare în Judecată în Contencios Administrativ
 
 **Reclamant:**  
-?Grupul de initiativă?  
+Grupul de inițiativă  
 [Adresa completă]  
 sdudnic@gmail.com
 
@@ -32,10 +32,11 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
 
 ### Temeiul juridic
 
-**Codul Administrativ al Republicii Moldova, Articolul 19**: Cererea prealabilă;  
-**Codul Administrativ al Republicii Moldova, Articolul 20**: Acțiunea în contencios administrativ;  
-**LEGEA Nr. 121 din 25.05.2012** cu privire la asigurarea egalității;  
-**LEGEA Nr. 298 din 21.12.2012** cu privire la activitatea Consiliului pentru egalitate.
+**Codul Administrativ al Republicii Moldova, Articolul 19:** Cererea prealabilă  
+**Codul Administrativ al Republicii Moldova, Articolul 20:** Acțiunea în contencios administrativ  
+**Codul Administrativ al Republicii Moldova, Articolul 60-65:** Termenele în procedura administrativă  
+**LEGEA Nr. 121 din 25.05.2012** cu privire la asigurarea egalității  
+**LEGEA Nr. 298 din 21.12.2012** cu privire la activitatea Consiliului pentru egalitate
 
 ### Motivarea cererii
 
@@ -73,7 +74,7 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
 
 Cu stimă,
 
-?Grupul de initiativă?  
+Grupul de inițiativă  
 [Semnătura]
 
 ---
@@ -92,8 +93,5 @@ Pentru a consolida cererea de chemare în judecată, putem invoca și alte artic
     1. **Art. 62** Prelungirea termenelor
     1. **Art. 64** Nesoluționarea în termen a unei cereri
 
-### Constituția Republicii Moldova [sursa](https://www.legis.md/cautare/getResults?doc_id=136130&lang=ro)
-1. **Articolul 20**: Accesul liber la justiție - garantează dreptul cetățenilor la un proces echitabil și accesul la justiție.
-
 ### Alte Reglementări
-1. **Hotărâri ale Curții Constituționale**: Verificați hotărârile Curții Constituționale care ar putea fi relevante pentru cazuri similare de tergiversare. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
+1. **Hotărâri ale Curții Constituționale**: Verificați hotărârile Curții Constituționale care ar putea fi relevante pentru cazuri similare de tergiversare.
