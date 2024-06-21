@@ -4,9 +4,9 @@
 
 1. **09.10.2019** - Prima scrisoare electronică este trimisă la Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității al Republicii Moldova. Petiția este înregistrată sub numărul 1526, solicitând a estima daca denumirea obiectului "Istoria Românilor" constituie sau nu o discriminare etnică;
    
-1. **15.10.2019** - Consiliul confirmă înregistrarea petiției sub nr. 1526 și informează că examinarea va fi comunicată ulterior, solicitând confirmarea recepționării;
+1. **15.10.2019** - Consiliul confirmă înregistrarea petiției sub nr. 1526 și informează că examinarea va fi comunicată ulterior;
 
-1. **28.10.2019** - Consiliul suspendă examinarea sesizării înregistrată la data de 09.10.2019, nr. 1526, pentru a aduce mai multe materiale.
+1. **28.10.2019** - Consiliul suspendă examinarea sesizării nr.1526, la cererea reclamantului, pentru a aduce mai multe materiale;
 
 1. **12.07.2020** - Reclamantul solicită continuarea examinării petiției nr.1526;
 
@@ -14,7 +14,7 @@
 
 1. **27.07.2020** - Consiliul informează reclamantul că termenul de examinare a plângerii a fost prelungit până la 90 de zile, în temeiul art. 15 alin. (1) din Legea nr. 121/2012 cu privire la asigurarea egalității;
 
-1. **14.04.2024** - Grupul de inițiativă trimite o solicitare către președintele Consiliului pentru Egalitate, Ian Feldman, cerând un răspuns oficial la petiția nr. 1526 / 150/20. Menționează că nu a primit niciun răspuns în ultimii 4 ani și 184 de zile și solicită rezolvarea oficială în termen de 15 zile;
+1. **14.04.2024** - Grupul de inițiativă trimite o solicitare către președintele Consiliului pentru Egalitate, Ian Feldman, cerând un răspuns oficial la petiția nr. 1526 - 150/20. Menționează că nu a primit niciun răspuns în ultimii 4 ani și 184 de zile și solicită rezolvarea oficială în termen de 15 zile;
 
 1. **02.05.2024** - Consiliul pentru egalitate răspunde, menționând că o nouă componență a Consiliului a fost numită la 28.03.2024 și că aceștia au nevoie de timp pentru a studia toate circumstanțele, urmând să fie adoptată o decizie care va fi remisă;
 
