@@ -85,15 +85,15 @@ Cu stimă,
 
 Pentru a consolida cererea de chemare în judecată, putem invoca și alte articole relevante din legislația națională care reglementează timpul de soluționare și tergiversarea petițiilor. Iată câteva surse și articole pe care le puteți examina:
 
-### Codul Administrativ al Republicii Moldova 
+### Codul Administrativ al Republicii Moldova [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
+1. **Capitolul III** Termenele în procedura administrativă 
+    1. **Art. 60** Termenul general
+    1. **Art. 61** Stabilirea termenelor
+    1. **Art. 62** Prelungirea termenelor
+    1. **Art. 64** Nesoluționarea în termen a unei cereri
 
-### Constituția Republicii Moldova
+### Constituția Republicii Moldova [sursa](https://www.legis.md/cautare/getResults?doc_id=136130&lang=ro)
 1. **Articolul 20**: Accesul liber la justiție - garantează dreptul cetățenilor la un proces echitabil și accesul la justiție.
 
 ### Alte Reglementări
 1. **Hotărâri ale Curții Constituționale**: Verificați hotărârile Curții Constituționale care ar putea fi relevante pentru cazuri similare de tergiversare. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
-
-### Sugestii de Căutare
-1. **Codul Administrativ al Republicii Moldova** - termene de soluționare, obligația de răspuns. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
-1. **Constituția Republicii Moldova** - drepturile fundamentale ale cetățenilor, accesul la justiție. [Constituția Republicii Moldova](https://www.legis.md/cautare/getResults?doc_id=136130&lang=ro)
-1. **Hotărâri ale Curții Constituționale** - cazuri de tergiversare și termene legale.
