@@ -9,7 +9,7 @@ E-mail: jcc@justice.md
 **De la:**  
 Grupul de inițiativă  
 Adresă: [Adresa completă]  
-E-mail: sdudnic@gmail.com  
+E-mail: [posta electronica]  
 Data: [Data depunerii cererii]
 
 #### Subiect: Cerere de Chemare în Judecată în Contencios Administrativ
@@ -17,7 +17,7 @@ Data: [Data depunerii cererii]
 **Reclamant:**  
 Grupul de inițiativă  
 [Adresa completă]  
-sdudnic@gmail.com
+[posta electronica]
 
 **Pârât:**  
 Consiliul pentru egalitate al Republicii Moldova  
