@@ -32,11 +32,12 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
 
 ### Temeiul juridic
 
-**Codul Administrativ al Republicii Moldova, Articolul 19:** Cererea prealabilă  
-**Codul Administrativ al Republicii Moldova, Articolul 20:** Acțiunea în contencios administrativ  
-**Codul Administrativ al Republicii Moldova, Articolul 60-65:** Termenele în procedura administrativă  
-**LEGEA Nr. 121 din 25.05.2012** cu privire la asigurarea egalității  
-**LEGEA Nr. 298 din 21.12.2012** cu privire la activitatea Consiliului pentru egalitate
+- **Codul Administrativ** al Republicii Moldova:  
+  - **Art. 19:** Cererea prealabilă;  
+  - **Art. 20:** Acțiunea în contencios administrativ;  
+  - **Art. 60-65:** Termenele în procedura administrativă.
+- **LEGEA Nr. 121 din 25.05.2012** cu privire la asigurarea egalității;  
+- **LEGEA Nr. 298 din 21.12.2012** cu privire la activitatea Consiliului pentru prevenirea și eliminarea discriminării și asigurarea egalității ("Consiliului pentru egalitate", în redacția actuală).
 
 ### Motivarea cererii
 
