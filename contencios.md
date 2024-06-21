@@ -50,7 +50,7 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
    - **02.05.2024:** Consiliul pentru egalitate a răspuns menționând că o nouă componență a Consiliului a fost numită la 28.03.2024 și că aceștia au nevoie de timp pentru a studia toate circumstanțele, urmând să fie adoptată o decizie care va fi remisă.       
    - **10.05.2024:** Grupul de inițiativă a trimis un nou e-mail subliniind că petiția a fost depusă cu aproape cinci ani în urmă și termenul legal de soluționare a fost depășit, cerând rezolvarea oficială în termen de 15 zile.
 
-2. **Încălcarea termenului legal de soluționare:** Conform **Codului Administrativ** și **LEGII Nr. 121 din 25.05.2012**, termenul legal de soluționare a unei plângeri este de maxim 90 de zile. În cazul petiției nr. 1526, ulterior 150/20, acest termen a fost mult depășit, fără motive justificate.
+2. **Încălcarea termenului legal de soluționare:** Conform **Codului Administrativ** și **LEGII Nr. 121 din 25.05.2012** (în redacția ei la momentul depunerii, v.2018), termenul legal de soluționare a unei plângeri este de maxim 90 de zile. În cazul petiției nr. 1526, ulterior 150/20, acest termen a fost mult depășit.
 
 3. **Refuzul tacit și tergiversarea nejustificată:** Consiliul a tergiversat în mod nejustificat soluționarea petiției timp de aproape cinci ani, încălcând drepturile legale ale petiționarului. Acest fapt constituie o încălcare a dreptului la un răspuns în termen legal și dreptului la un proces echitabil.
 
