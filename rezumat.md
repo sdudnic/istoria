@@ -1,6 +1,6 @@
 ## Petiția despre Istoria "Românilor" în Moldova
 
-### Descriere cronologică a evenimentelor pentru contencios administrativ
+### Descriere cronologică a evenimentelor, contencios administrativ
 
 1. **09.10.2019** - Prima scrisoare electronică este trimisă la Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității al Republicii Moldova. Petiția este înregistrată sub numărul 1526, solicitând a estima daca denumirea obiectului "Istoria Românilor" constituie sau nu o discriminare etnică;
    
