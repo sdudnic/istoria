@@ -7,7 +7,7 @@ Tel: (+373 22) 27-55-44, 27-45-08
 E-mail: jcc@justice.md
 
 **De la:**  
-?Grupul de initiativă?
+?Grupul de initiativă?  
 Adresă: [Adresa completă]  
 E-mail: sdudnic@gmail.com  
 Data: [Data depunerii cererii]
@@ -15,7 +15,7 @@ Data: [Data depunerii cererii]
 #### Subiect: Cerere de Chemare în Judecată în Contencios Administrativ
 
 **Reclamant:**  
-Sergiu Dudnic  
+?Grupul de initiativă?  
 [Adresa completă]  
 sdudnic@gmail.com
 
@@ -73,7 +73,7 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
 
 Cu stimă,
 
-?Grupul de initiativă?
+?Grupul de initiativă?  
 [Semnătura]
 
 ---
