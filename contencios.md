@@ -78,7 +78,40 @@ Cu stimă,
 
 ---
 
-#### Note pentru editori
+## Note pentru editori
 
 * Referitor la **versiunea legii** la care trebuie să ne referim, trebuie să consultăm versiunea legii care era în vigoare la momentul depunerii petiției inițiale (09.10.2019). Dacă între timp legea s-a modificat, trebuie să luăm în considerare și modificările relevante care au avut impact asupra termenelor de soluționare a plângerilor.
 * Referitor la **motivul noii componențe** a consiliului, el este irelevant din punct de vedere legal, deoarece legea nu prevede termeni specifici de prelungire a petițiilor din cauza realegerii membrilor. Mai mult, membrul raportor al petiției a rămas același.
+
+Pentru a consolida cererea de chemare în judecată, putem invoca și alte articole relevante din legislația națională care reglementează timpul de soluționare și tergiversarea petițiilor. Iată câteva surse și articole pe care le puteți examina:
+
+### Codul Administrativ al Republicii Moldova 
+1. **Articolul 4**: Principiul legalității - toate autoritățile și instituțiile publice trebuie să respecte legile în vigoare.
+2. **Articolul 10**: Obligația de a răspunde în termen - autoritățile sunt obligate să răspundă în termenul prevăzut de lege la cererile și petițiile cetățenilor.
+3. **Articolul 61**: Termenele de soluționare a cererilor - detaliază termenele legale pentru soluționarea cererilor și petițiilor.
+
+### Legea nr. 190/1994 privind petițiile
+1. **Articolul 8**: Termenul de examinare a petițiilor - specifică termenul în care petițiile trebuie să fie soluționate.
+2. **Articolul 9**: Răspunsul la petiții - prevede obligația autorităților de a oferi un răspuns motivat în termenul legal.
+
+### Legea nr. 982/2000 privind accesul la informație
+1. **Articolul 16**: Termenul de soluționare a cererilor de informație - specifică termenul în care cererile de informație trebuie să fie soluționate.
+2. **Articolul 18**: Răspunsul la cererile de informație - prevede obligația autorităților de a răspunde la cererile de informație în termenul prevăzut de lege.
+
+### Constituția Republicii Moldova
+1. **Articolul 20**: Accesul liber la justiție - garantează dreptul cetățenilor la un proces echitabil și accesul la justiție.
+2. **Articolul 54**: Restrângerea exercițiului unor drepturi sau al unor libertăți - prevede că orice restrângere a drepturilor cetățenilor trebuie să fie proporțională și justificată.
+
+### Alte Reglementări
+1. **Codul Civil al Republicii Moldova**: Articolele care reglementează termenii și procedurile administrative. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
+2. **Hotărâri ale Curții Constituționale**: Verificați hotărârile Curții Constituționale care ar putea fi relevante pentru cazuri similare de tergiversare. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
+
+### Sugestii de Căutare
+1. **Codul Administrativ al Republicii Moldova** - termene de soluționare, obligația de răspuns. [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
+2. **Legea nr. 190/1994 privind petițiile** - termenul de examinare, răspunsul la petiții. [sursa](https://www.legis.md/cautare/getResults?doc_id=15990&lang=ro)
+3. **Legea nr. 982/2000 privind accesul la informație** - termene și proceduri. [sursa](https://www.legis.md/cautare/getResults?doc_id=108552&lang=ro)
+4. **Constituția Republicii Moldova** - drepturile fundamentale ale cetățenilor, accesul la justiție. [Constituția Republicii Moldova](https://www.legis.md/cautare/getResults?doc_id=136130&lang=ro)
+5. **Codul Civil al Republicii Moldova** - articole privind procedurile administrative. [sursa](https://www.legis.md/cautare/getResults?doc_id=143275&lang=ro)
+6. **Hotărâri ale Curții Constituționale** - cazuri de tergiversare și termene legale.
+
+Aceste surse și articole pot fi invocate pentru a sublinia încălcările legale comise de către Consiliul pentru egalitate și pentru a întări argumentele din cererea de chemare în judecată.
