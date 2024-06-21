@@ -7,7 +7,7 @@ Tel: (+373 22) 27-55-44, 27-45-08
 E-mail: jcc@justice.md
 
 **De la:**  
-Sergiu Dudnic  
+?Grupul de initiativă?
 Adresă: [Adresa completă]  
 E-mail: sdudnic@gmail.com  
 Data: [Data depunerii cererii]
@@ -73,12 +73,12 @@ Contestarea refuzului tacit și tergiversării soluționării petiției nr. 1526
 
 Cu stimă,
 
-Sergiu Dudnic  
+?Grupul de initiativă?
 [Semnătura]
 
 ---
 
-#### Note
+#### Note pentru editori
 
 * Referitor la **versiunea legii** la care trebuie să ne referim, trebuie să consultăm versiunea legii care era în vigoare la momentul depunerii petiției inițiale (09.10.2019). Dacă între timp legea s-a modificat, trebuie să luăm în considerare și modificările relevante care au avut impact asupra termenelor de soluționare a plângerilor.
 * Referitor la **motivul noii componențe** a consiliului, el este irelevant din punct de vedere legal, deoarece legea nu prevede termeni specifici de prelungire a petițiilor din cauza realegerii membrilor. Mai mult, membrul raportor al petiției a rămas același.
