@@ -18,7 +18,7 @@ C'est parfaitement normal. Pareil, pour les droits des personnes LGBT.
 Par contre, y a rien sur les libertés et les contraintes qui subissent la population MAJORITAIRE, ce qu'on pourrait comparer à un apartheid moldave. 
 Les droits des personnes désirant, en mode traditionnel séculaire, s'identifier comme étant Moldaves, et lesquels sont identifiés comme tels dans la totalité des recensements de la population qui ont lieu sur ces territoires, sauf pour le recensement de 1930, pendant lequel les autorités roumaines à l'époque au pouvoir, ont supprimé toute identification moldave comme étant "roumaine".
 
-Une situation pareille se redessine pendant nos temps, quand une minorité roumaine au pouvoir, ont remplacé, de manière illégale (ca veut dire, contraire aux procédures constitutionnelles, même si la Cour Constitutionnelle, constitué de roumains aussi, avait "officialisée" ce viol constitutionnel), le nom de la langue "moldave" en "roumaine", sans y faire le referemdum, ni sans une majorité absolue au Parlement. 
+Une situation pareille se redessine pendant nos temps, quand une minorité roumaine au pouvoir, ont remplacé, de manière illégale (ca veut dire, contraire aux procédures constitutionnelles, même si la Cour Constitutionnelle, constitué de roumains aussi, avait "officialisée" ce viol constitutionnel), le nom de la langue "moldave" en "roumaine", sans y faire le referendum, ni sans une majorité absolue au Parlement. 
 
 Cela dit, le nom "roumain" pour la langue dans les manuels scolaires, y était imposé par le même ministère encore avant cette "réforme", la majorité moldave ayant protesté, en vain. 
 
