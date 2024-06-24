@@ -1,6 +1,6 @@
 24/06/2024
 
-Scrisoare de râspuns către ECRI* în chestiunea istoriei "românilor" din Republica Moldova, în vederea întocmirii celui de al 6-lea raport pe tară aceasta toamnă. 
+Scrisoare de râspuns către ECRI* în chestiunea istoriei "românilor" din Republica Moldova, în vederea întocmirii celui de al 6-lea raport pe tară această toamnă. 
 
 _varianta originală (FR), traducerea în limba moldovenească (MD) e mai jos de original_
 
