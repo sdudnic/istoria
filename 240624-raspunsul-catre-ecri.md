@@ -44,7 +44,7 @@ Cependant, notre groupe d'initiative, purement constitué des moldaves de souche
 
 _(traducere MD)_
 
-Re: Excluderea elevilor minoritatilor etnice în Moldova
+Re: Excluderea elevilor minorităților etnice în Moldova
 ====
 Stimată Dna Alexandroiu,
 
