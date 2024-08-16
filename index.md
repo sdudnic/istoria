@@ -8,6 +8,10 @@ Textele următoare de bază sunt disponibile:
 
 ## Noutăți
 
+### Audiență online cu Președintele Consiliului 
+pentru egalitate Ian Feldman la subiectul discriminare în denumirea istoriei naționale din Moldova (Istoria "Românilor"), vineri 16.08.2024 la ora 15:30 
+https://meet.jit.si/1286_1287_audienta_Presedinte_CpE
+
 ### Feedback de la Consiliu înainte de a trimite în contencios administrativ 
 `10.05.2024 în care [obținem răspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului înainte de a trimite dosarul în contencios administrativ si refuzăm așa o atitudine.
 
