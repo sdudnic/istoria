@@ -90,17 +90,22 @@ Pentru a consolida cererea de chemare în judecată, putem invoca și alte artic
 ## Referinţele legale 
 
 ### LEGEA Nr. 298 din 21.12.2012 - cu privire la activitatea Consiliului pentru prevenirea şi eliminarea discriminării şi asigurarea egalităţii
-- [Art. 51](https://www.legis.md/cautare/getResults?doc_id=120696&lang=ro) - Termenul de soluţionare a plîngerii de către membrul raportor este de **15 zile**, care poate fi prelungit pînă la 45 de zile, informînd în scris preşedintele despre circumstanţele care impun prelungirea termenului.
+- [Art. 51](https://www.legis.md/cautare/getResults?doc_id=120696&lang=ro) - Termenul de soluţionare a plîngerii de către membrul raportor este de **15 zile**, care poate fi prelungit pînă la **45 de zile**, informînd în scris preşedintele despre circumstanţele care impun prelungirea termenului.
 
-### LEGEA Nr. 121 din 25.05.2012
+### LEGEA Nr. 121 din 25.05.2012 - cu privire la asigurarea egalităţii
 - [Art. 15(1) v 2016](https://www.legis.md/cautare/getResults?doc_id=94542&lang=ro) Plîngerea se examinează în termen de **30 de zile** de la data depunerii, cu posibilitatea prelungirii termenului, care însă **nu va depăși 90 de zile**.
 
 ### Codul Administrativ al Republicii Moldova [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
 1. **Capitolul III** Termenele în procedura administrativă 
     1. **Art. 60** Termenul general
+      -  (1) Termenul general în care o procedură administrativă trebuie finalizată este de **30 de zile**, dacă legea nu prevede altfel.
+      -  (4) Din motive justificate legate de complexitatea obiectului procedurii administrative, termenul general poate fi prelungit cu cel mult **15 zile**. Această prelungire are efect doar dacă este comunicată în scris participanților la procedura administrativă în termen de 30 de zile, împreună cu motivele prelungirii.
+      -  (5) În mod excepțional, cînd în procedura administrativă se înregistrează cazuri de complexitate deosebită care necesită timp pentru prelucrarea documentelor, autoritatea publică poate stabili un termen mai mare pentru finalizarea procedurii administrative, care **nu va depăși 90 de zile**.
     1. **Art. 61** Stabilirea termenelor
     1. **Art. 62** Prelungirea termenelor
     1. **Art. 64** Nesoluționarea în termen a unei cereri
+      -  (2) Refuzul de a primi sau a examina o cerere se consideră drept respingere a cererii. Aceeași regulă se aplică și în cazul nesoluționării unei cereri în termen legal.
+
 
 ### Alte Reglementări
 1. **Hotărâri ale Curții Constituționale**: Verificați hotărârile Curții Constituționale care ar putea fi relevante pentru cazuri similare de tergiversare.
