@@ -104,7 +104,7 @@ Pentru a consolida cererea de chemare în judecată, putem invoca și alte artic
     1. **Art. 61** Stabilirea termenelor
     1. **Art. 62** Prelungirea termenelor
     1. **Art. 64** Nesoluționarea în termen a unei cereri
-      -  (2) Refuzul de a primi sau a examina o cerere se consideră drept respingere a cererii. Aceeași regulă se aplică și în cazul nesoluționării unei cereri în termen legal.
+      -  (2) Refuzul de a primi sau a examina o cerere se consideră drept **respingere a cererii**. Aceeași regulă se aplică și **în cazul nesoluționării unei cereri în termen legal**.
 
 
 ### Alte Reglementări
