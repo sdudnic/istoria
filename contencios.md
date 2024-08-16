@@ -85,7 +85,15 @@ Grupul de inițiativă
 * Referitor la **versiunea legii** la care trebuie să ne referim, trebuie să consultăm versiunea legii care era în vigoare la momentul depunerii petiției inițiale (09.10.2019). Dacă între timp legea s-a modificat, trebuie să luăm în considerare și modificările relevante care au avut impact asupra termenelor de soluționare a plângerilor.
 * Referitor la **motivul noii componențe** a consiliului, el este irelevant din punct de vedere legal, deoarece legea nu prevede termeni specifici de prelungire a petițiilor din cauza realegerii membrilor. Mai mult, membrul raportor al petiției a rămas același.
 
-Pentru a consolida cererea de chemare în judecată, putem invoca și alte articole relevante din legislația națională care reglementează timpul de soluționare și tergiversarea petițiilor. Iată câteva surse și articole pe care le puteți examina:
+Pentru a consolida cererea de chemare în judecată, putem invoca și alte articole relevante din legislația națională care reglementează timpul de soluționare și tergiversarea petițiilor. Iată câteva surse și articole pe care le puteți examina: 
+
+## Referinţele legale 
+
+### LEGEA Nr. 298 din 21.12.2012 - cu privire la activitatea Consiliului pentru prevenirea şi eliminarea discriminării şi asigurarea egalităţii
+- [Art. 51](https://www.legis.md/cautare/getResults?doc_id=120696&lang=ro) - Termenul de soluţionare a plîngerii de către membrul raportor este de **15 zile**, care poate fi prelungit pînă la 45 de zile, informînd în scris preşedintele despre circumstanţele care impun prelungirea termenului.
+
+### LEGEA Nr. 121 din 25.05.2012
+- [Art. 15(1) v 2016](https://www.legis.md/cautare/getResults?doc_id=94542&lang=ro) Plîngerea se examinează în termen de **30 de zile** de la data depunerii, cu posibilitatea prelungirii termenului, care însă **nu va depăși 90 de zile**.
 
 ### Codul Administrativ al Republicii Moldova [sursa](https://www.legis.md/cautare/getResults?doc_id=16072&lang=ro)
 1. **Capitolul III** Termenele în procedura administrativă 
