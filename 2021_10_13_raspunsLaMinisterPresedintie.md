@@ -13,13 +13,14 @@ Am făcut cunoștință cu răspunsul Ministerului Învățămîntului, 03-1-09-
 **Ce a făcut**  
 - _Președinția:_  
   Petiția nici nu a ajuns la _Președinte_, ci s-a înglodat în _aparatul președintelui_, unde persoanele au simulat ceva activitate, și anume:  
-  - Nu a răspuns la timpul necesar de 10 zile;  
-  - Au făcut un demers distorsionat la Ministerul Educației (demers inutil, deoarece Ministerul Educației nu este nici competent, nici abilitat în estimarea discriminării sau nediscriminării etnice).
+  - Nu au răspuns în timpul preconizat de 10 zile;  
+  - Au făcut un demers distorsionat la Ministerul Educației (demers inutil, deoarece Ministerul Educației nu este nici competent, nici abilitat în estimarea (ne)discriminării etnice).
 
 - *Ministerul Educației:*  
-  - A indicat proporția "spațiilor" (universal, local, național) în "conținuturile educaționale" din Curriculumul Național (? cui asta trebuie și ce legătură are cu subiectul, habar n-avem).
+  - A indicat proporția "spațiilor" (universal, local, național) în "conținuturile educaționale" din Curriculumul Național (? _cui asta trebuie și ce legătură are cu subiectul, habar n-avem_).
 
 **Constatăm că:**  
+
 a) **Toate instanțele** administrative sus-menționate **nu respectă timpul de tratare a petițiilor**, acest nerespect fiind sistematic, cronic și ilegal. Legile nu pedepsesc această atitudine, iar cetățenii nu pot decît să deplîngă această situație și să ceară o modificare a legislației pentru ca responsabilii administrativi să poarte răspundere personală pentru întîrzierea răspunsurilor către cetățeni/grupuri de cetățeni;  
 
 b) Petiția era adresată Președintelui Republicii Moldova, nu administrației prezidențiale. Petiționarii nu au primit absolut nicio atitudine din partea președintelui țării, căruia i-a fost adresată petiția;  
