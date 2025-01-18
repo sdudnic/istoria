@@ -8,9 +8,33 @@ Textele următoare de bază sunt disponibile:
 
 ## Noutăți
 
+
+### Acceptarea petiției de către Avocatul Poporului
+`17.01.2025`
+Avocatul Poporului a acceptat petiția noastră privind denumirea obiectului "Istoria Românilor" și a promis să investigheze problema în detaliu. Acesta este un pas important în recunoașterea discriminării etnice în educația din Republica Moldova.
+
+<iframe src="./assets/2025_01_17-ombudsman-md-acceptation-ocr.pdf#toolbar=0" width="100%" height="300"></iframe>
+
+### Scrisoare către ECRI privind discriminarea etnică în educație
+`12.01.2025`
+Grupul de Inițiativă pentru Istoria Moldovei și-a exprimat regretul că ECRI nu a adăugat subiectul istoriei în cel de-al șaselea raport privind Republica Moldova, în ciuda semnalărilor clare și a precedentului stabilit de raportul din 2005 privind România, unde probleme similare de denumire au fost identificate. Grupul subliniază că denumirea cursului de istorie "Istoria Românilor" este discriminatorie și reflectă o politică de de-moldovenizare. De asemenea, se menționează legăturile personale și posibilele conflicte de interese între membrii ECRI și autoritățile moldovenești. Grupul solicită un răspuns explicit din partea ECRI și amenință cu escaladarea problemei la niveluri superioare ale Consiliului Europei dacă nu se primește un răspuns adecvat.
+
+<iframe src="./assets/2025_01_12_ecri-exchanges.pdf#toolbar=0" width="100%" height="300"></iframe>
+
+### Răspunsul ECRI la scrisoarea din 27.12.2024
+`10.01.2025`
+Domnul Johan Friestedt, Secretar Executiv al Comisiei Europene împotriva Rasismului și Intoleranței (ECRI), a răspuns la scrisoarea noastră adresată domnului Bertil Cottier, Președintele ECRI, din 27 decembrie 2024. În răspuns, ECRI a subliniat că nu poate interveni în procedurile naționale de plângere, dar poate examina dacă normele sale privind prerogativele, eficiența și independența organismelor de promovare a egalității sunt respectate. În raportul său din noiembrie 2024, ECRI a recomandat armonizarea competențelor și eficienței Consiliului pentru egalitate cu normele ECRI și asigurarea resurselor necesare. De asemenea, ECRI a încurajat autoritățile să dezvolte învățământul despre istoria și cultura minorităților, inclusiv ucraineni, ruși, găgăuzi, bulgari și romi, în toate școlile din Moldova. Informațiile despre măsurile luate sau lipsa acestora vor fi utile pentru ECRI în viitorul ciclu de monitorizare.
+
+### Promisiune nerespectată din partea Presedintelui Consiliului pentru egalitate
+`02.01.2025`
+În cadrul audienței din 16.08.2024, Ian Feldman, pesedintele Consiliului pentru egalitate din Moldova, a confirmat că petiția este una din datoriile vechi pe care le are și că va fi găsită o soluție maximum până la Anul Nou (sfârsitul lui 2024), promisiune care nu a fost ținută.
+
+### Adresare către ECRI privind inacțiunea instituțiilor
+`27.12.2024`
+Domnul Bertil Cottier, Președinte al Comisiei Europene împotriva Rasismului și Intoleranței (ECRI), a fost informat despre situația alarmantă a inacțiunii instituționale și tergiversării sistematice în cazul petiției noastre din 2019 privind denumirea obiectului „Istoria Românilor” în curricula școlară a Republicii Moldova. În scrisoare, am subliniat că denumirea obiectului exclude perspectivele culturale și istorice ale celorlalte comunități etnice din Moldova, afectând coeziunea socială și perpetuând discriminarea. Am solicitat clarificări publice din partea ECRI și includerea subiectului discriminării etnice în educație în următoarele rapoarte sau sesiuni de monitorizare.
+
 ### Audiență online cu Președintele Consiliului 
-pentru egalitate Ian Feldman la subiectul discriminare în denumirea istoriei naționale din Moldova (Istoria "Românilor"), vineri 16.08.2024 la ora 15:30 
-https://meet.jit.si/1286_1287_audienta_Presedinte_CpE
+`01.08.2024` pentru egalitate Ian Feldman la subiectul discriminare în denumirea istoriei naționale din Moldova (Istoria "Românilor"), vineri 16.08.2024 la ora 15:30 
 
 ### Feedback de la Consiliu înainte de a trimite în contencios administrativ 
 `10.05.2024 în care [obținem răspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului înainte de a trimite dosarul în contencios administrativ si refuzăm așa o atitudine.
@@ -30,8 +54,6 @@ https://meet.jit.si/1286_1287_audienta_Presedinte_CpE
 
 [MD] [RU]
 
-Comisia Europeană împotriva Rasismului și Intoleranței (ECRI) a Consiliului Europei a fost sesizată cu privire la problema Istoriei României încă din anul 2020, astăzi am primit din nou confirmarea că informația privind denumirea obiectului va fi inclusă în cel de-al 6-lea raport privind Republica Moldova, după monitorizarea de către această Comisie a țării noastre, dar, din păcate, doar către anul 2024...
-
 ***
 
 Европейская комиссия против расизма и нетерпимости (ECRI) Совета Европы знают о проблеме Истории Румын еще с 2020, мы получили сегодня еще раз подтверждение что информация о названии предмета будет включена в 6-ой отчет по Республике Молдова, после мониторинга этой коммиссии нашей страны, но к сожалению лишь к 2024... 
@@ -39,9 +61,6 @@ Comisia Europeană împotriva Rasismului și Intoleranței (ECRI) a Consiliului 
 Именно ECRI делали похожее замечание Румынии в свое время.
 
 ---
-
-
-### Grupul cere Parlamentului modificarea legii cu privire la activitatea Consiliului
 `02.07.2022` Grupul cere Parlamentului modificarea legii 298 cu privire la activitatea Consiliului pentru prevenirea și eliminarea discriminării și asigurarea egalității
 
 Cauza invocata de grup este ca funcționarea Consiliului cu regulile de joc actuale duce la abuzuri si la cazuri de petiții nesoluționate ori de cate ori Consilierii nu au dorința de a decide pe un subiect "sensibil" ([detalii aici](2022_07_02_raspunsLaCDO.md))
@@ -62,7 +81,6 @@ Cauza invocata de grup este ca funcționarea Consiliului cu regulile de joc actu
 A [citi scrisoarea deschisă este posibil aici][2]. 
 
 ---
-
 
 ### Publicarea paginii web pentru petiție
 `22.06.2022` de astăzi publicam toate informațiile referitoare la proiect publicului interesat pe aceasta pagina, la care poate contribui oricine
