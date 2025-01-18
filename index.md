@@ -14,23 +14,33 @@ Avocatul Poporului a acceptat petiția noastră privind denumirea obiectului "Is
 
 <iframe src="./assets/2025_01_17-ombudsman-md-acceptation-ocr.pdf#toolbar=0" width="100%" height="300"></iframe>
 
+---
+
 ### Scrisoare către ECRI privind discriminarea etnică în educație
 `12.01.2025`
 Grupul de Inițiativă pentru Istoria Moldovei și-a exprimat regretul că ECRI nu a adăugat subiectul istoriei în cel de-al șaselea raport privind Republica Moldova, în ciuda semnalărilor clare și a precedentului stabilit de raportul din 2005 privind România, unde probleme similare de denumire au fost identificate. Grupul subliniază că denumirea cursului de istorie "Istoria Românilor" este discriminatorie și reflectă o politică de de-moldovenizare. De asemenea, se menționează legăturile personale și posibilele conflicte de interese între membrii ECRI și autoritățile moldovenești. Grupul solicită un răspuns explicit din partea ECRI și amenință cu escaladarea problemei la niveluri superioare ale Consiliului Europei dacă nu se primește un răspuns adecvat.
 
 <iframe src="./assets/2025_01_12_ecri-exchanges.pdf#toolbar=0" width="100%" height="300"></iframe>
 
+---
+
 ### Răspunsul ECRI la scrisoarea din 27.12.2024
 `10.01.2025`
 Domnul Johan Friestedt, Secretar Executiv al Comisiei Europene împotriva Rasismului și Intoleranței (ECRI), a răspuns la scrisoarea noastră adresată domnului Bertil Cottier, Președintele ECRI, din 27 decembrie 2024. În răspuns, ECRI a subliniat că nu poate interveni în procedurile naționale de plângere, dar poate examina dacă normele sale privind prerogativele, eficiența și independența organismelor de promovare a egalității sunt respectate. În raportul său din noiembrie 2024, ECRI a recomandat armonizarea competențelor și eficienței Consiliului pentru egalitate cu normele ECRI și asigurarea resurselor necesare. De asemenea, ECRI a încurajat autoritățile să dezvolte învățământul despre istoria și cultura minorităților, inclusiv ucraineni, ruși, găgăuzi, bulgari și romi, în toate școlile din Moldova. Informațiile despre măsurile luate sau lipsa acestora vor fi utile pentru ECRI în viitorul ciclu de monitorizare.
+
+---
 
 ### Promisiune nerespectată din partea Presedintelui Consiliului pentru egalitate
 `02.01.2025`
 În cadrul audienței din 16.08.2024, Ian Feldman, pesedintele Consiliului pentru egalitate din Moldova, a confirmat că petiția este una din datoriile vechi pe care le are și că va fi găsită o soluție maximum până la Anul Nou (sfârsitul lui 2024), promisiune care nu a fost ținută.
 
+---
+
 ### Adresare către ECRI privind inacțiunea instituțiilor
 `27.12.2024`
 Domnul Bertil Cottier, Președinte al Comisiei Europene împotriva Rasismului și Intoleranței (ECRI), a fost informat despre situația alarmantă a inacțiunii instituționale și tergiversării sistematice în cazul petiției noastre din 2019 privind denumirea obiectului „Istoria Românilor” în curricula școlară a Republicii Moldova. În scrisoare, am subliniat că denumirea obiectului exclude perspectivele culturale și istorice ale celorlalte comunități etnice din Moldova, afectând coeziunea socială și perpetuând discriminarea. Am solicitat clarificări publice din partea ECRI și includerea subiectului discriminării etnice în educație în următoarele rapoarte sau sesiuni de monitorizare.
+
+---
 
 ### Scrisoare către Ministrul Educației și Cercetării privind denumirea obiectului de studiu „Istoria Românilor”
 `03.10.2024`
@@ -39,14 +49,22 @@ Grupul de Inițiativă pentru Istoria Moldovei a trimis o scrisoare către Minis
 
 <iframe src="./assets/2024_10_03_letter_to_minister.pdf#toolbar=0" width="100%" height="300"></iframe>
 
+---
+
 ### Audiență online cu Președintele Consiliului 
 `01.08.2024` pentru egalitate Ian Feldman la subiectul discriminare în denumirea istoriei naționale din Moldova (Istoria "Românilor"), vineri 16.08.2024 la ora 15:30 
+
+---
 
 ### Feedback de la Consiliu înainte de a trimite în contencios administrativ 
 `10.05.2024 în care [obținem răspunsul](/2024-05-10-raspuns-consiliu-mise-en-contencios.md) Consiliului înainte de a trimite dosarul în contencios administrativ si refuzăm așa o atitudine.
 
+---
+
 ### Precizări pentru Comisia Drepturilor Omului, la răspunsul lor la scrisoarea din 28.12.23 (menționată mai jos) 
 `28.12.2023` în care [precizam](/2023_12_30_raspunsLaCDO.md) ca se cere o acțiune din partea Parlamentului, nu doar a Consiliului.
+
+---
 
 ### Întrebare către Comisia juridică: cum de făcut ca Consiliul să respecte legea:
 `28.12.2023` unde [intrebăm](/cij-question.md) Parlamentul (Comisia Juridică, de aceasta dată), cum de făcut ca Consiliul să fie obligat să respecte propriul regulament.
@@ -54,6 +72,8 @@ Grupul de Inițiativă pentru Istoria Moldovei a trimis o scrisoare către Minis
 - Cine, la nivel național, ne poate da un șut în fund, la subiect, ca sa putem sa mergem la CEDO cu plângerea împotriva Guvernului?
 - Cum gestionați cazurile în care Consiliul nu răspunde la solicitările cetățenilor? Nu suntem unicii la care Consiliul nu a refuzat petiția, însă la care nici nu a dat un răspuns. Aceste întrebări, se vor adăuga la întrebările COE/ECRI, care pregătesc raportul al 6-lea pe Republica. Nu este niciun mecanism care ar împiedica o lipsa de răspuns din partea Consiliului, cei cinci membri nu au nicio constrângere punitiva în caz dacă nu răspund solicitărilor.
 - Am propus deja Comisiei drepturilor omului, însă ei s-au ascuns în păpușoi, sa facă modificări la regulamentul Consiliului, care sa oblige membri sa se pronunțe (negativ, sau pozitiv) la cauzele/petițiile aflate pe ordinea de zi. Dacă măcar un membru nu se pronunța, situația devine de PAT, din jocul de șah, unde sunt doi la doi pro-contra, și niciodată nu ajungem la trei voturi pro sau contra unei decizii. Aceasta practica vicioasa trebuie oprită. Membrii consiliului trebuie sa producă decizii, nu sa scuipe în pod, la fel ca și deputații, de altfel. 
+
+---
 
 ### Feedback de la Comisia Europeană împotriva Rasismului și Intoleranței
 `08.07.2022` unde ne asigură că problema denumirii obiectului istoriei va fi inclusă în al 6-lea raport pe R. Moldova
