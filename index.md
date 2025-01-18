@@ -8,7 +8,6 @@ Textele următoare de bază sunt disponibile:
 
 ## Noutăți
 
-
 ### Acceptarea petiției de către Avocatul Poporului
 `17.01.2025`
 Avocatul Poporului a acceptat petiția noastră privind denumirea obiectului "Istoria Românilor" și a promis să investigheze problema în detaliu. Acesta este un pas important în recunoașterea discriminării etnice în educația din Republica Moldova.
@@ -32,6 +31,13 @@ Domnul Johan Friestedt, Secretar Executiv al Comisiei Europene împotriva Rasism
 ### Adresare către ECRI privind inacțiunea instituțiilor
 `27.12.2024`
 Domnul Bertil Cottier, Președinte al Comisiei Europene împotriva Rasismului și Intoleranței (ECRI), a fost informat despre situația alarmantă a inacțiunii instituționale și tergiversării sistematice în cazul petiției noastre din 2019 privind denumirea obiectului „Istoria Românilor” în curricula școlară a Republicii Moldova. În scrisoare, am subliniat că denumirea obiectului exclude perspectivele culturale și istorice ale celorlalte comunități etnice din Moldova, afectând coeziunea socială și perpetuând discriminarea. Am solicitat clarificări publice din partea ECRI și includerea subiectului discriminării etnice în educație în următoarele rapoarte sau sesiuni de monitorizare.
+
+### Scrisoare către Ministrul Educației și Cercetării privind denumirea obiectului de studiu „Istoria Românilor”
+`03.10.2024`
+Grupul de Inițiativă pentru Istoria Moldovei a trimis o scrisoare către Ministrul Educației și Cercetării, domnul Dan Perciun, în care se atrage atenția asupra denumirii obiectului de studiu „Istoria Românilor”. În scrisoare, se subliniază că această denumire este discriminatorie într-un stat multietnic și contravine principiilor unei societăți pluraliste și echitabile. Scrisoarea a fost înregistrată de către minister cu numărul 17744 din 04.10.2024, executor Lungu Corina 022 23 24 72.   
+**UPD**: *Până la data de 18 ianuarie 2025, nu a fost primit niciun răspuns.*
+
+<iframe src="./assets/2024_10_03_letter_to_minister.pdf#toolbar=0" width="100%" height="300"></iframe>
 
 ### Audiență online cu Președintele Consiliului 
 `01.08.2024` pentru egalitate Ian Feldman la subiectul discriminare în denumirea istoriei naționale din Moldova (Istoria "Românilor"), vineri 16.08.2024 la ora 15:30 
@@ -92,6 +98,7 @@ A [citi scrisoarea deschisă este posibil aici][2].
 
 <iframe src="./assets/2021_10_12_AnswerOmbudsman.pdf#toolbar=0" width="100%" height="300"></iframe>
 
+---
 ---
 
 ### Răspunsul Ministerului Educației la interogarea președinției  
