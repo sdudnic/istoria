@@ -92,13 +92,18 @@ A [citi scrisoarea deschisă este posibil aici][2].
 `22.06.2022` de astăzi publicam toate informațiile referitoare la proiect publicului interesat pe aceasta pagina, la care poate contribui oricine
 
 ---
+### Răspunsul Ombudsmanului austriac la întrebarea despre discriminarea etnică în educație
+`19.10.2021`
+Ombudsmanul austriac pentru întrebări de valori și conflicte culturale a răspuns la întrebarea noastră privind discriminarea etnică în educație. În răspuns, se subliniază că curricula de istorie din Austria evită orice concept discriminatoriu și tratează toate grupurile etnice, lingvistice, religioase și culturale în mod egal, conform constituției democratice.
+
+<iframe src="./assets/2021_10_19-second-feedback-from-austrian-ombudsman.pdf#toolbar=0" width="100%" height="300"></iframe>
+---
 
 ### Răspunsul Avocatului Poporului pentru Drepturile Copilului din Moldova 
 `12.10.2021`, în care refuza de a analiza petiția
 
 <iframe src="./assets/2021_10_12_AnswerOmbudsman.pdf#toolbar=0" width="100%" height="300"></iframe>
 
----
 ---
 
 ### Răspunsul Ministerului Educației la interogarea președinției  
@@ -109,6 +114,13 @@ A [citi scrisoarea deschisă este posibil aici][2].
 
 #### Răspunsul Grupului de inițiativă către președinție și Minister (rămas fără niciun retur din partea adresaților)
 `13.10.2021` prin care arătam ca nu exista nicio legătură intre răspunsul lor și întrebarea noastră, se poate integral citi [aici](2021_10_13_raspunsLaMinisterPresedintie.md)
+
+---
+
+### Răspunsul Avocatului Poporului pentru Drepturile Copilului din Moldova 
+`12.10.2021`, în care refuza de a analiza petiția
+
+<iframe src="./assets/2021_10_12_AnswerOmbudsman.pdf#toolbar=0" width="100%" height="300"></iframe>
 
 ---
 
