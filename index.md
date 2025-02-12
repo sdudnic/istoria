@@ -7,6 +7,13 @@ Textele următoare de bază sunt disponibile:
 - [adresarea grupului de inițiativă la Consiliu](egalitate-md.md)l pentru prevenirea și eliminarea discriminării (cu traduceri în curs, la care poți [contribui](https://github.com/sdudnic/istoria)): [en](egalitate-en.md), [fr](egalitate-fr.md), [ru](egalitate-ru.md)
 
 ## Noutăți
+### Solicitare către Parlamentul Republicii Moldova privind ineficiența Consiliului pentru Egalitate
+`12.02.2025`
+Grupul de Inițiativă „Pentru Istoria Moldovei” a trimis o scrisoare deschisă către Comisia pentru Drepturile Omului și Relații Interetnice a Parlamentului Republicii Moldova, solicitând intervenția urgentă în cazul ineficienței Consiliului pentru Egalitate. Petiția noastră, depusă în 2019, rămâne nerezolvată, iar promisiunile președintelui Consiliului, domnul Ian Feldman, nu au fost respectate. Scrisoarea evidențiază probleme grave precum tărăgănarea deciziilor, lipsa de transparență și excluderea petițiilor nesoluționate din rapoartele anuale. Solicităm reformarea sau desființarea Consiliului și inițierea unor măsuri legislative pentru prevenirea obstrucționării justiției.
+
+<iframe src="./assets/catre-parlament-2025-02-12.pdf#toolbar=0" width="100%" height="300"></iframe>
+
+---
 
 ### Acceptarea petiției de către Avocatul Poporului
 `17.01.2025`
