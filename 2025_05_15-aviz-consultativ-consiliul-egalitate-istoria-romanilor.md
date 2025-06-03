@@ -6,7 +6,7 @@ bd. Stefan cel Mare și Sfînt 180, of. 404,
 MD-2004, Chișinău, Republica Moldova / Republic of Moldova  
 бул. Штефан чел Маре 180, оф. 404,  
 MD-2004, Кишинёв, Республика Молдова  
-+373 22 212 817; info@egalitate.md; www.egalitate.md  
++373 22 212 817; info[at]egalitate.md; www.egalitate.md  
 
 ## **AVIZ CONSULTATIV**
 **din 15 mai 2025**
