@@ -13,13 +13,6 @@ MD-2004, Кишинёв, Республика Молдова
 
 **Cauza nr. 150/20**
 
-Membrii Consiliului participanți la examinarea sesizării:  
-Ian FELDMAN — președinte   
-Carolina BAGRIN — membră   
-Gheorghina DRUMEA — membră   
-Victorina LUCA — membră   
-Andrei LUNGU — membru   
-
 ## I. Motivul și faptele sesizării 
 **1.1** Consiliul pentru egalitatea recepționat sesizarea [...] prin care reclamă faptul că denumirea disciplinei „Istoria Românilor” are un caracter discriminator în raport cu alte grupuri etnice din Republicii Moldova și încalcă dreptul la educație a copiilor care nu sunt etnici români. 
 
@@ -96,10 +89,9 @@ Andrei LUNGU — membru
 
 **4.18** Consiliul recomandă Ministerului Educației și Cercetării revizuirea denumirii disciplinei „Istoria Românilor”, în scopul adoptării unei denumiri neutre din punct de vedere etnic și să contribuie la consolidarea unei societăți incluzive, bazate pe recunoașterea și valorificarea diversității. 
 
+
+<small>
 Membrii Consiliului care au votat avizul: 
 
-- Ian FELDMAN — președinte
-- Carolina BAGRIN — membră 
-- Gheorghina DRUMEA — membră 
-- Victorina LUCA — membră
-- Andrei LUNGU — membru
+- [se enumera președintele si membrii consiliului, urmate de semnături]
+</small>
