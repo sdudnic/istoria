@@ -91,7 +91,6 @@ MD-2004, Кишинёв, Республика Молдова
 
 
 <small>
-Membrii Consiliului care au votat avizul:  
-  
+Membrii Consiliului care au votat avizul:<br>
 [se enumera președintele si membrii consiliului, urmate de semnături]
 </small>
