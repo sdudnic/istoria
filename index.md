@@ -7,6 +7,12 @@ Textele următoare de bază sunt disponibile:
 - [adresarea grupului de inițiativă la Consiliu](egalitate-md.md)l pentru prevenirea și eliminarea discriminării (cu traduceri în curs, la care poți [contribui](https://github.com/sdudnic/istoria)): [en](egalitate-en.md), [fr](egalitate-fr.md), [ru](egalitate-ru.md)
 
 ## Noutăți
+### Consiliul pentru Egalitate recunoaște caracterul discriminator al denumirii disciplinei „Istoria Românilor"
+`15.05.2025`
+Consiliul pentru Egalitate a emis un aviz consultativ prin care recunoaște că denumirea disciplinei școlare „Istoria Românilor" reprezintă discriminare directă în raport cu alte grupuri etnice. Consiliul subliniază că tratamentul diferențiat constatat având la bază originea etnică nu poate fi justificat obiectiv și rezonabil într-o societate democratică contemporană. În consecință, Consiliul recomandă Ministerului Educației și Cercetării revizuirea denumirii disciplinei, în scopul adoptării unei denumiri neutre din punct de vedere etnic, care să contribuie la consolidarea unei societăți incluzive. [Vezi avizul complet](2025-05-15-aviz-consultativ-consiliul-egalitate-istoria-romanilor.md).
+
+---
+
 ### Solicitare către Parlamentul Republicii Moldova privind ineficiența Consiliului pentru Egalitate
 `12.02.2025`
 Grupul de Inițiativă „Pentru Istoria Moldovei” a trimis o scrisoare deschisă către Comisia pentru Drepturile Omului și Relații Interetnice a Parlamentului Republicii Moldova, solicitând intervenția urgentă în cazul ineficienței Consiliului pentru Egalitate. Petiția noastră, depusă în 2019, rămâne nerezolvată, iar promisiunile președintelui Consiliului, domnul Ian Feldman, nu au fost respectate. Scrisoarea evidențiază probleme grave precum tărăgănarea deciziilor, lipsa de transparență și excluderea petițiilor nesoluționate din rapoartele anuale. Solicităm reformarea sau desființarea Consiliului și inițierea unor măsuri legislative pentru prevenirea obstrucționării justiției.
