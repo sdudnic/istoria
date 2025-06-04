@@ -9,7 +9,7 @@ Textele următoare de bază sunt disponibile:
 ## Noutăți
 ### Consiliul pentru Egalitate recunoaște caracterul discriminator al denumirii disciplinei „Istoria Românilor"
 `15.05.2025`
-Consiliul pentru Egalitate a emis un aviz consultativ prin care recunoaște că denumirea disciplinei școlare „Istoria Românilor" reprezintă discriminare directă în raport cu alte grupuri etnice. Consiliul subliniază că tratamentul diferențiat constatat având la bază originea etnică nu poate fi justificat obiectiv și rezonabil într-o societate democratică contemporană. În consecință, Consiliul recomandă Ministerului Educației și Cercetării revizuirea denumirii disciplinei, în scopul adoptării unei denumiri neutre din punct de vedere etnic, care să contribuie la consolidarea unei societăți incluzive. [Vezi avizul complet](2025-05-15-aviz-consultativ-consiliul-egalitate-istoria-romanilor.md).
+Consiliul pentru Egalitate a emis un aviz consultativ prin care recunoaște că denumirea disciplinei școlare ***„Istoria Românilor" reprezintă discriminare directă*** în raport cu alte grupuri etnice. Consiliul subliniază că tratamentul diferențiat constatat având la bază originea etnică nu poate fi justificat obiectiv și rezonabil într-o societate democratică contemporană. În consecință, Consiliul recomandă Ministerului Educației și Cercetării revizuirea denumirii disciplinei, în scopul adoptării unei denumiri neutre din punct de vedere etnic, care să contribuie la consolidarea unei societăți incluzive. [Vezi avizul complet](2025-05-15-aviz-consultativ-consiliul-egalitate-istoria-romanilor.md).
 
 ---
 
