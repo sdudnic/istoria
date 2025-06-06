@@ -57,10 +57,10 @@ Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociolog
 - Această autoidentificare etnică și lingvistică este un fapt demografic obiectiv, nu o interpretare sociologică
 
 2. **Utilizarea tendențioasă a Etnobarometrului 2020**:
-- Sondajul este complet irelevant pentru tema denumirii obiectului de studiu al istoriei
-- Este folosit eronat pentru a sugera că identitatea moldovenească ar fi doar civică, ignorând dimensiunea sa etnică
-- Nu conține date comparative despre percepția etnonimului "român" care ar putea susține teoria dlui Coroi despre "poporul român comun"
-- Nu include nicio informație despre preferințele educaționale ale populației în raport cu denumirile etnice
+- Sondajul nu doar ca este irelevant pentru tema denumirii obiectului de studiu a istoriei, insa si
+- Este folosit eronat pentru a sugera că identitatea moldovenească ar fi doar civică, nu și etnică
+- Nu conține date despre asociatiile similare a etnonimului "român", pentru a argumenta teoria dlui Coroi despre poporul "român comun"
+- Nu conține date despre preferințele educaționale ale populației in legatura cu etnonimul dat
 
 3. **Ignorarea datelor relevante și recente**:
 În schimb, avem un sondaj sociologic direct și relevant realizat de iData în martie 2025, care a întrebat explicit cetățenii: „Care dintre următoarele denumiri considerați că ar fi cea mai potrivită pentru obiectul de studiu care tratează istoria națională în școli?"
