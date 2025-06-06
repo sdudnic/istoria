@@ -46,7 +46,7 @@ Este inacceptabil ca într-un document oficial să se afirme că „moldovenii s
 - nu ține de competența legală a Avocatului Poporului;
 - încalcă principiul suveranității și identității moldovenești prevăzut în Constituție;
 - încalcă suveranitatea și identitatea moldovenească garantate constituțional și reprezintă o poziție politică incompatibilă cu rolul Ombudsmanului;
-- este ofensatoare într-un stat în care, conform recensământului din 2014, doar 7,9% dintre cetățeni se declară români;
+- este ofensatoare într-un stat în care, conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
 - reflectă o poziționare ideologică, nu legală, inadmisibilă pentru o autoritate independentă politică, incompatibilă cu rolul Ombudsmanului.
 
 ### Utilizarea eronată a datelor din Etnobarometrul 2020
