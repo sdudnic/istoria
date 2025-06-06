@@ -1,12 +1,16 @@
 ---
 layout: page
 title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentru Drepturile Copilului
-style: |
-  body {
-    font-family: Arial, sans-serif;
-    font-size: 10pt;
-  }
 ---
+
+<style>
+  .content-wrapper {
+    font-family: Arial, sans-serif !important;
+    font-size: 10pt !important;
+  }
+</style>
+
+<div class="content-wrapper">
 
 [← Înapoi la pagina principală](index.md)
 
@@ -86,3 +90,5 @@ Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră 
 
 Cu respect,  
 Grupul de Inițiativă „Pentru Istoria Moldovei"
+
+</div>
