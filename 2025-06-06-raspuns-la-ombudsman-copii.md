@@ -41,26 +41,29 @@ Vă mulțumim pentru răspunsul transmis în numele domnului Vasile Coroi, Avoca
 - Cererea noastră vizează discriminarea etnică prin denumirea obiectului obligatoriu „Istoria Românilor și Universală", impus tuturor elevilor.
 - Răspunsul primit evită analiza acestei acuzații, transferând responsabilitatea la Ministerul Educației și criticând avizul consultativ al Consiliului pentru Egalitate din 15 mai 2025, care confirmă discriminarea directă.
 
-### Afirmații ideologice neconstituționale - incompatibilă cu funcția
+### Afirmații ideologice neconstituționale
 Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
-- nu ține de competența legală a Avocatului Poporului;
+- depășește în mod flagrant competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională;
 - încalcă principiul suveranității și identității moldovenești prevăzut în Constituție;
-- încalcă suveranitatea și identitatea moldovenească garantate constituțional și reprezintă o poziție politică incompatibilă cu rolul Ombudsmanului;
-- este ofensatoare într-un stat în care, conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
-- reflectă o poziționare ideologică, nu legală, inadmisibilă pentru o autoritate independentă politică, incompatibilă cu rolul Ombudsmanului.
+- este profund ofensatoare pentru populația Republicii Moldova, unde conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
+- reprezintă o poziționare pur ideologică, incompatibilă cu rolul unei autorități independente care trebuie să protejeze drepturile tuturor cetățenilor, indiferent de identitatea lor etnică.
 
-### Utilizarea eronată a datelor din Etnobarometrul 2020
-- Utilizarea sondajului sociologic pentru a justifica o diluare a identității etnice moldovenești este metodologic incorectă și irelevantă pentru cazul prezentat.
-- Cererea noastră nu invocă termenul „moldovean" ca etnie, ci contestă impunerea termenului „român" asupra tuturor elevilor într-un stat multietnic.
-- Asocierea termenului "moldovean" cu locul de trai sau cetățenie nu este contradictoriu cu o eventuală asociere a sa cu propria identitate etnică, la fel cum nu avem date că termenul de "român" se asociază sau nu la populație cu apartenența sa etnică, și rămâne doar în opinia și viziunea subiectivă a lui Coroi și nu poate fi utilizată ca argument obiectiv.
+### Manipularea datelor despre identitatea națională
+Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociologice și demografice:
 
-### Manipularea surselor: Etnobarometrul 2020 vs. sondajul iData 2025
-În răspunsul oficial se invocă Etnobarometrul Moldova 2020, care analizează autoidentificarea civică a populației. Această referință este:
-- irelevantă pentru tema denumirii obiectului de studiu;
-- folosită eronat pentru a sugera că identitatea moldovenească nu are valoare etnică;
-- complet lipsită de date privind percepția educațională.
+1. **Ignorarea datelor oficiale ale recensământului**:
+- Recensământul din 2024, spre deosebire de Etnobarometru, a întrebat explicit despre etnie, fiind sursa oficială primară în această privință
+- Rezultatele arată că majoritatea populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
+- Această autoidentificare etnică și lingvistică este un fapt demografic obiectiv, nu o interpretare sociologică
 
-În schimb, avem un sondaj sociologic recent, direct și relevant realizat de iData în martie 2025, care a întrebat explicit cetățenii: „Care dintre următoarele denumiri considerați că ar fi cea mai potrivită pentru obiectul de studiu care tratează istoria națională în școli?"
+2. **Utilizarea tendențioasă a Etnobarometrului 2020**:
+- Sondajul este complet irelevant pentru tema denumirii obiectului de studiu al istoriei
+- Este folosit eronat pentru a sugera că identitatea moldovenească ar fi doar civică, ignorând dimensiunea sa etnică
+- Nu conține date comparative despre percepția etnonimului "român" care ar putea susține teoria dlui Coroi despre "poporul român comun"
+- Nu include nicio informație despre preferințele educaționale ale populației în raport cu denumirile etnice
+
+3. **Ignorarea datelor relevante și recente**:
+În schimb, avem un sondaj sociologic direct și relevant realizat de iData în martie 2025, care a întrebat explicit cetățenii: „Care dintre următoarele denumiri considerați că ar fi cea mai potrivită pentru obiectul de studiu care tratează istoria națională în școli?"
 
 Rezultatele sunt clare și concludente:
 
