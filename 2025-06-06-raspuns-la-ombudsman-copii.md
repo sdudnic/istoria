@@ -64,7 +64,10 @@ Este inacceptabil ca într-un document oficial să se afirme că „moldovenii s
 
 Rezultatele sunt clare și concludente:
 
-![Sondaj iData martie 2025 privind denumirea obiectului de istorie](barometru-2025-istoria.png)
+<div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<img width="250" src="assets/barometru-2025-istoria.png" alt="Sondaj iData martie 2025 privind denumirea obiectului de istorie">
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Sursă: iData, martie 2025</div>
+</div>
 
 După cum se poate vedea, 46,7% dintre cetățeni au optat pentru denumirea „Istoria Moldovei", în timp ce doar 23,6% au susținut denumirea „Istoria Românilor". Acest sondaj recent și reprezentativ pentru Republica Moldova demonstrează clar preferința populației pentru o denumire neutră și incluzivă a disciplinei.
 
