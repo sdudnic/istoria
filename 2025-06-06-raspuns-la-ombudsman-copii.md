@@ -54,6 +54,22 @@ Este inacceptabil ca într-un document oficial să se afirme că „moldovenii s
 - Cererea noastră nu invocă termenul „moldovean" ca etnie, ci contestă impunerea termenului „român" asupra tuturor elevilor într-un stat multietnic.
 - Asocierea termenului "moldovean" cu locul de trai sau cetățenie nu este contradictoriu cu o eventuală asociere a sa cu propria identitate etnică, la fel cum nu avem date că termenul de "român" se asociază sau nu la populație cu apartenența sa etnică, și rămâne doar în opinia și viziunea subiectivă a lui Coroi și nu poate fi utilizată ca argument obiectiv.
 
+### Manipularea surselor: Etnobarometrul 2020 vs. sondajul iData 2025
+În răspunsul oficial se invocă Etnobarometrul Moldova 2020, care analizează autoidentificarea civică a populației. Această referință este:
+- irelevantă pentru tema denumirii obiectului de studiu;
+- folosită eronat pentru a sugera că identitatea moldovenească nu are valoare etnică;
+- complet lipsită de date privind percepția educațională.
+
+În schimb, avem un sondaj sociologic recent, direct și relevant realizat de iData în martie 2025, care a întrebat explicit cetățenii: „Care dintre următoarele denumiri considerați că ar fi cea mai potrivită pentru obiectul de studiu care tratează istoria națională în școli?"
+
+Rezultatele sunt clare și concludente:
+
+![Sondaj iData martie 2025 privind denumirea obiectului de istorie](barometru-2025-istoria.png)
+
+După cum se poate vedea, 46,7% dintre cetățeni au optat pentru denumirea „Istoria Moldovei", în timp ce doar 23,6% au susținut denumirea „Istoria Românilor". Acest sondaj recent și reprezentativ pentru Republica Moldova demonstrează clar preferința populației pentru o denumire neutră și incluzivă a disciplinei.
+
+Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră complet o sursă concretă, recentă și reprezentativă pentru exact subiectul petiției noastre.
+
 ### Denumirea „Istoria Românilor și Universală" și segregarea simbolică
 - Structura actuală a denumirii induce o segregare conceptuală, opunând noțiunile geografice între istoria națională unei istoria mondială („românii" vs "univers") a restului lumii.
 - „Denumirea Istoria românilor și universală fuzionează două dimensiuni istorice distincte, sugerând că istoria românilor este sinonimă cu cea națională", și deci că românii sunt unicii care reprezintă națiunea moldovenească, ceea ce este discriminare prin evidențiere într-un stat multietnic.
