@@ -1,9 +1,16 @@
 ---
 layout: page
 title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentru Drepturile Copilului
+style: |
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 10pt;
+  }
 ---
 
-## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
+[← Înapoi la pagina principală](index.md)
+
+## [DRAFT] Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
 
 <iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
 
