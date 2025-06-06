@@ -24,7 +24,10 @@ Vă mulțumim pentru răspunsul transmis în numele domnului Vasile Coroi, Avoca
 
 ### Precizări privind data și obiectul cererii
 - Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în acte oficiale.
-- Cererea inițială nu făcea referire la denumirea limbii române sau moldovenești. Această temă a fost introdusă artificial în răspunsul semnat de dl Coroi.
+- Cererea inițială nu făcea nicio referire la problematica limbii. Dl Coroi a introdus artificial această temă în răspunsul său, pentru a devia de la subiectul real al petiției. Este important de subliniat:
+  - În timp ce în Republicia Moldova există o limbă, oficială, unică și reglementată legal pentru învățământ,
+  - Identitatea etnică este o chestiune subiectivă, unde etnia română, ca de altfel și celelalte etnii, nu are statut oficial, unic sau nici măcar majoritar.
+- Încercarea de a corela problematica lingvistică cu cea etnică este o diversiune care evită esența petiției: discriminarea în denumirea obiectului școlar de istorie națională.
 
 ### Competența și responsabilitatea Avocatului Poporului
 - Decizia de acceptare spre examinare emisă pe 17 ianuarie 2025 aparține instituției Avocatului Poporului, sub semnătura domnului Panico. Astfel, transferul nejustificat al responsabilității către Avocatul Copilului este procedural incorect și contrazice decizia inițială.
