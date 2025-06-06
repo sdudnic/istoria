@@ -6,6 +6,16 @@ Găsiți aici:
 - [adresarea grupului de inițiativă la Consiliu](egalitate-md.md)l pentru egalitate (cu traduceri): [en](egalitate-en.md), [fr](egalitate-fr.md), [ru](egalitate-ru.md)
 
 ## Noutăți
+### Răspunsul Avocatului Poporului pentru Drepturile Copilului și replica noastră
+`06.06.2025`
+Avocatul Poporului pentru Drepturile Copilului a transmis un răspuns oficial la petiția noastră privind caracterul discriminator al denumirii disciplinei „Istoria Românilor". În răspuns, Avocatul Poporului susține că denumirea completă a disciplinei este de fapt „Istoria românilor și universală" și că termenul „universală" include, prin definiție, toate celelalte etnii. Ombudsmanul face referire la Etnobarometrul Moldova — 2020 privind auto-identificarea civică și la Decizia Curții Constituționale din 5 decembrie 2013 despre prevalența Declarației de Independență care consacră denumirea „limba română". De asemenea, menționează că raportul ECRI din iulie 2024 privind al șaselea ciclu de monitorizare a Republicii Moldova nu include nicio referire la încălcarea drepturilor minorităților etnice prin denumirea sau conținutul acestei discipline.
+
+Grupul de Inițiativă a elaborat un [răspuns detaliat](2025-06-06-raspuns-la-ombudsman-copii.md) prin care solicită revocarea deciziei de încetare a examinării cererii, evidențiind inconsecvențe procedurale și de fond în răspunsul primit.
+
+<iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="300"></iframe>
+
+---
+
 ### Consiliul pentru Egalitate recunoaște caracterul discriminator al denumirii disciplinei „Istoria Românilor"
 `15.05.2025`
 Consiliul pentru Egalitate a emis un aviz consultativ prin care recunoaște că denumirea disciplinei școlare ***„Istoria Românilor" reprezintă discriminare directă*** în raport cu alte grupuri etnice. Consiliul subliniază că tratamentul diferențiat constatat având la bază originea etnică nu poate fi justificat obiectiv și rezonabil într-o societate democratică contemporană. În consecință, Consiliul recomandă Ministerului Educației și Cercetării revizuirea denumirii disciplinei, în scopul adoptării unei denumiri neutre din punct de vedere etnic, care să contribuie la consolidarea unei societăți incluzive. [Vezi avizul complet](2025-05-15-aviz-consultativ-consiliul-egalitate-istoria-romanilor.md).

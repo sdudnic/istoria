@@ -1,0 +1,62 @@
+---
+layout: page
+title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentru Drepturile Copilului
+---
+
+## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
+
+<iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
+
+## Răspunsul Grupului de Inițiativă „Pentru Istoria Moldovei"
+
+Către: Oficiul Avocatului Poporului al Republicii Moldova  
+În atenția domnului Ceslav Panico, Avocat al Poporului
+
+**Subiect: Precizări privind decizia de încetare a examinării cererii nr. 03-918/24 și solicitarea reluării procedurii**
+
+Stimate domnule Panico,
+
+Vă mulțumim pentru răspunsul transmis în numele domnului Vasile Coroi, Avocat al Poporului pentru Drepturile Copilului, privind cererea depusă de noi la data de 30 decembrie 2024 (înregistrată cu nr. 03-918/24). Totuși, dorim să evidențiem o serie de inconsecvențe și nereguli grave de fond și procedură care justifică reluarea examinării cauzei.
+
+### Precizări privind data și obiectul cererii
+- Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în acte oficiale.
+- Cererea inițială nu făcea referire la denumirea limbii române sau moldovenești. Această temă a fost introdusă artificial în răspunsul semnat de dl Coroi.
+
+### Competența și responsabilitatea Avocatului Poporului
+- Decizia de acceptare spre examinare emisă pe 17 ianuarie 2025 aparține instituției Avocatului Poporului, sub semnătura domnului Panico. Astfel, transferul nejustificat al responsabilității către Avocatul Copilului este procedural incorect și contrazice decizia inițială.
+- În intervalul de aproape trei luni dintre acceptarea cererii (17 ianuarie 2025) și redirecționarea către Avocatul Copilului (2 aprilie 2025), Avocatul Poporului a avut suficient timp pentru analiză și emiterea unei opinii proprii.
+
+### Contradicții în deciziile emise
+- Decizia inițială de acceptare a cererii confirma admisibilitatea și competența Avocatului Poporului în examinarea cauzei (decizia nr. 03-918/24-75 din 17 ianuarie 2025).
+- Ulterior, decizia Avocatului Copilului de încetare a examinării pe motiv de competență contrazice clar poziția inițială a instituției dumneavoastră.
+
+### Eschivarea de la analiza discriminării
+- Cererea noastră vizează discriminarea etnică prin denumirea obiectului obligatoriu „Istoria Românilor și Universală", impus tuturor elevilor.
+- Răspunsul primit evită analiza acestei acuzații, transferând responsabilitatea la Ministerul Educației și criticând avizul consultativ al Consiliului pentru Egalitate din 15 mai 2025, care confirmă discriminarea directă.
+
+### Afirmații ideologice neconstituționale - incompatibilă cu funcția
+Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
+- nu ține de competența legală a Avocatului Poporului;
+- încalcă principiul suveranității și identității moldovenești prevăzut în Constituție;
+- încalcă suveranitatea și identitatea moldovenească garantate constituțional și reprezintă o poziție politică incompatibilă cu rolul Ombudsmanului;
+- este ofensatoare într-un stat în care, conform recensământului din 2014, doar 7,9% dintre cetățeni se declară români;
+- reflectă o poziționare ideologică, nu legală, inadmisibilă pentru o autoritate independentă politică, incompatibilă cu rolul Ombudsmanului.
+
+### Utilizarea eronată a datelor din Etnobarometrul 2020
+- Utilizarea sondajului sociologic pentru a justifica o diluare a identității etnice moldovenești este metodologic incorectă și irelevantă pentru cazul prezentat.
+- Cererea noastră nu invocă termenul „moldovean" ca etnie, ci contestă impunerea termenului „român" asupra tuturor elevilor într-un stat multietnic.
+- Asocierea termenului "moldovean" cu locul de trai sau cetățenie nu este contradictoriu cu o eventuală asociere a sa cu propria identitate etnică, la fel cum nu avem date că termenul de "român" se asociază sau nu la populație cu apartenența sa etnică, și rămâne doar în opinia și viziunea subiectivă a lui Coroi și nu poate fi utilizată ca argument obiectiv.
+
+### Denumirea „Istoria Românilor și Universală" și segregarea simbolică
+- Structura actuală a denumirii induce o segregare conceptuală, opunând noțiunile geografice între istoria națională unei istoria mondială („românii" vs "univers") a restului lumii.
+- „Denumirea Istoria românilor și universală fuzionează două dimensiuni istorice distincte, sugerând că istoria românilor este sinonimă cu cea națională", și deci că românii sunt unicii care reprezintă națiunea moldovenească, ceea ce este discriminare prin evidențiere într-un stat multietnic.
+
+### Solicitări finale:
+1. Revocarea deciziei de încetare a examinării cererii nr. 03-918/24.
+2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, în conformitate cu decizia de acceptare inițială.
+3. Emiterea unei opinii oficiale și profesioniste privind compatibilitatea denumirii obiectului „Istoria Românilor și Universală" cu Constituția și convențiile internaționale la care Moldova este parte.
+
+În lipsa soluționării transparente și conforme cu normele legale, vom înainta cazul instituțiilor internaționale competente (ECRI, ENOC, UNESCO, OHCHR, instituții UE).
+
+Cu respect,  
+Grupul de Inițiativă „Pentru Istoria Moldovei"
