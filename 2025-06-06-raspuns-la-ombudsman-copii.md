@@ -44,7 +44,9 @@ Vă mulțumim pentru răspunsul transmis în numele domnului Vasile Coroi, Avoca
 ### Afirmații ideologice neconstituționale
 Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
 - depășește în mod flagrant competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională;
-- încalcă principiul suveranității și identității moldovenești prevăzut în Constituție;
+- contravine direct Preambulului Constituției Republicii Moldova, care recunoaște explicit moldovenii ca grup etnic distinct și constitutiv al statului:
+  > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi etnic al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de altă origine etnică, care împreună cu moldovenii constituie poporul Republicii Moldova"*
+- încalcă principiul suveranității și identității moldovenești prevăzut în textul fundamental al țării;
 - este profund ofensatoare pentru populația Republicii Moldova, unde conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
 - reprezintă o poziționare pur ideologică, incompatibilă cu rolul unei autorități independente care trebuie să protejeze drepturile tuturor cetățenilor, indiferent de identitatea lor etnică.
 
@@ -52,9 +54,20 @@ Este inacceptabil ca într-un document oficial să se afirme că „moldovenii s
 Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociologice și demografice:
 
 1. **Ignorarea datelor oficiale ale recensământului**:
-- Recensământul din 2024, spre deosebire de Etnobarometru, a întrebat explicit despre etnie, fiind sursa oficială primară în această privință
-- Rezultatele arată că majoritatea populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
-- Această autoidentificare etnică și lingvistică este un fapt demografic obiectiv, nu o interpretare sociologică
+- Recensământul din 2024, spre deosebire de Etnobarometru, a întrebat explicit despre etnie (și nu despre asocieri civice), fiind sursa oficială primară în această privință 
+- Formularul recensământului conținea în mod specific întrebarea despre „etnie", solicitând cetățenilor să se autoidentifice din perspectivă etnică
+- Rezultatele arată că majoritatea covârșitoare a populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
+
+<div style="text-align: center; margin: 15px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<img width="350" src="assets/statistica-etnii.png" alt="Distribuția pe etnii conform recensământului din 2024">
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Distribuția pe etnii (din totalul de persoane care au declarat etnia)</div>
+</div>
+
+- Această autoidentificare etnică este un fapt demografic obiectiv, nu o interpretare sociologică
+- Nu există niciun studiu științific care să demonstreze că populația moldovenească s-ar autoidentifica, declara sau asocia în mod majoritar sau semnificativ cu "românii"
+- Toate recensămintele istorice, cu excepția celui din 1930 (unde administrația României a înlocuit sistematic mențiunile de "moldoveni" din declarațiile cetățenilor cu "români"), au indicat prezența majorității etnice moldovenești
+- Această continuitate demografică se constată inclusiv înaintea perioadei sovietice, contrazicând narativul eronat că identitatea moldovenească ar fi o "invenție sovietică"
+- Afirmațiile despre "poporul român comun" aparțin unor elemente minoritare din elita politică aflată astăzi la conducere și nu reflectă realitatea demografică și istorică a Republicii Moldova
 
 2. **Utilizarea tendențioasă a Etnobarometrului 2020**:
 - Sondajul nu doar ca este irelevant pentru tema denumirii obiectului de studiu a istoriei, insa si
