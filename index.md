@@ -6,6 +6,14 @@ Găsiți aici:
 - [adresarea grupului de inițiativă la Consiliu](egalitate-md.md)l pentru egalitate (cu traduceri): [en](egalitate-en.md), [fr](egalitate-fr.md), [ru](egalitate-ru.md)
 
 ## Noutăți
+### Despre aplicarea Codului Administrativ la Avocatul Poporului
+`08.06.2025`
+Grupul de Inițiativă a transmis un raspuns către Avocatul Poporului pentru Drepturile Copilului în care **contestă categoric afirmația acestuia că instituția Ombudsmanului nu ar fi subiect al prevederilor Codului administrativ**. Documentul argumentează juridic că această interpretare eronată le-ar permite, în mod nejustificat, să analizeze petițiile cetățenilor fără niciun termen limită. Scrisoarea clarifică următoarele aspecte esențiale: (1) Avocatul Poporului, ca autoritate publică, este în mod clar subiect al raporturilor de drept administrativ; (2) instituția are obligația legală de a respecta termenele stricte prevăzute de Codul administrativ pentru examinarea petițiilor (30 de zile, cu posibilitatea prelungirii justificate până la maximum 90 de zile); (3) o interpretare contrară contravine principiilor transparenței și bunei administrări.
+
+<iframe src="./assets/2025_06_08-Istoria_Raspuns_Avocatul_Poporului_06_06_2025.pdf#toolbar=0" width="100%" height="300"></iframe>
+
+---
+
 ### Răspunsul Avocatului Poporului pentru Drepturile Copilului și replica noastră
 `06.06.2025`
 Avocatul Poporului pentru Drepturile Copilului a transmis un răspuns oficial la petiția noastră privind caracterul discriminator al denumirii disciplinei „Istoria Românilor". În răspuns, Avocatul Poporului susține că denumirea completă a disciplinei este de fapt „Istoria românilor și universală" și că termenul „universală" include, prin definiție, toate celelalte etnii. Ombudsmanul face referire la Etnobarometrul Moldova — 2020 privind auto-identificarea civică și la Decizia Curții Constituționale din 5 decembrie 2013 despre prevalența Declarației de Independență care consacră denumirea „limba română". De asemenea, menționează că raportul ECRI din iulie 2024 privind al șaselea ciclu de monitorizare a Republicii Moldova nu include nicio referire la încălcarea drepturilor minorităților etnice prin denumirea sau conținutul acestei discipline.

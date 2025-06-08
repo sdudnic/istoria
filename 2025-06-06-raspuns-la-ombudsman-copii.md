@@ -20,7 +20,7 @@ Către: Oficiul Avocatului Poporului al Republicii Moldova
 
 Stimate domnule Panico,
 
-Vă mulțumim pentru răspunsul transmis în numele domnului Vasile Coroi, Avocat al Poporului pentru Drepturile Copilului, privind cererea depusă de noi la data de 30 decembrie 2024 (înregistrată cu nr. 03-918/24). Totuși, dorim să evidențiem o serie de inconsecvențe și nereguli grave de fond și procedură care justifică reluarea examinării cauzei.
+Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Poporului pentru Drepturile Copilului, privind cererea noastră depusă la data de 30 decembrie 2024 (înregistrată cu nr. 03-918/24). Având în vedere că subiectul petiției nu ține atât de drepturile copilului per se, ci de determinarea existenței discriminării în denumirea "Istoria Românilor" promovată de Guvernul Republicii Moldova prin intermediul Ministerului Educației și Cercetării (denumit în continuare "Ministerul Educației" sau "Minister"), ne adresăm acum către dumneavoastră pentru a expune o serie de inconsecvențe și nereguli grave de fond și procedură care justifică reluarea examinării cauzei de către Avocatul Poporului.
 
 ### Precizări privind data și obiectul cererii
 - Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în acte oficiale.
@@ -95,8 +95,9 @@ Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră 
 
 ### Solicitări finale:
 1. Revocarea deciziei de încetare a examinării cererii nr. 03-918/24.
-2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, în conformitate cu decizia de acceptare inițială.
-3. Emiterea unei opinii oficiale și profesioniste privind compatibilitatea denumirii obiectului „Istoria Românilor și Universală" cu Constituția și convențiile internaționale la care Moldova este parte.
+2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, în conformitate cu decizia de acceptare inițială din 17 ianuarie 2025.
+3. Examinarea personală a cazului de către dumneavoastră, domnule Ceslav Panico, în calitate de Avocat al Poporului, având în vedere gravitatea problemei și argumentele expuse în prezenta adresare.
+4. Emiterea unei opinii oficiale și profesioniste din partea Avocatului Poporului privind compatibilitatea denumirii obiectului „Istoria Românilor și Universală" cu Constituția Republicii Moldova și cu convențiile internaționale la care țara noastră este parte.
 
 În lipsa soluționării transparente și conforme cu normele legale, vom înainta cazul instituțiilor internaționale competente (ECRI, ENOC, UNESCO, OHCHR, instituții UE).
 
