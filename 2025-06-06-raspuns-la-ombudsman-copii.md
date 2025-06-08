@@ -97,7 +97,7 @@ Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră 
 
 Domnul Coroi afirmă că „Mai mult decât atât, nicio mențiune privind încălcarea drepturilor minorităţilor etnice prin intermediul denumirii sau conținutului disciplinei 'istoria românilor și universală' nu a fost inclusă în Raportul privind al șaselea ciclu de monitorizare a Republicii Moldova al ECRI, adoptat la 2 iulie 2024."
 
-Această afirmație ignoră un precedent important și relevant: **În al treilea raport despre România al ECRI (Comisia Europeană împotriva Rasismului și Intoleranței), adoptat pe 24 iunie 2005, se notează explicit (pag. 81)**:
+Această afirmație ignoră un precedent important și relevant: **În al treilea raport despre România al ECRI, adoptat pe 24 iunie 2005, se notează explicit (pag. 81)**:
 
 > "ECRI notează că în ciuda măsurilor mai sus-menționate, pe care le întâmpină cu bucurie, rămân multe lucruri de făcut în domeniul educației. Organizații nonguvernamentale încă deplâng faptul că manualele școlare românești conțin stereotipuri și prejudecăți despre grupurile minoritare. Unele manuale, de exemplu, continuă să descrie sosirea în România a unor 'hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare', iar maghiarii sunt uneori descriși ca străini care au ocupat Transilvania. **ECRI mai notează că numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României'.**"
 
