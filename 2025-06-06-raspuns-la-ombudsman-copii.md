@@ -25,7 +25,7 @@ Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Pop
 ### Precizări privind data și obiectul cererii
 - Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în acte oficiale.
 - Cererea inițială nu făcea nicio referire la problematica limbii. Dl Coroi a introdus artificial această temă în răspunsul său, pentru a devia de la subiectul real al petiției. Este important de subliniat:
-  - În timp ce în Republicia Moldova există o limbă, oficială, unică și reglementată legal pentru învățământ,
+  - În timp ce în Republica Moldova există o limbă, oficială, unică și reglementată legal pentru învățământ,
   - Identitatea etnică este o chestiune subiectivă, unde etnia română, ca de altfel și celelalte etnii, nu are statut oficial, unic sau nici măcar majoritar.
 - Încercarea de a corela problematica lingvistică cu cea etnică este o diversiune care evită esența petiției: discriminarea în denumirea obiectului școlar de istorie națională.
 
@@ -45,7 +45,7 @@ Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Pop
 Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
 - depășește în mod flagrant competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională;
 - contravine direct Preambulului Constituției Republicii Moldova, care recunoaște explicit moldovenii ca grup etnic distinct și constitutiv al statului:
-  > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi etnic al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de altă origine etnică, care împreună cu moldovenii constituie poporul Republicii Moldova"*
+  > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi ***etnic*** al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de altă ***origine etnică***, care împreună cu ***moldovenii*** constituie poporul Republicii Moldova"*
 - încalcă principiul suveranității și identității moldovenești prevăzut în textul fundamental al țării;
 - este profund ofensatoare pentru populația Republicii Moldova, unde conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
 - reprezintă o poziționare pur ideologică, incompatibilă cu rolul unei autorități independente care trebuie să protejeze drepturile tuturor cetățenilor, indiferent de identitatea lor etnică.
@@ -93,6 +93,25 @@ Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră 
 - Structura actuală a denumirii induce o segregare conceptuală, opunând noțiunile geografice între istoria națională unei istoria mondială („românii" vs "univers") a restului lumii.
 - „Denumirea Istoria românilor și universală fuzionează două dimensiuni istorice distincte, sugerând că istoria românilor este sinonimă cu cea națională", și deci că românii sunt unicii care reprezintă națiunea moldovenească, ceea ce este discriminare prin evidențiere într-un stat multietnic.
 
+### Referitor la afirmația ECRI
+
+Domnul Coroi afirmă că „Mai mult decât atât, nicio mențiune privind încălcarea drepturilor minorităţilor etnice prin intermediul denumirii sau conținutului disciplinei 'istoria românilor și universală' nu a fost inclusă în Raportul privind al șaselea ciclu de monitorizare a Republicii Moldova al ECRI, adoptat la 2 iulie 2024."
+
+Această afirmație ignoră un precedent important și relevant: **În al treilea raport despre România al ECRI (Comisia Europeană împotriva Rasismului și Intoleranței), adoptat pe 24 iunie 2005, se notează explicit (pag. 81)**:
+
+> "ECRI notează că în ciuda măsurilor mai sus-menționate, pe care le întâmpină cu bucurie, rămân multe lucruri de făcut în domeniul educației. Organizații nonguvernamentale încă deplâng faptul că manualele școlare românești conțin stereotipuri și prejudecăți despre grupurile minoritare. Unele manuale, de exemplu, continuă să descrie sosirea în România a unor 'hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare', iar maghiarii sunt uneori descriși ca străini care au ocupat Transilvania. **ECRI mai notează că numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României'.**"
+
+Ministerul Educației și Cercetării din România a răspuns acestor observații ale ECRI după cum urmează:
+
+> "**Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie". Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor"**. În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
+
+Acest caz demonstrează clar că:
+1. ECRI a considerat problematică exact aceeași denumire etnică a cursului de istorie în România
+2. Autoritățile române au acceptat această observație și au luat măsuri pentru renunțarea la denumirea etnică
+3. Există un precedent clar al ECRI pe această chestiune, aplicabil și situației din Republica Moldova
+
+Absența unei mențiuni similare în raportul pe Republica Moldova nu neagă principiul deja stabilit de ECRI în raportul pe România. Am solicitat oficial clarificări de la ECRI prin corespondența din decembrie 2024 privind această inconsecvență între rapoartele pentru România și Republica Moldova, și vom insista să obținem un răspuns oficial. Indiferent de explicația pe care ECRI o va oferi pentru această omisiune, argumentele juridice ale petiției noastre rămân valide.
+
 ### Solicitări finale:
 1. Revocarea deciziei de încetare a examinării cererii nr. 03-918/24.
 2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, în conformitate cu decizia de acceptare inițială din 17 ianuarie 2025.
@@ -104,3 +123,6 @@ Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră 
 Cu respect,  
 Grupul de Inițiativă „Pentru Istoria Moldovei"
 </div>
+
+
+TODO:
