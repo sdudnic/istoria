@@ -61,9 +61,9 @@ Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociolog
 
 - Mai mult, Figura 9 din același Etnobarometru (pag. 21) oferă date cruciale despre asocierea cu comunitatea etnică versus poporul moldovenesc:
 
-<div style="text-align: center; margin: 15px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
-<img width="350" src="assets/eurobarometru-fig-9.png" alt="Asociere cu comunitatea etnică vs poporul moldovenesc">
-<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Sursa: Etnobarometrul Republicii Moldova 2020, pagina 21</div>
+<div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<img width="500" src="assets/eurobarometru-fig-9.png" alt="Asociere cu comunitatea etnică vs poporul moldovenesc">
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.1 Sursa: Etnobarometrul Republicii Moldova 2020, pagina 21</div>
 </div>
 
 - Autorii Etnobarometrului arată explicit că „populația etnică majoritară moldovenească" se asociază mai puternic cu propria etnie decât orice altă naționalitate: 40% din etnicii moldoveni consideră etnia proprie („moldovenească") mai apropiată decât „poporul moldovenesc", în timp ce doar 24% dintre etnicii români își consideră etnia proprie („română") mai apropiată decât „poporul moldovenesc".
@@ -77,9 +77,9 @@ Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociolog
 - Formularul recensământului conținea în mod specific întrebarea despre „etnie", solicitând cetățenilor să se autoidentifice din perspectivă etnică
 - Rezultatele arată că majoritatea covârșitoare a populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
 
-<div style="text-align: center; margin: 15px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="350" src="assets/statistica-etnii.png" alt="Distribuția pe etnii conform recensământului din 2024">
-<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Distribuția pe etnii (din totalul de persoane care au declarat etnia)</div>
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.2 Distribuția pe etnii (din totalul de persoane care au declarat etnia)</div>
 </div>
 
 - Această autoidentificare etnică este un fapt demografic obiectiv, nu o interpretare sociologică
@@ -101,7 +101,7 @@ Rezultatele sunt clare și concludente:
 
 <div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="250" src="assets/barometru-2025-istoria.png" alt="Sondaj iData martie 2025 privind denumirea obiectului de istorie">
-<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Sursă: iData, martie 2025</div>
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.3 Sursă: iData, martie 2025</div>
 </div>
 
 După cum se poate vedea, 46,7% dintre cetățeni au optat pentru denumirea „Istoria Moldovei", în timp ce doar 23,6% au susținut denumirea „Istoria Românilor". Acest sondaj recent și reprezentativ pentru Republica Moldova demonstrează clar preferința populației pentru o denumire neutră și incluzivă a disciplinei.
