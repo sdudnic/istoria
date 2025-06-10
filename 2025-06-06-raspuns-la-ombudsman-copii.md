@@ -7,9 +7,11 @@ title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentr
 
 [← Înapoi la pagina principală](index.md)
 
-## [DRAFT] Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
+## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
 
 <iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
+
+Mai jos prezentăm răspunsul nostru la decizia Avocatului Poporului pentru Drepturile Copilului privind încetarea examinării cererii.
 
 ## Răspunsul Grupului de Inițiativă „Pentru Istoria Moldovei"
 
@@ -25,8 +27,9 @@ Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Pop
 ### Precizări privind data și obiectul cererii
 - Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în scrisoare.
 - Cererea inițială nu făcea nicio referire la problematica limbii. Dl Coroi a introdus artificial această temă în răspunsul său, pentru a devia de la subiectul real al petiției. Este important de subliniat:
-  - În timp ce în Republica Moldova există o limbă, oficială, unică și reglementată legal pentru învățământ,
-  - Identitatea etnică este o chestiune subiectivă, unde etnia română, ca de altfel și celelalte etnii, nu are statut oficial, unic sau nici măcar majoritar.
+  - În timp ce în Republica Moldova există o limbă, oficială,
+  - Etnia română, ca de altfel și celelalte etnii, nu are statut oficial, unic sau nici măcar majoritar.
+  - Chiar și denumirea "Istoria Moldovenilor" ar fi discriminatorie, per definiție, dacă prin aceasta s-ar avea în vedere etnia moldovenească, și nu poporul moldovenesc cu toate componentele sale etnice.
 - Încercarea de a corela problematica lingvistică cu cea etnică este o diversiune care evită esența petiției: discriminarea etnică în denumirea obiectului școlar de istorie națională.
 
 ### Competența și responsabilitatea Avocatului Poporului
@@ -41,104 +44,155 @@ Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Pop
 - Cererea noastră vizează discriminarea etnică prin denumirea obiectului obligatoriu „Istoria Românilor și Universală", impus tuturor elevilor.
 - Răspunsul primit evită analiza acestei acuzații, transferând responsabilitatea la Ministerul Educației și criticând avizul consultativ al Consiliului pentru Egalitate din 15 mai 2025, care confirmă discriminarea directă.
 
+### Cadrul legal privind discriminarea
+
+Conform Legii nr. 121 din 25.05.2012 cu privire la asigurarea egalității [3]:
+
+> **discriminare** – orice deosebire, excludere, restricţie ori **preferinţă** în drepturi şi libertăţi a persoanei sau a unui grup de persoane, [...];
+>
+> **discriminare directă** – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră **mai puţin favorabilă** decît tratarea altei persoane într-o situaţie comparabilă;
+
+În cazul nostru:
+- Includerea etnonimului „românilor" în denumirea oficială a unei discipline obligatorii constituie o **preferință** pentru un grup etnic specific
+- Această evidențiere exclusivă în programa școlară creează o ierarhie simbolică între etnia română și celelalte etnii
+- Prezența termenului „universală" nu anulează caracterul discriminatoriu al evidențierii exclusive a unei singure etnii
+- Pentru a fi nediscriminatorie, denumirea ar trebui să evite orice referință etnică sau să includă toate etniile constitutive ale Republicii Moldova - un scenariu evident impracticabil
+
+Această preferință încalcă dreptul la o educație neutră din punct de vedere etnic într-un stat civic multietnic.
+
 ### Afirmații ideologice neconstituționale
-Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
-- depășește în mod flagrant competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională;
-- invocarea unei presupuse „realități istorice" privind identitatea etnică a moldovenilor este complet în afara mandatului și competenței profesionale ale Avocatului Poporului, care nu este istoric, etnolog sau referent în materie de „realități istorice";
-- contravine direct Preambulului Constituției Republicii Moldova, care recunoaște explicit moldovenii ca grup etnic distinct și constitutiv al statului:
-  > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi ***etnic*** al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de altă ***origine etnică***, care împreună cu ***moldovenii*** constituie poporul Republicii Moldova"*
-- încalcă principiul suveranității și identității moldovenești prevăzut în textul fundamental al țării;
-- este profund ofensatoare pentru populația Republicii Moldova, unde conform recensământului din 2024, doar 7,9% dintre cetățeni se declară români;
-- reprezintă o poziționare pur ideologică, incompatibilă cu rolul unei autorități independente care trebuie să protejeze drepturile tuturor cetățenilor, indiferent de identitatea lor etnică.
+
+Afirmația că „moldovenii sunt parte a poporului român" din documentul oficial:
+
+- Depășește competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională
+- Este în afara competenței profesionale a ombudsmanului, care nu are calificarea de istoric sau etnolog
+- Contravine Preambulului Constituției Republicii Moldova, care recunoaște explicit moldovenii ca grup etnic distinct:
+  > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi ***etnic*** al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de ***altă origine etnică, care împreună cu moldovenii constituie poporul*** Republicii Moldova"*
+- Ignoră datele demografice oficiale (recensământul 2024: doar 7,9% dintre cetățeni se declară români)
+- Reprezintă o poziționare ideologică incompatibilă cu rolul unei autorități care trebuie să protejeze drepturile tuturor cetățenilor
+- Este inacceptabilă și ofensatoare autorilor petiției, care fiind moldoveni etnici, resping cu toată fermitatea asemenea clișee de propagandă și etichetări impuse.
 
 ### Manipularea datelor despre identitatea națională
+
 Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociologice și demografice:
-
-1. **Interpretarea inadecvată a Etnobarometrului 2020**[^1]:
-- Figura 7 din Etnobarometru (pag. 20) prezintă răspunsuri la întrebarea: „În ce condiții o persoană se poate considera a fi parte a poporului moldovenesc?". Rezultatele arată că pentru toate etniile, criteriul principal este „a trăi în Republica Moldova", în timp ce „etnicitatea" apare pe ultimul loc (cu excepția romilor).
-- Aceste date demonstrează exact contrariul argumentelor dlui Coroi: pentru respondenți, conceptul de „popor moldovenesc" este în principal civic (bazat pe conviețuire într-un spațiu comun), nu etnic. O istorie națională ar trebui astfel să reflecte, conform acestui sondaj, în primul rând istoria oamenilor care „trăiesc în Republica Moldova", și doar în ultimul rând istoria unui anumit spațiu etnic („românesc", cum afirmă dl Avocat).
-- Ombudsmanul, fiind Avocatul Poporului, trebuie să reprezinte toți cetățenii Republicii Moldova, indiferent de etnie, nu să promoveze „adevărul istoric" al unei singure comunități etnice.
-
-- Mai mult, Figura 9 din același Etnobarometru (pag. 21) oferă date cruciale despre asocierea cu comunitatea etnică versus poporul moldovenesc:
-
 <div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="500" src="assets/eurobarometru-fig-9.png" alt="Asociere cu comunitatea etnică vs poporul moldovenesc">
 <div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.1 Sursa: Etnobarometrul Republicii Moldova 2020, pagina 21</div>
 </div>
 
-- Autorii Etnobarometrului arată explicit că „populația etnică majoritară moldovenească" se asociază mai puternic cu propria etnie decât orice altă naționalitate: 40% din etnicii moldoveni consideră etnia proprie („moldovenească") mai apropiată decât „poporul moldovenesc", în timp ce doar 24% dintre etnicii români își consideră etnia proprie („română") mai apropiată decât „poporul moldovenesc".
-- Aceste date relevă că moldovenii etnici țin mult mai mult la identitatea lor etnică specifică decât românii etnici, demonstrând încă o dată incoerența dintre percepția populară majoritară și cea a unor funcționari din aparatul administrativ care pretind a deține monopolul asupra „adevărului istoric".
+1. **Analiza Etnobarometrului 2020** [1]:
 
-- Suplimentar, Figura 2 de la pagina 17, care tratează explicit conceptul de „grup etnic", arată că majoritatea respondenților corelează etnia cu „originea părinților" (62%), „posedarea nativă a limbii" (53%) sau „locul de naștere" (38%), departe de criteriile de cetățenie (27%) sau loc de trai (26%).
-- Acest fapt confirmă că populația înțelege etnia ca fiind legată predominant de elemente înnăscute (originea părinților), nu de cele dobândite (cetățenie, loc de trai), validând astfel datele recensământului ca reflectând corect percepția generală despre etnie.
+- Figura 7 (pag. 20) demonstrează că pentru respondenți, conceptul de „popor moldovenesc" este preponderent civic, bazat pe „a trăi în Republica Moldova", în timp ce „etnicitatea" apare pe ultimul loc de pe listă.
+- Figura 9 (pag. 21) arată că „populația etnică majoritară moldovenească" se identifică mai puternic cu propria etnie (40%) decât o fac românii etnici (24%), demonstrând atașamentul mai puternic al moldovenilor față de identitatea etnică proprie.
+- Figura 2 (pag. 17) confirmă că populația înțelege etnia ca fiind legată mai mult de elemente înnăscute (originea părinților - 62%, limba nativă - 53%), si mai putin de cele dobândite (cetățenie - 27%, loc de trai - 26%).
+- Aceste date diminuează percepția conform căreia populația confundă între etnie și cetățenie (naționalitate), demonstrează că poziția personală a Avocatului Poporului pentru drepturile copiilor precum că „moldovenii sunt parte a poporului român" este o opinie speculativă nefondată pe cercetări sociologice, ba chiar în contradicție cu cele din urmă.
 
-2. **Ignorarea datelor oficiale ale recensământului**:
-- Recensământul din 2024, spre deosebire de Etnobarometru, a întrebat explicit despre etnie (și nu despre asocieri civice), fiind sursa oficială primară în această privință 
-- Formularul recensământului conținea în mod specific întrebarea despre „etnie", solicitând cetățenilor să se autoidentifice din perspectivă etnică
-- Rezultatele arată că majoritatea covârșitoare a populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
-
+2. **Datele oficiale ale recensământului**:
 <div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="350" src="assets/statistica-etnii.png" alt="Distribuția pe etnii conform recensământului din 2024">
 <div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.2 Distribuția pe etnii (din totalul de persoane care au declarat etnia)</div>
 </div>
 
-- Această autoidentificare etnică este un fapt demografic obiectiv, nu o interpretare sociologică
-- Nu există niciun studiu științific care să demonstreze că populația moldovenească s-ar autoidentifica, declara sau asocia în mod majoritar sau semnificativ cu "românii"
-- Toate recensămintele istorice, cu excepția celui din 1930 (unde administrația României a înlocuit sistematic mențiunile de "moldoveni" din declarațiile cetățenilor cu "români"), au indicat prezența majorității etnice moldovenești
-- Această continuitate demografică se constată inclusiv înaintea perioadei sovietice, contrazicând narativul eronat că identitatea moldovenească ar fi o "invenție sovietică"
-- Afirmațiile despre "poporul român comun" aparțin unor elemente minoritare din elita politică aflată astăzi la conducere, nu reflectă realitatea demografică și istorică a Republicii Moldova si constituie o dicriminatare prin excludere versus celelalte etniii constituiente ale poporului Republicii noastre. 
+- Recensământul din 2024 a întrebat direct despre etnie, arătând că 77,2% din populație se autoidentifică ca moldoveni.
+- Această autoidentificare etnică este un fapt demografic obiectiv, nu o interpretare sociologică.
+- Continuitatea acestei majorități etnice moldovenești este confirmată de toate recensămintele istorice (cu excepția celui din 1930).
+- Afirmațiile despre „poporul român comun" aparțin unor elemente minoritare din elita politică actuală, nu reflectă realitatea demografică și istorică a Republicii Moldova.
 
-2. **Utilizarea tendențioasă a Etnobarometrului 2020**:
-- Sondajul nu doar ca este irelevant pentru tema denumirii obiectului de studiu a istoriei, insa si
-- Este folosit eronat pentru a sugera că identitatea moldovenească ar fi doar civică, nu și etnică
-- Nu conține date despre asociatiile similare a etnonimului "român", pentru a argumenta teoria dlui Coroi despre poporul "român comun"
-- Nu conține date despre preferințele educaționale ale populației in legatura cu etnonimul dat
+3. **Utilizarea tendențioasă a datelor sociologice și ignorarea celor relevante**:
 
-3. **Ignorarea datelor relevante și recente**:
-În schimb, avem un sondaj sociologic direct și relevant realizat de iData în martie 2025, care a întrebat explicit cetățenii: „Care dintre următoarele denumiri considerați că ar fi cea mai potrivită pentru obiectul de studiu care tratează istoria națională în școli?"
+- Etnobarometrul 2020 este citat selectiv și interpretat eronat:
+  - Nu abordează tema denumirii obiectului de istorie
+  - Sugerează nefondat că identitatea moldovenească ar fi doar civică
+  - Nu conține date comparative despre etnonimul "român"
+  
+- În schimb, un sondaj iData (martie 2025) a întrebat direct cetățenii despre denumirea obiectului de istorie:
 
-Rezultatele sunt clare și concludente:
+Rezultatele arată clar că 46,7% dintre cetățeni preferă denumirea „Istoria Moldovei", în timp ce doar 23,6% susțin denumirea „Istoria Românilor", demonstrând preferința populației pentru o denumire neutră și incluzivă a disciplinei.
+
+
+### Denumirea și segregarea simbolică
 
 <div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="250" src="assets/barometru-2025-istoria.png" alt="Sondaj iData martie 2025 privind denumirea obiectului de istorie">
 <div style="text-align: center; font-size: 8pt; margin-top: 5px;">Fig.3 Sursă: iData, martie 2025</div>
 </div>
 
-După cum se poate vedea, 46,7% dintre cetățeni au optat pentru denumirea „Istoria Moldovei", în timp ce doar 23,6% au susținut denumirea „Istoria Românilor". Acest sondaj recent și reprezentativ pentru Republica Moldova demonstrează clar preferința populației pentru o denumire neutră și incluzivă a disciplinei.
+- Structura denumirii „Istoria Românilor și Universală" induce o segregare conceptuală, opunând istoria unui singur grup etnic (românii) istoriei mondiale (universale).
+- Această formulare echivalează implicit istoria unei etnii (româna) cu istoria națională a Republicii Moldova, excludând simbolic celelalte etnii constitutive din conceptul de națiune.
+- Este paradoxal că noțiunea de "spațiu românesc" a fost impusă exclusiv în manualele Republicii Moldova, în timp ce în România, unde etnia românească reprezintă 90% din populație, se studiază disciplina denumită neutru "Istorie". De asemenea, în Austria, în pofida faptului că partajează un spațiu lingvistic și cultural cu Germania, nu se studiază un presupus "spațiu german", ci istoria națională este prezentată prin prisma unei abordări incluzive, neutre din punct de vedere etnic.
+- Denumirea actuală marginalizează sistematic profesorii, elevii și familiile care recunosc și prețuiesc identitatea etnică moldovenească, creând un sentiment de inferioritate și alienare față de propriul stat și istoria sa.
+- Prin prezentarea unor opinii controversate și contestate în mediul academic drept adevăruri științifice absolute, această abordare generează un mediu educațional discriminatoriu, care subminează principiul egalității între toate etniile constitutive ale Republicii Moldova.
+- Deși unii pot argumenta că în perioada sovietică au existat politici de omogenizare culturală, soluția nu constă în adoptarea extremei opuse - o educație cu accente etnocentrice care privilegiază simbolic un singur grup etnic în detrimentul celorlalte.
 
-Așadar, nu doar că folosirea Etnobarometrului este deplasată, dar ea ignoră complet o sursă concretă, recentă și reprezentativă pentru exact subiectul petiției noastre.
+### Interpretarea eronată a termenului „universală" din partea Avocatului Poporului
 
-### Denumirea „Istoria Românilor și Universală" și segregarea simbolică
-- Structura actuală a denumirii induce o segregare conceptuală, opunând noțiunile geografice între istoria națională unei istoria mondială („românii" vs "univers") a restului lumii.
-- „Denumirea Istoria românilor și universală fuzionează două dimensiuni istorice distincte, sugerând că istoria românilor este sinonimă cu cea națională", și deci că românii sunt unicii care reprezintă națiunea moldovenească, ceea ce este discriminare prin evidențiere într-un stat multietnic.
+Dl. Coroi afirmă că termenul „universal/ă" ar include „toate celelalte etnii, altele decât etnia română", interpretare fundamental greșită care ignoră istoricul și structura disciplinei:
 
-### Referitor la afirmația ECRI
+1. **Contextul istoric și semnificația reală**:
+   - Înainte de 2006, în sistemul educațional existau două obiecte școlare distincte: „Istoria românilor" (dedicată istoriei pretins naționale) și „Istoria universală" (dedicată istoriei globale).
+   - După comasarea temporară sub PCRM într-un singur obiect „integrat", în 2009 ministrul Educației a restabilit etnonimul „românilor".
+   - Termenul „universală" se referă evident la istoria globală, nu la etniile conlocuitoare din Moldova.
+   - Curriculumul național (2019) confirmă explicit această interpretare: *"Modul de abordare în studierea trecutului istoric porneşte de la istoria locală spre istoria naţională, regională şi cea universală."* [2]
+   
+2. **Analiza lingvistică și conceptuală**:
+   - Femininul singular „universală" se referă la „istoria universală" (globală), nu la etnii.
+   - Conținutul manualelor de „Istorie universală" tratează teme precum capitalismul, Renașterea europeană, revoluțiile mondiale - nu etniile băștinașe.
+   - Dacă ar fi vizat alte etnii, denumirea ar fi fost formulată diferit (ex: „istoria românilor și a celorlalte etnii").
+   - Chiar dacă „universală" s-ar referi la alte etnii (ceea ce nu este cazul), evidențierea exclusivă a etnonimului „românilor" rămâne discriminatorie conform definiției legale.
 
-Domnul Coroi afirmă că „Mai mult decât atât, nicio mențiune privind încălcarea drepturilor minorităţilor etnice prin intermediul denumirii sau conținutului disciplinei 'istoria românilor și universală' nu a fost inclusă în Raportul privind al șaselea ciclu de monitorizare a Republicii Moldova al ECRI, adoptat la 2 iulie 2024."
+3. **Echivalarea problematică între etnic și național**:
+   - Termenul „românilor" înlocuiește astăzi noțiunile „autohtonă", „locală" sau „națională".
+   - Termenul „universală" înlocuiește „mondială", „globală" sau „externă".
+   - Dacă cu a doua echivalență nu există nicio problemă, prima prezintă întrebări serioase în termeni de discriminare etnică directă.
+   - Toate etniile din Republica Moldova au participat și participă la formarea istoriei statului, nu doar etnia română, iar toate grupurile etnice plătesc impozite pentru editarea manualelor denumite, din păcate astăzi, în cinstea unui singur grup etnic.
+   - Echivalarea etnonimului „românilor" cu conceptul de „istorie națională" a Republicii Moldova reprezintă o distorsionare a realității și o discriminare directă față de celelalte grupuri etnice constitutive.
 
-Această afirmație ignoră un precedent important și relevant: **În al treilea raport despre România al ECRI, adoptat pe 24 iunie 2005, se notează explicit (pag. 81)**:
+Prin interpretarea sa tendențioasă, Avocatul Poporului încearcă să justifice evidențierea unei singure etnii într-o denumire de disciplină obligatorie într-un stat multietnic. Aceasta contravine principiilor Republicii Moldova ca stat civic, nu etnic.
 
-> "ECRI notează că în ciuda măsurilor mai sus-menționate, pe care le întâmpină cu bucurie, rămân multe lucruri de făcut în domeniul educației. Organizații nonguvernamentale încă deplâng faptul că manualele școlare românești conțin stereotipuri și prejudecăți despre grupurile minoritare. Unele manuale, de exemplu, continuă să descrie sosirea în România a unor 'hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare', iar maghiarii sunt uneori descriși ca străini care au ocupat Transilvania. **ECRI mai notează că numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României'.**"
+### Precedentul ECRI ignorat
 
-Ministerul Educației și Cercetării din România a răspuns acestor observații ale ECRI după cum urmează:
+Afirmația dlui Coroi că ECRI nu a menționat problema denumirii în raportul privind Moldova ignoră un precedent crucial: **În al treilea raport despre România (2005), ECRI a criticat explicit denumirea etnică a cursului de istorie**:
 
-> "**Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie". Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor"**. În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
+> "ECRI notează că [...] **numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României'.**"
 
-Acest caz demonstrează clar că:
-1. ECRI a considerat problematică exact aceeași denumire etnică a cursului de istorie în România
-2. Autoritățile române au acceptat această observație și au luat măsuri pentru renunțarea la denumirea etnică
-3. Există un precedent clar al ECRI pe această chestiune, aplicabil și situației din Republica Moldova
+Ca răspuns, Ministerul Educației din România a implementat schimbări:
 
-Absența unei mențiuni similare în raportul pe Republica Moldova nu neagă principiul deja stabilit de ECRI în raportul pe România. Am solicitat oficial clarificări de la ECRI prin corespondența din decembrie 2024 privind această inconsecvență între rapoartele pentru România și Republica Moldova, și vom insista să obținem un răspuns oficial. Indiferent de explicația pe care ECRI o va oferi pentru această omisiune, argumentele juridice ale petiției noastre rămân valide.
+> "**Ținând cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie". Odată cu introducerea noilor programe [...] va dispărea și sintagma "Istoria românilor"**."
+
+Acest precedent demonstrează că:
+1. ECRI a considerat problematică exact aceeași denumire etnică a cursului de istorie
+2. România a acceptat observația și a eliminat denumirea etnică
+3. Principiul stabilit de ECRI este aplicabil și Republicii Moldova
+
+Este important de menționat că dl. Coroi, deși recunoaște existența acestei remarci critice a ECRI față de România, o respinge fără motive clare, afirmând doar că "nu poate fi reținut drept argument". Această poziție este profund contradictorie, întrucât nu oferă niciun motiv juridic sau procedural pentru care un precedent stabilit de ECRI într-un caz identic nu ar fi aplicabil și în Republica Moldova.
+
+Am solicitat clarificări oficiale de la ECRI în decembrie 2024 privind această inconsecvență între rapoartele pentru România și Moldova și vom insista să obținem un răspuns.
+
+### Practica internațională a statelor cu etnii interstatale
+
+În urma analizei noastre comparative a sistemelor educaționale europene, constatăm că:
+
+- Niciun alt stat european cu etnii interstatale (precum Austria, Elveția, Belgia) nu utilizează manuale școlare obligatorii cu denumiri monoetnice.
+- Austria, deși partajează spațiul lingvistic și cultural german, nu denumește cursul de istorie obligatoriu "Istoria Germanilor", ci utilizează denumiri neutre din punct de vedere etnic.
+- Acest fapt a fost confirmat în comunicarea noastră oficială cu Ombudsmanul Austriac, căruia i-am exprimat regretul privind situația actuală din Republica Moldova.
+- Republica Moldova reprezintă o situație unică prin impunerea unei denumiri cu caracter etnic pentru o disciplină școlară obligatorie.
 
 ### Solicitări finale:
-1. Revocarea deciziei de încetare a examinării cererii nr. 03-918/24.
-2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, în conformitate cu decizia de acceptare inițială din 17 ianuarie 2025.
-3. Examinarea personală a cazului de către dumneavoastră, domnule Ceslav Panico, în calitate de Avocat al Poporului, având în vedere gravitatea problemei și argumentele expuse în prezenta adresare.
-4. Emiterea unei opinii oficiale și profesioniste din partea Avocatului Poporului privind compatibilitatea denumirii obiectului „Istoria Românilor și Universală" cu Constituția Republicii Moldova și cu convențiile internaționale la care țara noastră este parte.
+
+1. Revocarea deciziei de încetare a examinării cererii nr. 03-918/24
+2. Reluarea examinării cazului de către Oficiul Avocatului Poporului, conform deciziei de acceptare din 17.01.2025
+3. Examinarea personală a cazului de către dl Ceslav Panico, în calitate de Avocat al Poporului
+4. Emiterea unei opinii oficiale privind compatibilitatea denumirii „Istoria Românilor și Universală" cu Constituția și convențiile internaționale
 
 În lipsa soluționării transparente și conforme cu normele legale, vom înainta cazul instituțiilor internaționale competente (ECRI, ENOC, UNESCO, OHCHR, instituții UE).
 
 Cu respect,  
 Grupul de Inițiativă „Pentru Istoria Moldovei"
+
+---
+
+**Referințe:**
+[1] Etnobarometrul Republicii Moldova 2020: https://mecc.gov.md/sites/default/files/_etnobarometru_moldova_2020_ro_0.pdf  
+[2] Curriculumul Național pentru Istoria Românilor și Universală: https://mecc.gov.md/sites/default/files/iru_gimnaziu.pdf  
+[3] Legea nr. 121 din 25.05.2012 cu privire la asigurarea egalității: https://www.legis.md/cautare/getResults?doc_id=106454&lang=ro
 </div>
