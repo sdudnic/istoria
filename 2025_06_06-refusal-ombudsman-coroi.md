@@ -33,4 +33,3 @@ Avocatul Poporului pentru drepturile copilului
 ¹ https://mecc.gov.md/sites/default/files/_etnobarometru_moldova_2020_ro_0.pdf
 ² https://dexonline.ro/definitie/universal
 ³ https://rm.coe.int/sixth-report-on-the-republic-of-moldova/1680b20597e
-⁴ https://hudoc.echr.coe.int/fre#{%22itemid%22:[%22001-174422%22]}
