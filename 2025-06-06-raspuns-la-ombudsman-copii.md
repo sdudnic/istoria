@@ -23,11 +23,11 @@ Stimate domnule Panico,
 Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Poporului pentru Drepturile Copilului, privind cererea noastră depusă la data de 30 decembrie 2024 (înregistrată cu nr. 03-918/24). Având în vedere că subiectul petiției nu ține atât de drepturile copilului per se, ci de determinarea existenței discriminării în denumirea "Istoria Românilor" promovată de Guvernul Republicii Moldova prin intermediul Ministerului Educației și Cercetării (denumit în continuare "Ministerul Educației" sau "Minister"), ne adresăm acum către dumneavoastră pentru a expune o serie de inconsecvențe și nereguli grave de fond și procedură care justifică reluarea examinării cauzei de către Avocatul Poporului.
 
 ### Precizări privind data și obiectul cererii
-- Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în acte oficiale.
+- Cererea a fost transmisă pe 30 decembrie 2024, nu pe 31 decembrie, cum se menționează eronat în scrisoare.
 - Cererea inițială nu făcea nicio referire la problematica limbii. Dl Coroi a introdus artificial această temă în răspunsul său, pentru a devia de la subiectul real al petiției. Este important de subliniat:
   - În timp ce în Republica Moldova există o limbă, oficială, unică și reglementată legal pentru învățământ,
   - Identitatea etnică este o chestiune subiectivă, unde etnia română, ca de altfel și celelalte etnii, nu are statut oficial, unic sau nici măcar majoritar.
-- Încercarea de a corela problematica lingvistică cu cea etnică este o diversiune care evită esența petiției: discriminarea în denumirea obiectului școlar de istorie națională.
+- Încercarea de a corela problematica lingvistică cu cea etnică este o diversiune care evită esența petiției: discriminarea etnică în denumirea obiectului școlar de istorie națională.
 
 ### Competența și responsabilitatea Avocatului Poporului
 - Decizia de acceptare spre examinare emisă pe 17 ianuarie 2025 aparține instituției Avocatului Poporului, sub semnătura domnului Panico. Astfel, transferul nejustificat al responsabilității către Avocatul Copilului este procedural incorect și contrazice decizia inițială.
@@ -44,6 +44,7 @@ Am luat cunoștință de răspunsul semnat de domnul Vasile Coroi, Avocat al Pop
 ### Afirmații ideologice neconstituționale
 Este inacceptabil ca într-un document oficial să se afirme că „moldovenii sunt parte a poporului român". Această afirmație:
 - depășește în mod flagrant competența legală a Avocatului Poporului, care trebuie să rămână neutru în chestiuni de identitate națională;
+- invocarea unei presupuse „realități istorice" privind identitatea etnică a moldovenilor este complet în afara mandatului și competenței profesionale ale Avocatului Poporului, care nu este istoric, etnolog sau referent în materie de „realități istorice";
 - contravine direct Preambulului Constituției Republicii Moldova, care recunoaște explicit moldovenii ca grup etnic distinct și constitutiv al statului:
   > *„AVÎND în vedere continuitatea statalităţii poporului moldovenesc în contextul istoric şi ***etnic*** al devenirii lui ca naţiune, NĂZUIND spre satisfacerea intereselor cetăţenilor de altă ***origine etnică***, care împreună cu ***moldovenii*** constituie poporul Republicii Moldova"*
 - încalcă principiul suveranității și identității moldovenești prevăzut în textul fundamental al țării;
@@ -53,7 +54,25 @@ Este inacceptabil ca într-un document oficial să se afirme că „moldovenii s
 ### Manipularea datelor despre identitatea națională
 Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociologice și demografice:
 
-1. **Ignorarea datelor oficiale ale recensământului**:
+1. **Interpretarea inadecvată a Etnobarometrului 2020**[^1]:
+- Figura 7 din Etnobarometru (pag. 20) prezintă răspunsuri la întrebarea: „În ce condiții o persoană se poate considera a fi parte a poporului moldovenesc?". Rezultatele arată că pentru toate etniile, criteriul principal este „a trăi în Republica Moldova", în timp ce „etnicitatea" apare pe ultimul loc (cu excepția romilor).
+- Aceste date demonstrează exact contrariul argumentelor dlui Coroi: pentru respondenți, conceptul de „popor moldovenesc" este în principal civic (bazat pe conviețuire într-un spațiu comun), nu etnic. O istorie națională ar trebui astfel să reflecte, conform acestui sondaj, în primul rând istoria oamenilor care „trăiesc în Republica Moldova", și doar în ultimul rând istoria unui anumit spațiu etnic („românesc", cum afirmă dl Avocat).
+- Ombudsmanul, fiind Avocatul Poporului, trebuie să reprezinte toți cetățenii Republicii Moldova, indiferent de etnie, nu să promoveze „adevărul istoric" al unei singure comunități etnice.
+
+- Mai mult, Figura 9 din același Etnobarometru (pag. 21) oferă date cruciale despre asocierea cu comunitatea etnică versus poporul moldovenesc:
+
+<div style="text-align: center; margin: 15px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<img width="350" src="assets/eurobarometru-fig-9.png" alt="Asociere cu comunitatea etnică vs poporul moldovenesc">
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Sursa: Etnobarometrul Republicii Moldova 2020, pagina 21</div>
+</div>
+
+- Autorii Etnobarometrului arată explicit că „populația etnică majoritară moldovenească" se asociază mai puternic cu propria etnie decât orice altă naționalitate: 40% din etnicii moldoveni consideră etnia proprie („moldovenească") mai apropiată decât „poporul moldovenesc", în timp ce doar 24% dintre etnicii români își consideră etnia proprie („română") mai apropiată decât „poporul moldovenesc".
+- Aceste date relevă că moldovenii etnici țin mult mai mult la identitatea lor etnică specifică decât românii etnici, demonstrând încă o dată incoerența dintre percepția populară majoritară și cea a unor funcționari din aparatul administrativ care pretind a deține monopolul asupra „adevărului istoric".
+
+- Suplimentar, Figura 2 de la pagina 17, care tratează explicit conceptul de „grup etnic", arată că majoritatea respondenților corelează etnia cu „originea părinților" (62%), „posedarea nativă a limbii" (53%) sau „locul de naștere" (38%), departe de criteriile de cetățenie (27%) sau loc de trai (26%).
+- Acest fapt confirmă că populația înțelege etnia ca fiind legată predominant de elemente înnăscute (originea părinților), nu de cele dobândite (cetățenie, loc de trai), validând astfel datele recensământului ca reflectând corect percepția generală despre etnie.
+
+2. **Ignorarea datelor oficiale ale recensământului**:
 - Recensământul din 2024, spre deosebire de Etnobarometru, a întrebat explicit despre etnie (și nu despre asocieri civice), fiind sursa oficială primară în această privință 
 - Formularul recensământului conținea în mod specific întrebarea despre „etnie", solicitând cetățenilor să se autoidentifice din perspectivă etnică
 - Rezultatele arată că majoritatea covârșitoare a populației se autoidentifică ca moldoveni (77,2%), asociind această identitate cu teritoriul istoric Moldova, cu obiceiurile locale și cu limba pe care majoritatea o numesc "moldovenească"
@@ -67,7 +86,7 @@ Răspunsul dlui Coroi prezintă o interpretare tendențioasă a datelor sociolog
 - Nu există niciun studiu științific care să demonstreze că populația moldovenească s-ar autoidentifica, declara sau asocia în mod majoritar sau semnificativ cu "românii"
 - Toate recensămintele istorice, cu excepția celui din 1930 (unde administrația României a înlocuit sistematic mențiunile de "moldoveni" din declarațiile cetățenilor cu "români"), au indicat prezența majorității etnice moldovenești
 - Această continuitate demografică se constată inclusiv înaintea perioadei sovietice, contrazicând narativul eronat că identitatea moldovenească ar fi o "invenție sovietică"
-- Afirmațiile despre "poporul român comun" aparțin unor elemente minoritare din elita politică aflată astăzi la conducere și nu reflectă realitatea demografică și istorică a Republicii Moldova
+- Afirmațiile despre "poporul român comun" aparțin unor elemente minoritare din elita politică aflată astăzi la conducere, nu reflectă realitatea demografică și istorică a Republicii Moldova si constituie o dicriminatare prin excludere versus celelalte etniii constituiente ale poporului Republicii noastre. 
 
 2. **Utilizarea tendențioasă a Etnobarometrului 2020**:
 - Sondajul nu doar ca este irelevant pentru tema denumirii obiectului de studiu a istoriei, insa si
@@ -123,6 +142,3 @@ Absența unei mențiuni similare în raportul pe Republica Moldova nu neagă pri
 Cu respect,  
 Grupul de Inițiativă „Pentru Istoria Moldovei"
 </div>
-
-
-TODO:
