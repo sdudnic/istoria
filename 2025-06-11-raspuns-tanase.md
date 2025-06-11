@@ -29,7 +29,7 @@ Dl Tănase invocă procentele minoritare/majore de “români” din recensămin
 
 Mai mult, argumentul că recensămintele au fost “manipulate” poate avea două capete: cum a menționat chiar dl Tănase, mulți din conducerea Republicii Moldova sunt deținători de cetățenie română, care deja au avut practici, să zicem așa, discutabile, de modificări ale Consituției în favoarea sintagmei cu "român" (vezi p.10 mai jos). Cine dacă nu ei, ar fi avut interesul, și chiar posibilitatea de a influența rezultatele recensământului?! S-ar putea că cifra de aproape 8% să fie umflată, nu micșorată! "Cui bono?", cum spun romanii!
 
-Insă reiterăm faptul că aceasta constatare este irelevantă în contextul discriminării etnice. Chiar dacă în țară ar ramâne *un singur* cetațean *ne-român*, ar avea tot dreptul sa numească această denumire a obiectului - discriminatorie. 
+Insă reiterăm faptul că aceasta constatare este irelevantă în contextul discriminării etnice. Chiar dacă în țară ar ramâne *un singur* cetațean *ne-român*, ar avea tot dreptul să numească această denumire a obiectului - discriminatorie. 
 
 
 ## 3. Discriminarea directă – o realitate statistică
