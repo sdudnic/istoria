@@ -86,8 +86,6 @@ Vă invităm să consultați celelate denumiri de manuale [aici](https://dudnic.
 
 Republica Moldova, ca stat de drept, nu poate avea o ideologie oficială (art. 5 și art. 10 din Constituție). A propune menținerea denumirii “Istoria românilor” ca unică și obligatorie, pe baza unei “misiuni istorice”, înseamnă a plasa statul în afara normelor constituționale și europene.
 
-Iată cum poate fi integrată această clarificare, la secțiunea unde se discută argumentele istorice, cu expunere directă și fără echivoc:
-
 ## 9. **Declarația de Independență: Falsificări și denaturări grosolane**
 
 Un alt exemplu de manipulare flagrantă este afirmația dlui Tănase că „Declarația de Independență a Republicii Moldova \[...] afirmă continuitatea istorică și culturală cu spațiul românesc.”
