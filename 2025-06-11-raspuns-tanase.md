@@ -1,19 +1,22 @@
-Desigur! Redau mai jos **un articol complet, structurat și argumentat**, ca răspuns public la Alexandru Tănase, cu referințe la standarde europene, la studiul denumirilor obiectului școlar de istorie din Europa, la practica CEDO și la comparații exacte cu Franța, Polonia etc., fără polemici inutile și fără nicio aluzie la războiul din Ucraina sau geopolitică.
+**Despre discriminatorea din „Istoria românilor” și miturile vehiculate în spațiul public**
 
----
+Referitor la articolul semnat de Alexandru Tănase pe Cotidianul.md
+[„Identitatea românească ca delict: de la Stalin la consiliul pentru egalitate”](https://cotidianul.md/5464/identitatea-romaneasca-ca-delict-de-la-stalin-la-consiliul-pentru-egalitate/)
 
-# Răspuns către Alexandru Tănase:
+Articolul fostului președinte al Curții Constituționale, Alexandru Tănase, care s-a grăbit să declare într-o emisiune publică la TV că petiția „pentru istoria Moldovei” ar fi operațiunea „serviciilor speciale ruse”, incapabil să conceapă că ar putea exista și o simplă inițiativă civică – încearcă să prezinte avizul Consiliului pentru Egalitate drept un „atac la identitatea românească”, transferând întreaga discuție pe terenul geopoliticii și al interpretărilor subiective ale istoriei.
 
-**Despre denumirea discriminatorie a obiectului „Istoria românilor” și miturile vehiculate în spațiul public**
+În realitate, problema ridicată de societatea civilă – și susținută de avizul Consiliului – este una simplă: **educația publică într-un stat multietnic trebuie să fie nediscriminatorie, neutră din punct de vedere etnic și să reflecte coeziunea tuturor cetățenilor, nu ideologia unui singur grup**.
 
-Referitor la articolul publicat pe Cotidianul.md
-[„Identitatea românească ca delict: de la Stalin la Consiliul pentru egalitate”](https://cotidianul.md/5464/identitatea-romaneasca-ca-delict-de-la-stalin-la-consiliul-pentru-egalitate/)
+De altfel, dl Tănase a avansat teorii care au stârnit râsetele autorilor petiției, sugerând că decizia Consiliului pentru Egalitate ar fi fost „țintită” alegerilor din România, că „Sandu era în deplasare”, și alte fantasmagorii neverificate, menționate aici doar pentru a sublinia că fostul judecător și-a pierdut orice credibilitate profesională în ochii autorilor – oameni care, până nu demult, îl considerau serios și informat.
 
----
+**Realitatea e mult mai simplă și ușor de verificat:**
 
-Domnule Tănase,
+* Petiția privind denumirea discriminatorie „Istoria românilor” a fost depusă încă din 2019, nu are nicio legătură cu cicluri electorale, geopolitică sau teorii conspiraționiste.
+* Grupul de inițiativă a contactat de nenumărate ori președinția, Avocatul Poporului, Parlamentul, iar petiția a fost efectiv uitată pe rafturile Consiliului pentru Egalitate mai bine de cinci ani – ceea ce reprezintă o problemă gravă de administrație publică, nu o conspirație.
+* Inițiativa a fost consultată cu **Asociația Europeană a Profesorilor de Istorie (EUROCLIO) din Haga, Olanda**, cu **Human Rights Research and Education Centre din Ottawa** (care a transmis și un amicus curiae), au existat schimburi de opinii cu **Institutul Georg Eckert pentru Cercetarea Internațională a Manualelor Școlare, Braunschweig, Germania**, și cu Oficiul Ombudsmanului din România, dar și Austria.
+* **Ombudsmanul din Austria** a răspuns oficial subliniind că, încă din 1945, Austria a eliminat complet conceptele naționale sau etnice din predarea istoriei, tocmai pentru a preveni conflicte identitare și a stimula o perspectivă pan-europeană, incluzivă asupra trecutului. De asemenea, s-a precizat că la nivelul UE și Consiliului Europei există inițiative active de monitorizare și combatere a tendințelor naționaliste în educație, iar Consiliul Europei are chiar un „observator” special care veghează la respectarea unei abordări echilibrate și nediscriminatorii în curricula școlară.
 
-Articolul dumneavoastră încearcă să prezinte avizul Consiliului pentru Egalitate drept un “atac la identitatea românească”, plasând întreaga dezbatere pe terenul geopoliticii și al interpretărilor subiective ale istoriei. În realitate, problema ridicată de noi – și susținută de avizul Consiliului – este una simplă: **educația publică într-un stat multietnic trebuie să fie nediscriminatorie, neutră din punct de vedere etnic și să reflecte coeziunea tuturor cetățenilor, nu ideologia unui singur grup.**
+Încercarea de a deturna discuția în direcția conspirațiilor ține mai mult de nevoia unora de a evita argumentele, decât de realitate. Iata argumentele noastre impotriva unei isterii nationaliste, care, de altfel, si era de asteptat. 
 
 ## 1. Discriminarea nu are legătură cu procente, identități sau “adevăruri istorice” subiective
 
@@ -85,6 +88,9 @@ Republica Moldova, ca stat de drept, nu poate avea o ideologie oficială (art. 5
 Adevărata întrebare nu este “cine suntem”, ci “cum construim o societate incluzivă, echitabilă și europeană?”. Răspunsul nu poate veni nici din geopolitică, nici din retorica identitară a elitelor, ci din respectarea egalității de șanse pentru toți copiii.
 **O disciplină de „Istorie” pentru toți, cuprinzătoare, pluralistă și fără titluri etnice, este singura cale compatibilă cu democrația și drepturile omului în Europa de azi.**
 
+Republica Moldova trebuie să se **alinieze la modelul European** în materie de educație: niciun stat din Uniunea Europeană sau Consiliul Europei nu impune, prin titulatura obiectului școlar, istoria unei singure etnii. **“Istoria” trebuie să fie pentru toți**, nu pentru un grup selectat pe criterii identitare. Soluția europeană – dovedită, funcțională, adoptată peste tot – este un obiect școlar neutru, incluziv și pluralist, care reflectă istoria întregii societăți.
+
+Este timpul să lăsăm în urmă excepționalismul, să renunțăm la formulele etniciste și să adoptăm aceleași principii care garantează coeziunea, respectul reciproc și egalitatea de șanse pentru toți copiii europeni. Moldova nu trebuie să fie o excepție negativă, ci parte a familiei europene – și asta începe cu școala.
 ---
 
 **Referințe suplimentare:**
