@@ -1,7 +1,8 @@
-**Despre discriminatorea din „Istoria românilor” și miturile vehiculate în spațiul public**
+Despre discriminarea din „Istoria românilor” și miturile vehiculate în spațiul public
+==
 
-Referitor la articolul semnat de Alexandru Tănase pe Cotidianul.md
-[„Identitatea românească ca delict: de la Stalin la consiliul pentru egalitate”](https://cotidianul.md/5464/identitatea-romaneasca-ca-delict-de-la-stalin-la-consiliul-pentru-egalitate/)
+<sup><sub>Referitor la articolul semnat de Alexandru Tănase pe Cotidianul.md
+[„Identitatea românească ca delict: de la Stalin la consiliul pentru egalitate”](https://cotidianul.md/5464/identitatea-romaneasca-ca-delict-de-la-stalin-la-consiliul-pentru-egalitate/)</sub></sup>
 
 Articolul fostului președinte al Curții Constituționale, Alexandru Tănase, care s-a grăbit să declare într-o emisiune publică la TV că petiția „pentru istoria Moldovei” ar fi operațiunea „serviciilor speciale ruse”, incapabil să conceapă că ar putea exista și o simplă inițiativă civică – încearcă să prezinte avizul Consiliului pentru Egalitate drept un „atac la identitatea românească”, transferând întreaga discuție pe terenul geopoliticii și al interpretărilor subiective ale istoriei.
 
@@ -84,6 +85,21 @@ Vă invităm să consultați celelate denumiri de manuale [aici](https://dudnic.
 ## 9. Ideologia de stat – interzisă de Constituție
 
 Republica Moldova, ca stat de drept, nu poate avea o ideologie oficială (art. 5 și art. 10 din Constituție). A propune menținerea denumirii “Istoria românilor” ca unică și obligatorie, pe baza unei “misiuni istorice”, înseamnă a plasa statul în afara normelor constituționale și europene.
+
+Iată cum poate fi integrată această clarificare, la secțiunea unde se discută argumentele istorice, cu expunere directă și fără echivoc:
+
+## 10. **Declarația de Independență: Falsificări și denaturări grosolane**
+
+Un alt exemplu de manipulare flagrantă este afirmația dlui Tănase că „Declarația de Independență a Republicii Moldova \[...] afirmă continuitatea istorică și culturală cu spațiul românesc.”
+**Aceasta este o denaturare gravă a realității.** În tot textul Declarației de Independență nu apare niciodată sintagma „spațiu românesc” și nici cuvântul „românesc”.
+
+Formularea reală din Declarație este:
+
+> „SPAŢIUL ISTORIC ŞI ETNIC AL DEVENIRII SALE NAŢIONALE”
+
+Este evident că aici se vorbește despre spațiul istoric și etnic propriu al Republicii Moldova, nu despre o „continuitate cu spațiul românesc” așa cum insinuează Tănase.
+Această tendință cronică de a suprapune și substitui orice concept național moldovenesc cu „românesc” se regăsește atât în discursul dlui Tănase, cât și în manipulările ce au dus la modificarea ilegală a denumirii limbii moldovenești în edițiile recente ale Constituției Republicii Moldova.
+
 
 Adevărata întrebare nu este “cine suntem”, ci “cum construim o societate incluzivă, echitabilă și europeană?”. Răspunsul nu poate veni nici din geopolitică, nici din retorica identitară a elitelor, ci din respectarea egalității de șanse pentru toți copiii.
 
