@@ -86,11 +86,13 @@ Vă invităm să consultați celelate denumiri de manuale [aici](https://dudnic.
 Republica Moldova, ca stat de drept, nu poate avea o ideologie oficială (art. 5 și art. 10 din Constituție). A propune menținerea denumirii “Istoria românilor” ca unică și obligatorie, pe baza unei “misiuni istorice”, înseamnă a plasa statul în afara normelor constituționale și europene.
 
 Adevărata întrebare nu este “cine suntem”, ci “cum construim o societate incluzivă, echitabilă și europeană?”. Răspunsul nu poate veni nici din geopolitică, nici din retorica identitară a elitelor, ci din respectarea egalității de șanse pentru toți copiii.
-**O disciplină de „Istorie” pentru toți, cuprinzătoare, pluralistă și fără titluri etnice, este singura cale compatibilă cu democrația și drepturile omului în Europa de azi.**
 
 Republica Moldova trebuie să se **alinieze la modelul European** în materie de educație: niciun stat din Uniunea Europeană sau Consiliul Europei nu impune, prin titulatura obiectului școlar, istoria unei singure etnii. **“Istoria” trebuie să fie pentru toți**, nu pentru un grup selectat pe criterii identitare. Soluția europeană – dovedită, funcțională, adoptată peste tot – este un obiect școlar neutru, incluziv și pluralist, care reflectă istoria întregii societăți.
 
-Este timpul să lăsăm în urmă excepționalismul, să renunțăm la formulele etniciste și să adoptăm aceleași principii care garantează coeziunea, respectul reciproc și egalitatea de șanse pentru toți copiii europeni. Moldova nu trebuie să fie o excepție negativă, ci parte a familiei europene – și asta începe cu școala.
+Este timpul să lăsăm în urmă excepționalismul, să renunțăm la formulele etniciste și să adoptăm aceleași principii care garantează coeziunea, respectul reciproc și egalitatea de șanse pentru toți copiii europeni. 
+
+Moldova nu **trebuie să fie** o excepție negativă, ci **parte a familiei europene – și asta începe cu școala.**
+
 ---
 
 **Referințe suplimentare:**
