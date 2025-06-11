@@ -29,12 +29,14 @@ Dl Tănase invocă procentele minoritare/majore de “români” din recensămin
 
 ## 3. Discriminarea directă – o realitate statistică
 
-Oricine citește manualele analizate va observa un fapt: ponderea temelor, personajelor și evenimentelor dedicate altor etnii decât “românii” este aproape nulă. Aceasta nu creează coeziune multietnică, ci alimentează marginalizarea și excluziunea. Consiliul pentru Egalitate nu atacă o identitate, ci semnalează o situație de **privilegiere sistematică** a unui grup, exact ceea ce definește discriminarea directă. Aceasta am constat clar, la momentul depunerii petiției si analizei unui manual de istorie luat la întâmplare. Am văzut ca toleranța și prietenia între popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. Am luat spre exemplu la conținutul unui manual de istorie - “Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016”. După analiza lexicală a textului din manual, se poate constata cu stupoare, că cuvântul “moldovean”/”moldoveni” în manual se întâlnește de 8 ori, cel “rus” are trei aparențe (limba “rusă”, “oștile ruse” și “scriitor rus”), cuvintele “ucrain/ean/eni”, “evreu”, “bulgar”, “țigan/rom”, “găgăuz”, “neamț”, “armean” nu se întâlnesc niciodată(!), pe când cuvântul “român” se întâlnește sub diverse forme de 92 ori !
-
+Oricine citește manualele analizate va observa un fapt: ponderea temelor, personajelor și evenimentelor dedicate altor etnii decât “românii” este aproape nulă. Aceasta nu creează coeziune multietnică, ci alimentează marginalizarea și excluziunea. Consiliul pentru Egalitate nu atacă o identitate, ci semnalează o situație de **privilegiere sistematică** a unui grup, exact ceea ce definește discriminarea directă. Aceasta am constat clar, la momentul depunerii petiției si analizei unui manual de istorie luat la întâmplare. Am văzut ca toleranța și prietenia între popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește.
 <div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
 <img width="300" src="./assets/cerbusca.jpg" alt="statistica din manualul Crrbusca, 2016">
 <div style="text-align: center; font-size: 8pt; margin-top: 5px;">Coperta manualului Pavel Cerbușca; Min. Educației 2016</div>
-</div>
+</div> 
+Totul este axat pe etnia română, începând de la titlu și terminând cu conținutul. Am luat spre exemplu conținutul unui manual - “Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016”. După analiza lexicală a textului din manual, se poate constata cu stupoare, că cuvântul “moldovean”/”moldoveni” în manual se întâlnește de 8 ori, cel “rus” are trei aparențe (limba “rusă”, “oștile ruse” și “scriitor rus”), cuvintele “ucrain/ean/eni”, “evreu”, “bulgar”, “țigan/rom”, “găgăuz”, “neamț”, “armean” nu se întâlnesc niciodată(!), pe când cuvântul “român” se întâlnește sub diverse forme de 92 ori !
+
+
 
 ## 4. ECRI a criticat Istoria "românilor" după care România a renunțat la el
 
