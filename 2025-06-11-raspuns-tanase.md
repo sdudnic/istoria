@@ -4,9 +4,9 @@ Despre discriminarea din „Istoria românilor” și miturile vehiculate în sp
 <sup><sub>Referitor la articolul semnat de Alexandru Tănase pe Cotidianul.md
 [„Identitatea românească ca delict: de la Stalin la consiliul pentru egalitate”](https://cotidianul.md/5464/identitatea-romaneasca-ca-delict-de-la-stalin-la-consiliul-pentru-egalitate/)</sub></sup>
 
-Articolul fostului președinte al Curții Constituționale, Alexandru Tănase, care s-a grăbit să declare într-o emisiune publică la TV că petiția „pentru istoria Moldovei” ar fi operațiunea „serviciilor speciale ruse”, incapabil să conceapă că ar putea exista și o simplă inițiativă civică – încearcă să prezinte avizul Consiliului pentru Egalitate drept un „atac la identitatea românească”, transferând întreaga discuție pe terenul geopoliticii și al interpretărilor subiective ale istoriei.
+Articolul fostului președinte al Curții Constituționale, Alexandru Tănase, care s-a grăbit să se facă, sincer, de rușine, la emisiunea publică "Puterea a patra" la TV precum că petiția „pentru istoria Moldovei” ar fi operațiunea „serviciilor speciale ruse”, încearcă să prezinte avizul Consiliului pentru Egalitate drept un „atac la identitatea românească”, transferând întreaga discuție pe terenul geopoliticii și al interpretărilor subiective ale istoriei.
 
-În realitate, problema ridicată de societatea civilă – și susținută de avizul Consiliului – este una simplă: **educația publică într-un stat multietnic trebuie să fie nediscriminatorie, neutră din punct de vedere etnic și să reflecte coeziunea tuturor cetățenilor, nu ideologia unui singur grup**.
+În realitate, problema ridicată de societatea civilă – și susținută de avizul Consiliului – este una simplă: **educația publică într-un stat multietnic trebuie să fie nediscriminatorie, neutră din punct de vedere etnic și să reflecte coeziunea tuturor cetățenilor, nu ideologia unui singur grup**, chiar dacă e aflat, temporar, la conducerea unui minister.
 
 De altfel, dl Tănase a avansat teorii care au stârnit râsetele autorilor petiției, sugerând că decizia Consiliului pentru Egalitate ar fi fost „țintită” alegerilor din România, că „Sandu era în deplasare”, și alte fantasmagorii neverificate, menționate aici doar pentru a sublinia că fostul judecător și-a pierdut orice credibilitate profesională în ochii autorilor – oameni care, până nu demult, îl considerau serios și informat.
 
@@ -15,7 +15,7 @@ De altfel, dl Tănase a avansat teorii care au stârnit râsetele autorilor peti
 * Petiția privind denumirea discriminatorie „Istoria românilor” a fost depusă încă din 2019, nu are nicio legătură cu cicluri electorale, geopolitică sau teorii conspiraționiste.
 * Grupul de inițiativă a contactat de nenumărate ori președinția, Avocatul Poporului, Parlamentul, iar petiția a fost efectiv uitată pe rafturile Consiliului pentru Egalitate mai bine de cinci ani – ceea ce reprezintă o problemă gravă de administrație publică, nu o conspirație.
 * Inițiativa a fost consultată cu **Asociația Europeană a Profesorilor de Istorie (EUROCLIO) din Haga, Olanda**, cu **Human Rights Research and Education Centre din Ottawa** (care a transmis și un amicus curiae), au existat schimburi de opinii cu **Institutul Georg Eckert pentru Cercetarea Internațională a Manualelor Școlare, Braunschweig, Germania**, și cu Oficiul Ombudsmanului din România, dar și Austria.
-* **Ombudsmanul din Austria** a răspuns oficial subliniind că, încă din 1945, Austria a eliminat complet conceptele naționale sau etnice din predarea istoriei, tocmai pentru a preveni conflicte identitare și a stimula o perspectivă pan-europeană, incluzivă asupra trecutului. De asemenea, s-a precizat că la nivelul UE și Consiliului Europei există inițiative active de monitorizare și combatere a tendințelor naționaliste în educație, iar Consiliul Europei are chiar un „observator” special care veghează la respectarea unei abordări echilibrate și nediscriminatorii în curricula școlară.
+* **Ombudsmanul din Austria** a răspuns oficial subliniind că, încă din 1945, Austria a eliminat complet conceptele naționale sau etnice din predarea istoriei, tocmai pentru a preveni conflicte identitare și a stimula o perspectivă pan-europeană, incluzivă asupra trecutului. De asemenea, s-a precizat că la nivelul UE și Consiliului Europei există inițiative active de monitorizare și combatere a tendințelor naționaliste în educație, iar Consiliul Europei are un observator special care veghează la respectarea unei abordări echilibrate și nediscriminatorii în curricula școlară.
 
 Încercarea de a deturna discuția în direcția conspirațiilor ține mai mult de nevoia unora de a evita argumentele, decât de realitate. Iata argumentele noastre impotriva unei isterii nationaliste, care, de altfel, si era de asteptat. 
 
@@ -29,7 +29,12 @@ Dl Tănase invocă procentele minoritare/majore de “români” din recenzămin
 
 ## 3. Discriminarea directă – o realitate vizibilă în manuale
 
-Oricine citește manualele analizate (vedeți studiul la [dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html)) va observa un fapt: ponderea temelor, personajelor și evenimentelor dedicate altor etnii decât “românii” este aproape nulă. Aceasta nu creează coeziune multietnică, ci alimentează marginalizarea și excluziunea. Consiliul pentru Egalitate nu atacă o identitate, ci semnalează o situație de **privilegiere sistematică** a unui grup, exact ceea ce definește discriminarea directă.
+Oricine citește manualele analizate va observa un fapt: ponderea temelor, personajelor și evenimentelor dedicate altor etnii decât “românii” este aproape nulă. Aceasta nu creează coeziune multietnică, ci alimentează marginalizarea și excluziunea. Consiliul pentru Egalitate nu atacă o identitate, ci semnalează o situație de **privilegiere sistematică** a unui grup, exact ceea ce definește discriminarea directă. Aceasta am constat clar, la momentul depunerii petitiei si analizei unui manual de istorie luat la imtâmplare. Am vazut ca toleranța și prietenia între popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. Am luat spre exemplu la conținutul unui manual de istorie - “Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016”. După analiza lexicală a textului din manual, se poate constata cu stupoare, că cuvântul “moldovean”/”moldoveni” în manual se întâlnește de 8 ori, cel “rus” are trei aparențe (limba “rusă”, “oștile ruse” și “scriitor rus”), cuvintele “ucrain/ean/eni”, “evreu”, “bulgar”, “țigan/rom”, “găgăuz”, “neamț”, “armean” nu se întâlnesc niciodată(!), pe când cuvântul “român” se întâlnește sub diverse forme de 92 ori !
+
+<div style="float: right; margin: 10px; padding: 5px; border: 1px solid #ccc; background-color: #f8f8f8;">
+<img width="300" src="./assets/cerbusca.jpg" alt="statistica din manualul Crrbusca, 2016">
+<div style="text-align: center; font-size: 8pt; margin-top: 5px;">Coperta manualului Pavel Cerbușca; Min. Educației 2016</div>
+</div>
 
 ## 4. ECRI a criticat Istoria "românilor" dupa care România a renunțat la el
 
@@ -64,31 +69,26 @@ Practica CtEDO este clară: **statul nu are dreptul să folosească educația pe
 **Aceste precedente sunt aplicabile și în cazul Republicii Moldova:**
 Impunerea denumirii și conținutului “Istoria românilor”, fără alternative și fără reprezentarea adecvată a diversității, este o formă de indoctrinare identitară, condamnată ca atare de Curtea Europeană a Drepturilor Omului.
 
-## 6. Moldova – singura excepție negativă în Europa
+### 6. Statutul limbii nu este același cu cel al etniei
 
-Spre deosebire de ceea ce afirmați în articol, **Franța nu predă “istoria francezilor”** – disciplina se numește simplu “Histoire/Géo” (istorie/geografie) și este adresată tuturor elevilor, indiferent de origine: arabi, bretoni, alsacieni etc. La fel, în Polonia este “Historia” (Istoria), în Germania – “Geschichte” (Istoria).
-**Republica Moldova este singura țară de pe continentul european unde obiectul de istorie poartă denumirea unei singure etnii.** Acest lucru este documentat detaliat în studiul nostru comparativ [https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html).
+Limba Moldoveneasca (în versiunea modificata ilegal a Constitutiei: "româna") are un statut **oficial** – fapt consfințit juridic și constituțional. Dar nu există nicio “etnie oficială” în Republica Moldova! Să transferi regulile limbii (care țin de funcționalitatea statului) asupra identității etnice este un abuz conceptual, nu un argument. Legislația și Constituția nu autorizează, nici explicit, nici implicit, existența unei etnii dominante, sau a suprematiei acestei etnii în orice maniera nu s-ar exprima, inclusiv prin evidențierea specială pe coperta manualelor scolare.
 
-### 7. Statutul limbii nu este același cu cel al etniei
-
-Limba română are statut oficial – fapt consfințit juridic și constituțional. Dar nu există nicio “etnie oficială” în Republica Moldova! Să transferi regulile limbii (care țin de funcționalitatea statului) asupra identității etnice este un abuz conceptual, nu un argument. Legislația și Constituția nu autorizează, nici explicit, nici implicit, existența unei etnii dominante.
-
-## 8. Comparațiile cu Franța, Polonia sau alte state – o eroare factuală
+## 7. Comparațiile cu Franța, Polonia sau alte state – o eroare factuală
 
 Citez din articolul dl Tănase:
 
 > “a cere ca Franța să nu mai predea istoria franceză pentru că există arabi, bretoni sau alsacieni...”
 
-Acest exemplu este complet greșit. *În Franța, obiectul se numește “Histoire/Géo”* și nu face apologia vreunei etnii; în Polonia – *“Historia”*; în Germania – *“Geschichte”*. Nu există **nicio țară europeană, cu excepția Moldovei**, care să impună o istorie etnică la nivel de disciplină școlară.
+Acest exemplu arata lipsa de documentare a autorului. În Franța, nu exista niciun obiect de istorie "franceză": obiectul scolar se numește “Histoire/Géo”* și nu face apologia vreunei etnii; în Polonia – *“Historia”*; în Germania – *“Geschichte”*. Nu există **nicio țară europeană, cu excepția Moldovei**, care să impună o istorie etnică la nivel de disciplină școlară.
 Vă invităm să consultați celelate denumiri de manuale [aici](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html).
 
-## 9. Ideologia de stat – interzisă de Constituție
+## 8. Ideologia de stat – interzisă de Constituție
 
 Republica Moldova, ca stat de drept, nu poate avea o ideologie oficială (art. 5 și art. 10 din Constituție). A propune menținerea denumirii “Istoria românilor” ca unică și obligatorie, pe baza unei “misiuni istorice”, înseamnă a plasa statul în afara normelor constituționale și europene.
 
 Iată cum poate fi integrată această clarificare, la secțiunea unde se discută argumentele istorice, cu expunere directă și fără echivoc:
 
-## 10. **Declarația de Independență: Falsificări și denaturări grosolane**
+## 9. **Declarația de Independență: Falsificări și denaturări grosolane**
 
 Un alt exemplu de manipulare flagrantă este afirmația dlui Tănase că „Declarația de Independență a Republicii Moldova \[...] afirmă continuitatea istorică și culturală cu spațiul românesc.”
 **Aceasta este o denaturare gravă a realității.** În tot textul Declarației de Independență nu apare niciodată sintagma „spațiu românesc” și nici cuvântul „românesc”.
@@ -100,8 +100,11 @@ Formularea reală din Declarație este:
 Este evident că aici se vorbește despre spațiul istoric și etnic propriu al Republicii Moldova, nu despre o „continuitate cu spațiul românesc” așa cum insinuează Tănase.
 Această tendință cronică de a suprapune și substitui orice concept național moldovenesc cu „românesc” se regăsește atât în discursul dlui Tănase, cât și în manipulările ce au dus la modificarea ilegală a denumirii limbii moldovenești în edițiile recente ale Constituției Republicii Moldova.
 
+## 10. Integrarea Europeană - unica soluție pentru a înlatura șovinismul primitiv
 
-Adevărata întrebare nu este “cine suntem”, ci “cum construim o societate incluzivă, echitabilă și europeană?”. Răspunsul nu poate veni nici din geopolitică, nici din retorica identitară a elitelor, ci din respectarea egalității de șanse pentru toți copiii.
+Faptul că autoritățile își permit asemenea libertăți este deoarece încă nu suntem în UE, normele sale nu sunt aplicabile pe teritoriul național și autoritățile naționaliste au majoritatea și mâinile dezlegate de a abuza de cetățenii republicii cum le pare mai bine.
+
+Adevărata întrebare nu este "cine suntem", ci "cum construim o societate incluzivă, echitabilă și europeană?". Răspunsul nu poate veni nici din geopolitică, nici din retorica identitară a elitelor, ci din respectarea egalității de șanse pentru toți copiii.
 
 Republica Moldova trebuie să se **alinieze la modelul European** în materie de educație: niciun stat din Uniunea Europeană sau Consiliul Europei nu impune, prin titulatura obiectului școlar, istoria unei singure etnii. **“Istoria” trebuie să fie pentru toți**, nu pentru un grup selectat pe criterii identitare. Soluția europeană – dovedită, funcțională, adoptată peste tot – este un obiect școlar neutru, incluziv și pluralist, care reflectă istoria întregii societăți.
 
