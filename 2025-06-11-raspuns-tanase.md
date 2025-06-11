@@ -71,7 +71,7 @@ Impunerea denumirii și conținutului “Istoria românilor”, fără alternati
 
 ### 6. Statutul limbii nu este același cu cel al etniei
 
-Limba Moldoveneasca (în versiunea modificata ilegal a Constitutiei: "româna") are un statut **oficial** – fapt consfințit juridic și constituțional. Dar nu există nicio “etnie oficială” în Republica Moldova! Să transferi regulile limbii (care țin de funcționalitatea statului) asupra identității etnice este un abuz conceptual, nu un argument. Legislația și Constituția nu autorizează, nici explicit, nici implicit, existența unei etnii dominante, sau a suprematiei acestei etnii în orice maniera nu s-ar exprima, inclusiv prin evidențierea specială pe coperta manualelor scolare.
+Limba Moldovenească (în versiunea modificată ilegal a Constituției: "româna") are un statut **oficial** – fapt consfințit juridic și constituțional. Dar nu există nicio “etnie oficială” în Republica Moldova! Să transferi regulile limbii (care țin de funcționalitatea statului) asupra identității etnice este un abuz conceptual, nu un argument. Legislația și Constituția nu autorizează, nici explicit, nici implicit, existența unei etnii dominante, sau a suprematiei acestei etnii în orice maniera nu s-ar exprima, inclusiv prin evidențierea specială pe coperta manualelor scolare.
 
 ## 7. Comparațiile cu Franța, Polonia sau alte state – o eroare factuală
 
