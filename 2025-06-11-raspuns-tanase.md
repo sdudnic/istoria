@@ -61,7 +61,7 @@ Practica CtEDO este clară: **statul nu are dreptul să folosească educația pe
   Curtea a constatat că predarea obligatorie a unei religii/istorii dintr-o singură perspectivă, fără opțiunea unui curriculum pluralist sau de retragere, **încalcă dreptul la educație și dreptul părinților de a asigura educația conform convingerilor proprii**. Aplicabil și la istorie: “statul trebuie să asigure neutralitatea și pluralismul în educație” (par. 84-89, 100-102).
 
 * **Hasan și Eylem Zengin vs. Turcia (2007)**
-  Curtea a subliniat că “obiectivitatea, pluralismul și neutralitatea” sunt cerințe fundamentale. Nu este permis ca o materie să reflecte exclusiv o identitate sau o interpretare istorică/națională, mai ales într-o societate plurală.
+  Curtea a subliniat că “obiectivitatea, pluralismul și neutralitatea” sunt cerințe fundamentale. Nu este permis ca o materie să reflecte exclusiv o identitate sau o interpretare istorică/națională, mai ales într-o societate pluralistă.
 
 * **Valsamis vs. Grecia (1996)**
   CtEDO a reiterat că “statul nu poate impune valori oficiale sau narative istorice în mod absolut; dreptul la educație înseamnă și dreptul la respect pentru diversitate și identitate proprie”.
@@ -77,9 +77,9 @@ Limba Moldoveneasca (în versiunea modificata ilegal a Constitutiei: "româna") 
 
 Citez din articolul dl Tănase:
 
-> “a cere ca Franța să nu mai predea istoria franceză pentru că există arabi, bretoni sau alsacieni...”
+> “a cere ca Franța să nu mai predea istoria *franceză* pentru că există arabi, bretoni sau alsacieni...”
 
-Acest exemplu arata lipsa de documentare a autorului. În Franța, nu exista niciun obiect de istorie "franceză": obiectul scolar se numește “Histoire/Géo”* și nu face apologia vreunei etnii; în Polonia – *“Historia”*; în Germania – *“Geschichte”*. Nu există **nicio țară europeană, cu excepția Moldovei**, care să impună o istorie etnică la nivel de disciplină școlară.
+Acest exemplu arata lipsa de documentare a autorului. În Franța, nu exista niciun obiect de istorie "franceză": obiectul scolar se numește “Histoire/Géo”* și nu face apologia vreunei etnii; în Polonia – *“Historia”*; în Austria – *“Geschichte”* (și nicicum istoria"nemților"). Nu există **nicio țară europeană, cu excepția Moldovei**, care să impună o istorie etnică la nivel de disciplină școlară.
 Vă invităm să consultați celelate denumiri de manuale [aici](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html).
 
 ## 8. Ideologia de stat – interzisă de Constituție
