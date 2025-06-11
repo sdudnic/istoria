@@ -25,7 +25,7 @@ Niciun stat democratic și niciun standard european nu permite ca o identitate e
 
 ## 2. Procentul “românilor” – argument irelevant și riscant
 
-Dl Tănase invocă procentele minoritare/majore de “români” din recenzăminte, sugerând că o “majoritate românească” ar legitima această denumire. Acest raționament este greșit și periculos. Chiar dacă “românii” ar fi 90%, nu există niciun drept democratic de a ignora sau exclude minoritățile. Mai mult, argumentul că recenzămintele au fost “manipulate” nu ține: cum ați menționat chiar Dvs., mulți din conducerea Republicii Moldova sunt deținători de cetățenie română; cine, dacă nu ei, ar fi avut interesul sau chiar posibilitatea de a influența rezultatele recensământului? Manipularea statisticilor nu poate servi ca justificare pentru impunerea unui narativ unic.
+Dl Tănase invocă procentele minoritare/majore de “români” din recensăminte, sugerând că o “majoritate românească” ar legitima această denumire. Acest raționament este greșit și periculos. Chiar dacă am presupune că “românii” ar fi 90%, nu există niciun drept democratic de a ignora sau exclude minoritățile. Mai mult, argumentul că recensămintele au fost “manipulate” nu ține: cum ați menționat chiar Dvs., mulți din conducerea Republicii Moldova sunt deținători de cetățenie română; cine, dacă nu ei, ar fi avut interesul sau chiar posibilitatea de a influența rezultatele recensământului? Manipularea statisticilor nu poate servi ca justificare pentru impunerea unui narativ unic.
 
 ## 3. Discriminarea directă – o realitate vizibilă în manuale
 
