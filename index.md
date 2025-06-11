@@ -6,6 +6,12 @@ Găsiți aici:
 - [adresarea grupului de inițiativă la Consiliu](egalitate-md.md)l pentru egalitate (cu traduceri): [en](egalitate-en.md), [fr](egalitate-fr.md), [ru](egalitate-ru.md)
 
 ## Noutăți
+### Răspuns la articolul lui Alexandru Tănase despre denumirea disciplinei „Istoria românilor"
+`11.06.2025`
+Grupul de Inițiativă „Pentru Istoria Moldovei" a publicat un [răspuns detaliat](2025-06-11-raspuns-tanase.md) la articolul fostului președinte al Curții Constituționale, Alexandru Tănase, care a criticat avizul consultativ al Consiliului pentru Egalitate cu privire la caracterul discriminator al denumirii disciplinei „Istoria românilor". Grupul de Inițiativă demontează argumentele și afirmațiile lui Alexandru Tănase, prezentând 10 contra-argumente documentate, printre care: (1) faptul că niciun stat european nu predă istoria unei singure etnii; (2) practica CtEDO care interzice statelor să folosească educația pentru a impune o singură viziune istorică sau identitară; (3) clarificarea faptului că ECRI a criticat expres denumirea „Istoria românilor" în România, determinând autoritățile române să renunțe la această denumire discriminatorie; (4) dovezi că în nicio țară europeană obiectul de istorie nu poartă denumirea unei singure etnii. Răspunsul subliniază că problema nu este una geopolitică sau de „identitate", ci una de respectare a principiilor egalității și educației incluzive într-un stat multietnic.
+
+---
+
 ### Despre aplicarea Codului Administrativ la Avocatul Poporului
 `08.06.2025`
 Grupul de Inițiativă a transmis un raspuns către Avocatul Poporului pentru Drepturile Copilului în care **contestă categoric afirmația acestuia că instituția Ombudsmanului nu ar fi subiect al prevederilor Codului administrativ**. Documentul argumentează juridic că această interpretare eronată le-ar permite, în mod nejustificat, să analizeze petițiile cetățenilor fără niciun termen limită. Scrisoarea clarifică următoarele aspecte esențiale: (1) Avocatul Poporului, ca autoritate publică, este în mod clar subiect al raporturilor de drept administrativ; (2) instituția are obligația legală de a respecta termenele stricte prevăzute de Codul administrativ pentru examinarea petițiilor (30 de zile, cu posibilitatea prelungirii justificate până la maximum 90 de zile); (3) o interpretare contrară contravine principiilor transparenței și bunei administrări.
