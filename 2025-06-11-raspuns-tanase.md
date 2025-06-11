@@ -38,7 +38,7 @@ Oricine citește manualele analizate va observa un fapt: ponderea temelor, perso
 
 ## 4. ECRI a criticat Istoria "românilor" dupa care România a renunțat la el
 
-Raportul ECRI (Consiliul Europei) din 2005 menționează clar, la **punctul 81**, in care se afla anumerate exclusiv *criticile* la adresa practicilor educaționale din România. Evident ca nu poate fi vorba de o mentiune neutra, ci de o *critică*:
+Raportul ECRI (Consiliul Europei) din 2005 menționează clar, la **punctul 81**, in care erau enumerate exclusiv *criticile* la adresa practicilor educaționale din România. Evident ca nu poate fi vorba de o mentiune neutra, ci de o *critică*:
 
 > „ECRI notează că în ciuda măsurilor mai sus-menţionate, pe care le întâmpină cu bucurie, *rămân multe lucruri de făcut în domeniul educaţiei*. Organizaţii nonguvernamentale încă deplâng faptul că manualele şcolare româneşti conţin *stereotipuri* şi *prejudecăţi* despre grupurile minoritare. Unele manuale, de
 exemplu, continuă să descrie sosirea în România a unor “hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare”, iar maghiarii sunt uneori descrişi ca străini care au ocupat Transilvania. ECRI mai **notează că numele cursului de istorie predat elevilor români este “Istoria românilor”, şi nu “Istoria României”**. S-ar părea de asemenea că deşi cele mai multe referiri ofensatoare la adresa rromilor au fost şterse din manualele şcolare, se acordă în continuare prea puţină atenţie contribuţiei lor la dezvoltarea societăţii româneşti. ECRI notează că \[...] numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României'.”
@@ -49,7 +49,7 @@ Ca răspuns, însuși Ministerul Educației din România a modificat curriculumu
 
 > „Ținând cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite ‘Istorie’. Odată cu introducerea noilor programe \[...] va dispărea și sintagma 'Istoria românilor'.”
 
-Prin urmare, **însăși România a eliminat această denumire, considerând-o inadecvată și nealiniată standardelor europene**. În aceste condiții, perpetuarea formulei „Istoria românilor” în Republica Moldova contravine nu doar bunelor practici europene, ci și răspunsului dat chiar de România la critici internaționale.
+Prin urmare, **însăși România a eliminat această denumire, considerând-o inadecvată și nealiniată standardelor europene**. În aceste condiții, perpetuarea formulei „Istoria românilor” în Republica Moldova contravine atât bunelor practici europene, cît și răspunsului dat chiar de Guvernul Român acestor critici.
 
 ## 5. CtEDO: Școala nu este terenul indoctrinării identitare – jurisprudență europeană
 
