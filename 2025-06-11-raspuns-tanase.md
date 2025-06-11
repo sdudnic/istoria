@@ -27,7 +27,9 @@ Niciun stat democratic și niciun standard european nu permite ca o identitate e
 
 Dl Tănase invocă procentele minoritare/majore de “români” din recensăminte, sugerând că o “majoritate românească” ar legitima această denumire. Acest raționament este irelevant pentru faptul discriminării și este  utilizat de autor doar pentru a arăta ridicolul monopolizării obiectului de istorie de o minoritate statistică. Chiar dacă am presupune că “românii” ar fi 90%, nu există niciun drept democratic de a ignora sau exclude celelalte 10% din istoria națională. 
 
-Mai mult, argumentul că recensămintele au fost “manipulate” poate avea două capete: cum a menționat chiar dl Tănase, mulți din conducerea Republicii Moldova sunt deținători de cetățenie română; cine, dacă nu ei, ar fi avut interesul sau chiar posibilitatea de a influența rezultatele recensământului? S-ar putea că cifre de aproape 8% să fie umflată, nu micșorată! "Cui bono?", cum spun romanii!
+Mai mult, argumentul că recensămintele au fost “manipulate” poate avea două capete: cum a menționat chiar dl Tănase, mulți din conducerea Republicii Moldova sunt deținători de cetățenie română, care deja au avut practici, să zicem așa, discutabile, de modificări ale Consituției în favoarea sintagmei cu "român" (vezi p.10 mai jos). Cine dacă nu ei, ar fi avut interesul, și chiar posibilitatea de a influența rezultatele recensământului?! S-ar putea că cifra de aproape 8% să fie umflată, nu micșorată! "Cui bono?", cum spun romanii!
+
+Insă reiterăm faptul că aceasta constatare este irelevantă în contextul discriminării etnice. Chiar dacă în țară ar ramâne *un singur* cetațean *ne-român*, ar avea tot dreptul sa numească această denumire a obiectului - discriminatorie. 
 
 
 ## 3. Discriminarea directă – o realitate statistică
