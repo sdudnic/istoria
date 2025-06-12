@@ -3,11 +3,7 @@ layout: page
 title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentru Drepturile Copilului
 ---
 
-<div style="font-family: Arial, sans-serif; font-size: 10pt;" markdown="1">
-
-[← Îna4. **Hotărâri relevante:**
-   - **Kjeldsen, Busk Madsen și Pedersen v. Danemarca (1976)** [[6]]: Statul poate elabora curriculumul național, dar nu are voie să-l folosească pentru a impune convingeri ideologice.
-   - **Folgerø și alții v. Norvegia (2007)** [[7]]: Învățământul public nu trebuie să fie „indoctrinant", iar părinții trebuie să poată retrage copiii din modulele considerate incompatibile cu propriile convingeri filozofice sau religioase. la pagina principală](index.md)
+[← Înapoi la pagina principală](index.md)
 
 ## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
 
@@ -257,6 +253,3 @@ Cu respect,
 - [CEDO Factsheet: Right to education (EN)](https://www.echr.coe.int/documents/fs_education_eng.pdf)
 - [Kjeldsen, Busk Madsen și Pedersen v. Danemarca, Hotărârea completă (EN)](https://hudoc.echr.coe.int/eng?i=001-57495)
 - [Folgerø și alții v. Norvegia, Hotărârea completă (EN)](https://hudoc.echr.coe.int/eng?i=001-81356)
-
-
-</div>
