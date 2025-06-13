@@ -5,13 +5,7 @@ title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentr
 
 [← Înapoi la pagina principală](index.md)
 
-## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025) și al Avocatului Poporului (13 iunie 2025)
-
-<iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
-
-<iframe src="./assets/2025_06_13-refuz-panico.pdf#toolbar=0" width="100%" height="500"></iframe>
-
-Mai jos prezentăm răspunsul nostru la decizia Avocatului Poporului pentru Drepturile Copilului și a Avocatului Poporului privind încetarea examinării cererii.
+Mai jos prezentăm răspunsul nostru la decizia Avocatului Poporului pentru Drepturile Copilului și a Avocatului Poporului privind încetarea examinării cererii (documentele sunt prezentate mai jos de textul raspunsului).
 
 ## Răspunsul Grupului de Inițiativă „Pentru Istoria Moldovei"
 
@@ -288,3 +282,9 @@ Cu respect,
 [6] Kjeldsen, Busk Madsen și Pedersen v. Danemarca, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-57495  
 [7] Folgerø și alții v. Norvegia, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-81356  
 [8] Valsamis v. Grecia, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-58011
+
+## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025) și al Avocatului Poporului (13 iunie 2025)
+
+<iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
+
+<iframe src="./assets/2025-06-13-refuz-panico.pdf#toolbar=0" width="100%" height="500"></iframe>
