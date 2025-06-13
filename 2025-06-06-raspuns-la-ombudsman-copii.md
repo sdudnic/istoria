@@ -5,11 +5,13 @@ title: Răspunsul Grupului de Inițiativă la decizia Avocatului Poporului pentr
 
 [← Înapoi la pagina principală](index.md)
 
-## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025)
+## Răspunsul Avocatului Poporului pentru Drepturile Copilului (6 iunie 2025) și al Avocatului Poporului (13 iunie 2025)
 
 <iframe src="./assets/2025_06_06-answer-ombudsman-coroi.pdf#toolbar=0" width="100%" height="500"></iframe>
 
-Mai jos prezentăm răspunsul nostru la decizia Avocatului Poporului pentru Drepturile Copilului privind încetarea examinării cererii.
+<iframe src="./assets/2025_06_13-refuz-panico.pdf#toolbar=0" width="100%" height="500"></iframe>
+
+Mai jos prezentăm răspunsul nostru la decizia Avocatului Poporului pentru Drepturile Copilului și a Avocatului Poporului privind încetarea examinării cererii.
 
 ## Răspunsul Grupului de Inițiativă „Pentru Istoria Moldovei"
 
@@ -237,6 +239,39 @@ Am solicitat clarificări oficiale de la ECRI în decembrie 2024 privind aceast�
 4. Emiterea unei opinii oficiale privind compatibilitatea denumirii „Istoria Românilor și Universală" cu Constituția și convențiile internaționale.
 5. Clarificarea publică dacă afirmația domnului Vasile Coroi conform căreia „moldovenii sunt parte a poporului român" reprezintă poziția oficială a instituției Avocatului Poporului sau o opinie personală a domniei sale, și în cazul în care este o opinie personală, luarea unei atitudini oficiale față de această depășire a atribuțiilor instituționale.
 
+### Temeiuri procedurale pentru contestarea deciziei
+
+Deși în decizia din 13.06.2025, Avocatul Poporului, dl. Ceslav Panico, menționează că "Decizia privind încetarea examinării cererii nu poate fi atacată" (art.23 alin.5 din Legea nr.52), considerăm că:
+
+1. **Aplicabilitatea Codului Administrativ**: Conform art. 1 și art. 2, normele procedurii administrative se aplică oricărei forme de activitate administrativă cu efect în exterior. Procedura declanșată de petiția noastră constituie o procedură administrativă supusă normelor Codului.
+
+2. **Încălcarea termenelor legale**: 
+   - Termenul standard de 30 de zile (art. 60 alin. (1)) a fost depășit
+   - Nu a existat comunicare oficială privind prelungirea termenului în limitele celor 30 de zile inițiale
+   - Transmiterea petiției către Avocatul Poporului pentru Drepturile Copilului s-a făcut la peste 90 de zile de la înregistrare (2 aprilie 2025), depășind termenul maxim legal
+
+3. **Contradicții în deciziile emise**: Decizia inițială de acceptare a cererii (17 ianuarie 2025) confirmă admisibilitatea și competența Avocatului Poporului, în contradicție cu decizia ulterioară de încetare a examinării.
+
+4. **Dreptul constituțional la contestație**: Articolul 20 din Constituția Republicii Moldova garantează accesul liber la justiție, iar articolul 53 garantează dreptul persoanei vătămate de o autoritate publică la repararea prejudiciului.
+
+5. **Devierea de la subiectul petiției**: Avocatul Poporului pentru Drepturile Copiilor s-a axat în argumentarea sa pe o problemă străină subiectului petiției - identitatea națională și aspecte lingvistice - fără a analiza în fond acuzația privind discriminarea directă din denumirea disciplinei școlare prin evidențierea exclusivă a unui singur grup etnic.
+
+6. **Confuzii administrative grave**: Constatăm o dezorganizare a instituției Avocatului Poporului manifestată prin:
+   - Indicarea eronată a adresei de domiciliu a petiționarului drept adresa Consiliului pentru Egalitate de pe Bd. Ștefan cel Mare (petiționarul nu locuiește în Biroul Consiliului pentru Egalitate)
+   - Menționarea incorectă a datei depunerii petiției (31 decembrie în loc de 30 decembrie 2024)
+   - Deformarea obiectului cererii de către dl Panico, care a interpretat greșit obiectul petiției ca fiind o intervenție la Consiliul pentru Egalitate, când în realitate s-a solicitat analiza discriminării în sine de către instituția Avocatului Poporului. Consiliul pentru Egalitate este un organ independent care, la momentul respectiv, a fost constatat ca non-responsiv.
+   - Asemenea erori administrative sugerează o tratare superficială a cazului și ridică semne de întrebare privind rigurozitatea analizei.
+
+7. **Motivare incorectă a încetării examinării**: Decizia de încetare a analizei petiției pe motivul că între timp Consiliul pentru Egalitate a emis un aviz consultativ este neîntemeiată juridic. Grupul de Inițiativă a solicitat în mod specific avizul Avocatului Poporului, care a acceptat petiția și a considerat-o recevabilă. Din acel moment, instituția și-a asumat obligația de a analiza petiția în sine, nu de a influența Consiliul pentru Egalitate.
+
+8. **Deformarea obiectului petiției de către Avocatul Poporului pentru Drepturile Copilului**: Dl Coroi a denaturat obiectul petiției, adăugând artificial chestiunea limbii oficiale - o temă care nu a fost menționată în petiția originală. El a construit apoi o argumentare bazată pe această temă terță și, parțial, a luat decizia de încetare fundamentată pe aceste considerente străine petiției. Este inadmisibilă o decizie de încetare bazată pe argumentarea unor teme terțe nerelaționare cu obiectul real al petiției.
+
+9. **Greșită interpretare a cadrului legal aplicabil**: Dl Panico, în răspunsul său din 28 mai 2025, a afirmat eronat că activitatea Avocatului Poporului nu este gestionată de Codul Administrativ. Această eroare juridică a fost contestată de noi prin răspunsul din 8 iunie, iar absența unei reacții la acest argument în refuzul din 13 iunie 2025 sugerează că nu există contraargumente legale. Este regretabil că suntem nevoiți să informăm conducerea instituției Avocatului Poporului despre legislația care reglementează instituția pe care o conduce, ceea ce ridică semne de întrebare serioase privind competența juridică a factorilor de decizie din cadrul acestui organ menit să protejeze drepturile cetățenilor.
+
+Aceste încălcări procedurale și de fond vor fi incluse în dosarul pentru CtEDO, în cazul în care nu se va soluționa problema la nivel național.
+
+Prin urmare, prezentul răspuns constituie atât o contestare, cât și o solicitare de reexaminare a cazului, în virtutea dreptului constituțional la petiționare și la contestarea actelor administrative defavorabile.
+
 În lipsa unei soluționări transparente și conforme cu normele legale, vom reitera și actualiza sesizările deja transmise pe parcursul ultimilor ani instituțiilor internaționale competente (ECRI, ENOC, UNESCO, OHCHR, instituții UE), repunând pe agenda acestora problematica discriminării etnice în denumirea disciplinei școlare.
 
 Cu respect,  
@@ -247,9 +282,9 @@ Cu respect,
 **Referințe:**  
 [1] Etnobarometrul Republicii Moldova 2020: https://mecc.gov.md/sites/default/files/_etnobarometru_moldova_2020_ro_0.pdf  
 [2] Curriculumul Național pentru Istoria Românilor și Universală: https://mecc.gov.md/sites/default/files/iru_gimnaziu.pdf  
-[3] Legea nr. 121 din 25.05.2012 cu privire la asigurarea egalității: https://www.legis.md/cautare/getResults?doc_id=106454&lang=ro
-
-- [CEDO – Protocolul nr. 1, Articolul 2 (RO)](https://www.echr.coe.int/documents/convention_ron.pdf)
-- [CEDO Factsheet: Right to education (EN)](https://www.echr.coe.int/documents/fs_education_eng.pdf)
-- [Kjeldsen, Busk Madsen și Pedersen v. Danemarca, Hotărârea completă (EN)](https://hudoc.echr.coe.int/eng?i=001-57495)
-- [Folgerø și alții v. Norvegia, Hotărârea completă (EN)](https://hudoc.echr.coe.int/eng?i=001-81356)
+[3] Legea nr. 121 din 25.05.2012 cu privire la asigurarea egalității: https://www.legis.md/cautare/getResults?doc_id=106454&lang=ro  
+[4] CEDO – Protocolul nr. 1, Articolul 2 (RO): https://www.echr.coe.int/documents/convention_ron.pdf  
+[5] CEDO Factsheet: Right to education (EN): https://www.echr.coe.int/documents/fs_education_eng.pdf  
+[6] Kjeldsen, Busk Madsen și Pedersen v. Danemarca, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-57495  
+[7] Folgerø și alții v. Norvegia, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-81356  
+[8] Valsamis v. Grecia, Hotărârea completă (EN): https://hudoc.echr.coe.int/eng?i=001-58011
