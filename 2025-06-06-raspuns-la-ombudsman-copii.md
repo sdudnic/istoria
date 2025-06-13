@@ -214,8 +214,6 @@ Am solicitat clarificări oficiale de la ECRI în decembrie 2024 privind aceast�
    - Lipsa unei prezentări echilibrate și a pluralismului de opinii în manuale și programe școlare.
    - Excluderea alternativelor/opiniilor minoritare sau contestate din programa obligatorie.
 
----
-
 #### Relevanță pentru cazul „Istoria Românilor”
 
 - Dacă denumirea sau conținutul disciplinei promovează exclusiv o perspectivă etnică, ignorând sau marginalizând alte identități și versiuni istorice, statul nu respectă principiul neutralității și riscă să transforme educația publică într-un instrument de **indoctrinare etnică**.
