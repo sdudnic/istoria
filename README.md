@@ -1,3 +1,6 @@
-Un proiect, la care poate participa oricine - dedicat petiției pentru istoria Moldovei - neadmiterea etnocentrismului si naționalismului radical promovat de unele grupuri minore, însă influente, din elita națională în sistemul educațional din Republica Moldova, care includ: 
-- o pagina web - [click aici](https://dudnic.com/istoria/)
-- un forum de discuții/contribuții - [click aici](https://github.com/sdudnic/istoria/discussions)
+Un proiect dedicat petiției pentru istoria Moldovei - neadmiterea șovinismului etnic promovat de unele grupuri minore, însă influente, din elita națională în sistemul educațional din Republica Moldova.
+
+Ne găsiți și ne puteți contaca pe: 
+- pagina web - [click aici](https://dudnic.com/istoria/)
+- forumul de discuții/contribuții - [click aici](https://github.com/sdudnic/istoria/discussions)
+- canalul Telegram - (t.me/istoria_md)
