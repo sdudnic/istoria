@@ -3,4 +3,4 @@ Un proiect dedicat petiției pentru istoria Moldovei - neadmiterea șovinismului
 Ne găsiți și ne puteți contaca pe: 
 - pagina web - [click aici](https://dudnic.com/istoria/)
 - forumul de discuții/contribuții - [click aici](https://github.com/sdudnic/istoria/discussions)
-- canalul Telegram - (t.me/istoria_md)
+- canalul Telegram - [](t.me/istoria_md)
