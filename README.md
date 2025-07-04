@@ -1,4 +1,4 @@
-Un proiect dedicat petiției Pentru Istoria Moldovei - neadmiterea șovinismului etnic promovat de unele grupuri minore, însă influente, din sistemul educațional național moldovenesc.
+Un proiect dedicat neadmiterii șovinismului etnic promovat de unele grupuri minore, însă influente, din sistemul educațional național moldovenesc.
 
 Ne găsiți și ne puteți contacta pe: 
 - această [pagină](https://dudnic.com/istoria/) web;
