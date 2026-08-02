@@ -1,11 +1,5 @@
 Petiția pentru Istoria Moldovei își dorește să aducă in R. Moldova o educație națională inclusivă, fără ideologii naționaliste subiective. 
 
-<nav class="petition-quick-links" aria-label="Acces rapid">
-<a href="md.html">Studiul detaliat</a>
-<a href="egalitate-md.html">Adresarea către Consiliu</a>
-<a href="#noutăți">Noutăți</a>
-</nav>
-
 > **Stadiu (verificat la 02.08.2026):** în desfășurare. Arhiva publică are noutăți până la 11.06.2025, documentează adresări și răspunsuri, iar petiția rămâne nerezolvată.
 
 Găsiți aici:  
