@@ -13,7 +13,7 @@ While in the Republic of Moldova there is an official language laid down in the 
 
 The population censuses from 1989, 2004, 2014 show that the majority of the population of the Republic of Moldova - 69-76% - self-identifies with Moldovan nationality/ethnicity. The ethnic structure of the population of the Republic of Moldova, according to the results of the national census, is presented in the following table, which contains the official figures of the 2004 and 2014 population census:
 
-![Table representing different nationalities/ethnicities in the Republic of Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
+![Table representing different nationalities/ethnicities in the Republic of Moldova](assets/image.png)
 
 _Fig. 1_ – Table representing different nationalities/ethnicities in the Republic of Moldova (source: Moldova National Bureau of Statistics, statistica.md, Results of 1 census)
 
@@ -151,7 +151,7 @@ Art. 8 (1) States Parties undertake to respect the right of the child to preserv
 
 History is studied in all the european states. In most cases the object is called "History", in some cases the name also includes the name of the country, but in no country (at least in Europe), except Moldova, is any ethnic name specified:
 
-![The name of the school object of history in the countries of Europe](https://www.petitions.net/uploads/images/!en.png)  
+![The name of the school object of history in the countries of Europe](assets/!en.png)  
 
 _Fig.3_ The name of the school object of history in the countries of Europe
 
@@ -253,7 +253,7 @@ states that learning history should not be "memorizing events by heart", but sho
 
 **in fact**, we can see on the very cover of the history textbook the stereotype (promoted by certain academics and politicians from the extreme right), about the idea that Moldovans are Romanians. History is both local or national, namely nationalist, because the "Romanian" theory eclipses absolutely all aspects of national diversity in the Republic. We have nothing against informing the pupil that such a theory exists, and it is supported by many scientists, but we are against the uniqueness of this idea and the lack of alternative opinions that also exist in the society and are ignored by the authors of the textbooks. Let’s find in the textbook any traces of positive mutual influences of other countries, peoples, apart from Romania, on the Moldovan people! Unfortunately, external influences are often limited to the deportations and famine during the Soviet period, which is attributed exclusively to one neighbouring nation. Information about the positive influences of other peoples or nations is either very little or completely missing. Moldova and Wallachia are said (the same textbook as mentioned above, page 26) to be “Romanian” countries, while no historical sources were known then to attest these statements, or if such sources existed, they are not written in the textbook. The pupil is forced to believe the authors of the textbooks. In this way, stereotypical thinking is imposed on children whose ability to analyze and detect the propaganda is under formation. How can we fight stereotypes and falsehoods, when the official national holiday called “Limba noastra” (Our Language) (see decision 433 of the Supreme Soviet of the MSSR of 26-12-1990), celebrated on August 31, is described (on page 47 of the same textbook) as having the name of “Limba Noastră cea Română” (Our Romanian Language)?!
 
-<img src="https://github.com/serge987/Moldova/blob/master/content/limba.jpg" alt="Manualul de istoria românilor" width="500"/>  
+<img src="assets/limba.jpg" alt="Manualul de istoria românilor" width="500"/>  
 
 _Fig.4_ Page from the history textbook adding "Romanian" to the official name of the national holiday of August 31
 

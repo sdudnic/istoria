@@ -30,7 +30,7 @@ Pe când în Republica Moldova există o limbă oficială consfințită în Cons
       
 Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova din următorul tabel, prezintă cifrele oficiale ale Recensământului Național al populației din anii 2004 și 2014:
       
-![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)  
+![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](assets/image.png)  
 Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul Național de Statistică al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)
       
 Amintim că recensămintele înregistrează declarația personală a cetățenilor în ce privește apartenența lor etnică/naționalitatea, deci este vorba de autoidentificare - unica metodă modernă de determinare a apartenenței etnice a unui individ, luat în parte. Suma autoidentificarilor personale prezintă o metodă democratică, independentă, științific adaptată, de a identifica, a măsura cantitativ și de a analiza grupurile etnice din interiorul unei comunități.
@@ -118,7 +118,7 @@ Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a per
       
 pe teren - toleranța și prietenia între popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a textului din manual, se poate constata cu stupoare, că cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparențe (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori !
       
-<img src="https://github.com/serge987/Moldova/blob/master/content/cerbusca.jpg" alt="Manualul de istoria românilor" width="300"/>
+<img src="assets/cerbusca.jpg" alt="Manualul de istoria românilor" width="300"/>
 Fig.2 Un exemplu de statistică dintr-un manual de "istoria românilor"
       
 Statistică asemănătoare o regăsim și în curricula liceală de istorie, 2019, unde despre minorități nu se vorbește deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singură dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.
@@ -152,7 +152,7 @@ Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbou
       
 Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea țării, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie:
 
-![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+![Harta denumirii obiectului școlar de istorie în tarile Europei](assets/!ro.png)
 Fig.3 Denumirea obiectului școlar de istorie în țările Europei
       
 Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalitățile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003).
