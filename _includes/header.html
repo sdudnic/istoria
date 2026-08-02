@@ -1,0 +1,37 @@
+<header class="site-header" role="banner">
+  <div class="wrapper site-header__inner">
+    <a class="site-title" rel="author" href="{{ site.main_site_url }}/" aria-label="MOLDOVA">
+      <img class="site-title__crest" src="{{ site.main_site_url }}/assets/stema-moldovei.svg" alt="" width="28" height="31">
+      <span>dudnic.com</span>
+    </a>
+
+    <div class="site-header__tools">
+      <nav class="site-nav" aria-label="Navigare principală">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="sr-only">Deschide meniul</span>
+        </label>
+
+        <div class="trigger">
+          <a class="page-link" href="{{ site.main_site_url }}/">Moldova</a>
+          <a class="page-link" href="{{ site.main_site_url }}/standarde-europene/">Europa</a>
+          <a class="page-link" href="{{ site.main_site_url }}/articole/">Blog</a>
+          <a class="page-link" href="{{ site.main_site_url }}/initiative/">Inițiative</a>
+          <a class="page-link" href="{{ site.main_site_url }}/referinte-resurse/">Referințe și resurse</a>
+        </div>
+      </nav>
+
+      {%- assign current_lang = page.lang | default: site.lang -%}
+      <nav class="language-switcher" aria-label="Limbi">
+        <span class="sr-only">Alege limba</span>
+        <a href="{{ site.main_site_url }}/" title="Limba moldovenească"{% if current_lang == 'mo' %} aria-current="page"{% endif %}>MO</a>
+        <a href="{{ site.main_site_url }}/en/" title="English"{% if current_lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+        <a href="{{ site.main_site_url }}/fr/" title="Français"{% if current_lang == 'fr' %} aria-current="page"{% endif %}>FR</a>
+        <a href="{{ site.main_site_url }}/ru/" title="Русский"{% if current_lang == 'ru' %} aria-current="page"{% endif %}>RU</a>
+      </nav>
+    </div>
+  </div>
+</header>

@@ -1,40 +1,16 @@
-<!doctype html>
-<html lang="{{ site.lang | default: 'mo' }}">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title | default: site.title }} | dudnic.com</title>
-    <meta name="description" content="{{ site.description | escape }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.github.build_revision }}">
-  </head>
-  <body class="petition-site">
-    <a class="petition-skip-link" href="#main-content">Sari la conținut</a>
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'mo' }}">
+  {%- include head.html -%}
 
-    <div class="wrapper">
-      <header class="petition-site-header">
-        <p class="petition-site-header__eyebrow">Arhivă publică · grupul de inițiativă</p>
-        <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-        <p>{{ site.description }}</p>
+  <body>
+    {%- include header.html -%}
 
-        <nav class="petition-site-nav" aria-label="Navigare în arhiva petiției">
-          <a href="{{ '/' | relative_url }}">Petiția</a>
-          <a href="{{ '/md.html' | relative_url }}">Studiul detaliat</a>
-          <a href="{{ '/egalitate-md.html' | relative_url }}">Adresarea către Consiliu</a>
-        </nav>
-
-        <p class="petition-site-header__source">
-          <a href="https://github.com/sdudnic/istoria">Codul și arhiva pe GitHub ↗</a>
-        </p>
-      </header>
-
-      <section id="main-content" class="petition-content" aria-label="Conținutul paginii">
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
         {{ content }}
-      </section>
+      </div>
+    </main>
 
-      <footer class="petition-site-footer">
-        <p>Arhiva publică · Pentru Istoria Moldovei</p>
-        <a href="https://dudnic.com/" aria-label="Înapoi la pagina principală dudnic.com">← Pagina principală · dudnic.com</a>
-      </footer>
-    </div>
+    {%- include footer.html -%}
   </body>
 </html>
